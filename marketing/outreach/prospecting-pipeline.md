@@ -6,7 +6,11 @@ the privacy line (PR 134). It doesn't repeat either one.
 
 **Summary (for a phone).**
 
-- **Not reachable yet.** 10–20 emailable practices a day can't be had from the free public data
+- **Update, 28 Nov: the re-run was done early (section 1c).** On 50 practices found through
+  Apollo's company search, Apollo gave a verified work email for a named person at **24 of the
+  44** still in the running (55%), for 27 credits. The phone match to the NPI registry ruled out
+  6. The website check is still missing, so the qualified count isn't final.
+- **Not reachable yet (27 Nov).** 10–20 emailable practices a day can't be had from the free public data
   as we tried it. In a test on 50 real practices, search alone found **no usable email for any
   of them**.
 - **The NPI registry is the wrong starting list.** 22 of the 50 turned out to be owned by a
@@ -171,6 +175,79 @@ huggingface.co, also not reachable yet (D4c).
 4. **Report** per practice: own-site email yield (named, role or form), vendor yield, verifier
    result, how many matched the registry by phone, how many the match disqualified, and minutes
    with site reading. Then D1 is decided on those numbers.
+
+### 1c. What the re-run found (28 Nov, run early; counts only)
+
+Practice-level results stay outside the repo. Every figure below was measured in the session
+unless it says "from the docs".
+
+**A first check: Apollo on Friday's list.** Apollo was tried on the first 10 practices of
+Friday's test (all New Jersey registry records, 6 already ruled out). It found the right person
+at 5 and a usable email at **none**, for 8 credits. The two addresses it called verified were at
+a system-owned group and for the wrong person. Those records were bad leads to begin with, so
+the re-run below is the real test.
+
+**What changed from the plan in section 1:**
+- **List source: Apollo's company search,** not Foursquare. Foursquare's data on Hugging Face
+  now needs an account that has accepted Foursquare's terms, and anonymous access is
+  rate-limited. `data.cms.gov` refuses this session at CMS's own edge, for both the query API
+  and the file download, so Medicare's files weren't used either. Apollo's company search
+  returns each practice's website, phone and any parent company, for 1 credit per page of up to
+  100 companies (from the docs; matched what was charged).
+- **Website reading: 2 of 44 sites.** The "Prospect research" environment (D4b) doesn't exist
+  yet. Adding the practices' domains to this environment one by one was rejected by the service
+  after the first few, so only a sample was read.
+- **Hunter: not compared.** There is no account or key for it.
+
+**The list:** 3 searches, 3 credits. In Chattanooga, 76 physician offices came back, but most were
+specialists, so a second search used primary care keywords across the suburbs. The 25 kept are
+family medicine, internal medicine, DPC and paediatrics. Six others were dropped on sight: a
+community health centre, two system urgent cares, a university clinic, a free clinic and a
+franchise. In Dallas, 115 came back for integrative and functional medicine keywords. Many were
+nutritionists, chiropractors, pharmacies or studios, so 25 that look clinician-led were kept.
+
+| | Chattanooga | Dallas | Total |
+|---|---|---|---|
+| Practices tested | 25 | 25 | 50 |
+| Phone matched an NPI registry record | 15 | 9 | 24 |
+| Ruled out | 5 | 1 | 6 |
+| Apollo people search listed people at the domain | 24 | 21 | 45 |
+| **Verified work email for a named person (Apollo)** | **9 of 20** | **15 of 24** | **24 of 44 (55%)** |
+| Credits | | | 27 (3 searches + 24 email lookups) |
+
+- **Ruled out:** 5 by the phone match: a children's hospital entity registered in Sept 2026 sharing a
+  paediatric practice's number (it looks like an acquisition), a community health centre, an
+  employer-clinic company and two chiropractors. A sixth was ruled out from Apollo's staff
+  titles: it's a software company. Search alone wouldn't have caught any of them.
+- **Who the 24 emails reach:** 12 owners or physicians, 10 practice managers or operations
+  leads, 2 nurse practitioners.
+- **Cost:** about 1.1 credits per email, and nothing for people search (from the docs, and
+  checked against the balance). 10 emails a day is roughly 300 credits a month, more than the
+  current allowance, so it means a paid Apollo plan. The price hasn't been checked.
+- **Why the email count isn't final:**
+  - 5 of the 24 addresses are on a different domain from the practice's website, so some are
+    probably stale.
+  - "Verified" is Apollo's own label; no independent verifier has been run.
+  - Some Dallas rows may be wellness businesses rather than clinician practices.
+- **The website sample (2 sites) showed why that step stays in the pipeline.** One practice
+  turned out to run several clinics outside the target city, plus an employer health plan,
+  probably above the size range. It also publishes a staff address on its own site. The other
+  practice's domain has lapsed and now serves spam, but Apollo still lists it.
+- **Gaps:**
+  - The registry API stops at 1,200 records per query, and the big Dallas-area cities hit it,
+    so Dallas phone matching is incomplete.
+  - Email published on the practices' own sites is measured on 2 sites only.
+  - Search time per practice wasn't timed.
+
+**What it means for D1.** By the rule in section 5 (a third or more), Apollo clears the bar
+that public sources didn't on Friday. The recommendation changes to: **Apollo for both the list
+and the emails, in place of Foursquare and Hunter.** Three steps stay in the pipeline:
+- the website check (independence, size, dead domains);
+- an independent email verifier;
+- Lane reading Apollo's terms on storing its data in HubSpot.
+
+The next step is the owner's: create the "Prospect research" environment (D4b), so the other
+42 sites can be read and the qualified count finished.
 
 ---
 
