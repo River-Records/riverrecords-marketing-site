@@ -194,9 +194,8 @@ the re-run below is the real test.
   and the file download, so Medicare's files weren't used either. Apollo's company search
   returns each practice's website, phone and any parent company, for 1 credit per page of up to
   100 companies (from the docs; matched what was charged).
-- **Website reading: 2 of 44 sites.** The "Prospect research" environment (D4b) doesn't exist
-  yet. Adding the practices' domains to this environment one by one was rejected by the service
-  after the first few, so only a sample was read.
+- **Website reading: 2 of 44 sites at first; the other 42 later on 28 Nov,**
+  from the "Prospect research" environment (D4b). Results are in "The website pass" below.
 - **Hunter: not compared.** There is no account or key for it.
 
 **The list:** 3 searches, 3 credits. In Chattanooga, 76 physician offices came back, but most were
@@ -236,18 +235,67 @@ nutritionists, chiropractors, pharmacies or studios, so 25 that look clinician-l
 - **Gaps:**
   - The registry API stops at 1,200 records per query, and the big Dallas-area cities hit it,
     so Dallas phone matching is incomplete.
-  - Email published on the practices' own sites is measured on 2 sites only.
-  - Search time per practice wasn't timed.
+  - Email published on the practices' own sites: now measured on all 44 (below).
+  - Time per practice: now timed (below).
 
-**What it means for D1.** By the rule in section 5 (a third or more), Apollo clears the bar
-that public sources didn't on Friday. The recommendation changes to: **Apollo for both the list
-and the emails, in place of Foursquare and Hunter.** Three steps stay in the pipeline:
-- the website check (independence, size, dead domains);
-- an independent email verifier;
-- Lane reading Apollo's terms on storing its data in HubSpot.
+**What it meant for D1 before the website pass** (superseded below): by the rule in section 5,
+Apollo cleared the bar, and the recommendation was Apollo for both the list and the emails.
 
-The next step is the owner's: create the "Prospect research" environment (D4b), so the other
-42 sites can be read and the qualified count finished.
+### The website pass (28 Nov, all 44; counts only)
+
+Each practice's own site was read: home, about/team, contact and careers. Facts came from the
+site only, with no search on anyone's name. Qualified means all four: operating at that
+domain, independent (no health system, hospital, PE or franchise owner), clinician-led, and
+3–10 clinicians on the team page. Practice-level results went to the owner in chat, not here.
+
+| Of the 44 | Chattanooga | Dallas | Total |
+|---|---|---|---|
+| **Qualified** | **5 of 20** | **2 of 24** | **7 (16%)** |
+| One fact missing from the site (size not shown, or clinician-led not shown) | 3 | 1 | 4 |
+| Below range (1–2 clinicians) | 3 | 14 | 17 |
+| Above range or multi-site | 3 | 1 | 4 |
+| Not independent (part of a national medical group) | 1 | 0 | 1 |
+| Wrong segment (multispecialty with surgery; wound care; a suite landlord) | 1 | 2 | 3 |
+| Not operating: parked, expired, for sale, lapsed or not served | 2 | 4 | 6 |
+| No website known | 2 | 0 | 2 |
+
+The site check removed 37 of 44. Most were too small: 14 of Dallas's 24
+are solo or two-person practices. Six domains Apollo listed no longer host a practice.
+
+**Email among the 7 qualified:**
+
+| Source | Named | Role (info@, office@) | Form only | None | Any usable address |
+|---|---|---|---|---|---|
+| Practice's own site | 0 | 5 | 1 | 1 | **5 of 7 (71%)** |
+| Apollo (verified, named person) | 4 | — | — | 3 none | **4 of 7 (57%)** |
+| Either | | | | | 6 of 7 |
+
+- **Apollo's domains check out.** All 4 Apollo addresses at qualified practices are on the
+  site's domain, or on a domain the site itself shows. Across all 24 Apollo addresses, 6 were on a
+  domain other than the website's. On reading, 4 of those 6 are domains the practice's own site
+  publishes, and only 2 are elsewhere (one is a tenant's business at a suite landlord).
+- **No site said it doesn't give out addresses.** None was skipped for that.
+- **Signals, at the 7 qualified:** 3 taking new patients, 0 newly opened, 0 hiring a clinician,
+  0 hiring a referral or office manager. Across all 42 read: 8 taking new patients, 1 newly
+  opened location, 4 standing careers pages with no specific clinician or manager posting.
+- **Time: median 2 minutes per practice** (range 1–4, 40 sites, about 70 minutes in all). That's
+  with a script rendering each page and pulling out names, credentials and addresses, so it's
+  quicker than a person would be. Same median at the 7 qualified.
+
+**What it means for D1 (section 5's rule: own-site email at about a third or more of qualified
+practices means stay public-only).** On these numbers, the practices' own sites clear the bar:
+5 of 7 (71%). Every one of those is a role address, though, and Apollo reaches a named owner or
+manager at 4 of 7. The sample is only 7, so it's a direction, not a measurement. The
+recommendation changes to:
+- **The list:** Apollo's company search (3 credits for 50 practices), then the website check,
+  which does most of the qualifying.
+- **Emails:** the practice's own site, public-only, per D1. Don't buy an Apollo plan for
+  emails yet.
+- **Revisit in January.** If role addresses get no replies, buy Apollo enrichment for the named
+  person, at qualified practices only. That's about 1 credit each, not 1 per practice found.
+- **The real limit is the list, not the email.** Only 1 in 6 practices found qualified. Filter
+  for size before reading (Medicare group size, section 1), and in Dallas filter out solo
+  practices.
 
 ---
 
