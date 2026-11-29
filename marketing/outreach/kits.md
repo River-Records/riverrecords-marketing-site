@@ -1,4 +1,4 @@
-# Outbound kits: primary care, DPC, pediatrics, post-acute
+# Outbound kits: primary care, DPC, pediatrics, post-acute, integrative
 
 **Vera, 28 Nov 2026: PASS on the second read** (round 1 failed on the `/watch/` build note, the "more" link, two DPC lines, the post-acute handoff line and "90 seconds"; all fixed in her wording).
 
@@ -8,7 +8,7 @@ in here sends, posts or builds anything.
 **Use:** the owner and Owen prepare emails and build the `/watch/` pages from this file. The copy
 inside it is read by sceptical clinicians who clicked a link in Jake's personal email.
 
-**One idea, in all four:** your EHR keeps the record; Stream keeps the project. The project is the
+**One idea, in every kit:** your EHR keeps the record; Stream keeps the project. The project is the
 problem-by-problem picture good clinicians keep by hand. It works, but it doesn't scale, it doesn't
 transfer, and it takes upkeep. Each kit opens on its type's version of that problem.
 
@@ -39,7 +39,7 @@ unchanged for every kit, so it isn't repeated here. Footer as in section 4a.
 - **Outside-record filing is on practice by practice.** Summarizing an upload is fine to state.
   Filing its contents under problems is stated only as "something we're turning on practice by
   practice".
-- **The type slug is for HubSpot only.** `primary_care`, `dpc`, `pediatrics`, `post_acute` never
+- **The type slug is for HubSpot only.** `primary_care`, `dpc`, `pediatrics`, `post_acute`, `integrative` never
   appear in email text, page text, a title or a label.
 
 ## Building a `/watch/` page (same for all four)
@@ -389,6 +389,158 @@ script (d). Record/project: `/longitudinal-patient-tracking/`. Round-on-a-collea
 
 ---
 
+## Kit: integrative and complex chronic, the chart that arrives before the patient
+
+**Draft, 29 Nov 2026. Penn, for Vera and the owner.** Email lines only: no video, so no `/watch/`
+page and no video arm.
+
+**For Owen:** HubSpot `clinician_type` = `integrative` · no Loom key · no `/watch/` page
+
+### Who, and how they're sorted
+
+Spec #1616 (b), row 3: an integrative focus, in adults or children. On the practice site that
+usually reads as integrative board certification or fellowship, or a stated focus on complex,
+multi-system chronic illness (mast cell disease, dysautonomia, long COVID, PANS/PANDAS). Rows 1–2
+win first: one whose main work is SNF or LTC rounds gets the post-acute kit, and one on a
+membership or concierge model gets the DPC kit. An integrative pediatrician gets this kit, not the
+pediatrics kit (row 3 beats row 4). *For the owner:* many integrative practices are cash-pay or
+membership, so some of the Dallas integrative practices in the 29 Nov test (`prospecting-pipeline.md` section 1c) may sort to DPC under row 2. That's the spec's rule;
+Owen applies it as written. The signals listed above are Penn's reading of `/for/complex-chronic/`,
+not the spec's wording.
+
+### Lead problem
+
+The intake: years of outside records from many subspecialists, each of whom saw one system, or a
+decade of evaluations, school reports and therapy notes for a child (`outbound-engine-v1.md`
+section 3, `/for/complex-chronic/` hero and step 01). It leads email 1 through the problem line.
+The product half stays as narrow as the shared rules: Stream summarizes what you upload, and filing
+it under problems is something we're turning on practice by practice.
+
+### Email lines
+
+- **`{practice_type_line}`** (unchanged, `clinician-intro.md`): With patients who come to you after
+  a dozen specialists, that picture is most of the work.
+- **`{clinician_type_plural}`:** not used. With no video, there's no video sentence.
+- **Email 1:** section 4a's body as it stands, with the line above. Subject *The list you keep by
+  hand*. Both test arms get the same email, because there's no video arm. The one link is
+  section 4a's `/book-demo/` link, tagged
+  `https://www.riverrecords.ai/book-demo/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-e1`.
+  *For the owner:* section 3 says the integrative email links to /for/complex-chronic/. Email 1
+  links to /book-demo/ instead until that page stops stating filing as done; email 2 carries the
+  page link (held). Recommendation: keep it this way.
+
+  > Hi {first_name},
+  >
+  > {history_line} {personal_line}
+  >
+  > Most good clinicians I know keep each patient's problems, plans and loose ends by hand, in their notes. It works. It doesn't scale past the patients you remember, and it doesn't transfer: a partner covering for you starts from scratch. With patients who come to you after a dozen specialists, that picture is most of the work.
+  >
+  > Your EHR keeps the record. Stream keeps the project. It's an AI scribe that files each visit under the problems it touches, so every plan for a problem is there, in order, when you open it in Stream. It works alongside any EHR.
+  >
+  > If that sounds familiar, I'd value 20 minutes: https://www.riverrecords.ai/book-demo/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-e1 Or just reply.
+  >
+  > If this isn't useful, tell me and I won't write again.
+  >
+  > Jake
+
+  *For the owner (T1):* an integrative prospect assigned to arm B still gets this no-video email,
+  so these sends can't count toward T1. Count them separately in the test log, as the variants
+  are. With most of the 26 qualified practices in the 29 Nov test from the Dallas integrative search (17 of 26, `prospecting-pipeline.md` section 1c), T1 would otherwise be mostly arm A in
+  disguise. *Recommendation:* keep the arm on the card and in `utm_content` for T2 and T3, and
+  leave integrative out of the T1 counts.
+
+- **Email 2, day 4, same thread.** **Held** (see "Hold: integrative email 2" in the variants
+  section): it links to `/for/complex-chronic/`, which states filing as done. Two versions; Owen
+  picks from the card, as in the DPC kit. The second paragraph is the integrative paragraph Vera
+  passed in the variants section, with this kit's tag. The pass-along variant embeds whichever
+  version is used here.
+
+  **(i) Practice with more than one clinician, or hiring one:**
+
+  > Hi {first_name},
+  >
+  > One question I should have led with: when a new partner picks up a patient you've carried for a decade, how do they find your plan for their workup? Usually it means reading years of notes.
+  >
+  > In Stream, each visit's Assessment & Plan is filed under its problem, so you can open a problem and read every plan you've written for it in Stream, in order, whether the patient is an adult or a child. Stream also summarizes the outside records you upload; filing their contents under problems is something we're turning on practice by practice. This page lays it out, including what Stream doesn't do: https://www.riverrecords.ai/for/complex-chronic/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-e2
+  >
+  > If this isn't useful, tell me and I won't write again.
+  >
+  > Jake
+
+  **(ii) Solo practice:**
+
+  > Hi {first_name},
+  >
+  > One question I should have led with: for the patient you see a few times a year, where do you find your last plan for their workup? Usually it's the summary at the top of an old note, and it's gone stale.
+  >
+  > {the same second paragraph as (i), with the same link}
+  >
+  > If this isn't useful, tell me and I won't write again.
+  >
+  > Jake
+
+  **Fallback link (Vera's suggestion):** if the owner wants email 2 out before
+  `/for/complex-chronic/` is fixed, swap the link for
+  `https://www.riverrecords.ai/longitudinal-patient-tracking/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-e2`
+  and change nothing else. That page is under the D12 hold too (it states filing as done until
+  `claude/marketing-lpt-filing` merges), so the fallback only helps once that merges. Its title
+  says "for Primary Care", the snag noted under D12. It doesn't say "adult or child" or lead with
+  outside records, so it's the weaker page for this reader, but it's a clean one.
+
+### HubSpot list and the ask
+
+`Outbound v1 – Integrative`. Ask: a 20-minute demo, in both emails. Don't use the
+`/for/complex-chronic/` trial button as the ask: the email asks for 20 minutes, and the page's
+"Talk to a clinician first" button goes to `/book-demo/`. Section 3 doesn't give this list a size
+filter, so solo clinicians will be on it; the owner question on solos applies.
+
+### Don't say (this kit)
+
+The shared rules, plus, from `/for/complex-chronic/` and the site's rules for it:
+
+- **Any time saved, and anything that shortens a visit.** Not "in seconds" (step 02), not "two
+  lines instead of twenty pages" (step 01). The argument, if one is needed, is that Stream protects
+  the time spent thinking: re-reading, re-deriving, hunting for a decision already made.
+- **Outside-record filing as done:** no "files the relevant pieces under the right problem", no
+  "turns the box of records into a problem list", no "becomes a problem list you can read before
+  the first visit". Summarizing an upload is fine; filing is "something we're turning on practice
+  by practice".
+- **Plans beyond what Stream holds:** always "in Stream" or "from the first visit documented in
+  Stream", never the patient's whole history or the outside clinicians' plans.
+- **Step 03, "Nothing falls through a long interval":** it implies each pending lab, requested
+  record and follow-up is tracked to completion, which is plan item tracking, early access, and the
+  shared rules keep it out.
+- **Interpreting results or knowing the field's frameworks:** no mediator panels, consensus
+  criteria or scoring. The page's limits section says Stream does none of it; don't contradict it
+  by implication.
+- **Their EHR by name** (MDHQ, Cerbo, Charm, Elation). The card keeps the EHR for context only.
+- **Coding or ICD/CPT suggestions:** a different pitch, and these practices may not bill insurance.
+- **Adult-only nouns.** "Patient" covers both; never "your adult patients" or a line about a
+  subspecialist panel that leaves out the therapy notes and school reports of a child's chart.
+- **The referral story or the testimonial.** No customer names, practices or quotes, and the
+  network the first client came through stays out.
+- **A diagnosis list in Jake's voice** (MCAS, POTS, hEDS). Use a condition only when the card shows
+  the practice names it, and then only in `{personal_line}`.
+
+**Source for each claim:**
+- Email 1, record/project, doesn't scale or transfer, files each visit under the problems it
+  touches, every plan in order when you open it in Stream, works alongside any EHR: section 4a
+  (Vera-checked 24 Nov), `index.astro`, `/longitudinal-patient-tracking/`, `faqs.ts` limits group.
+- "After a dozen specialists": `clinician-intro.md`; `/for/complex-chronic/` step 01 ("the stack
+  from a dozen prior clinicians").
+- Every A&P for a problem, in order, in Stream: `/for/complex-chronic/` step 02 ("view every
+  Assessment & Plan you have written for it, in order").
+- Adult or child: `/for/complex-chronic/` hero ("Adults and children reach you") and the third FAQ.
+- New partner inheriting a patient carried for a decade: `/for/complex-chronic/` step 02 aside
+  ("how a new partner inherits a patient you have carried for a decade").
+- Outside records summarized on upload: `/for/complex-chronic/` step 01 ("Stream summarizes what
+  arrived"). Filing practice by practice: the shared rules (`document_excerpts` dark in ai-scribe),
+  not the page, which states it as done.
+- "What Stream doesn't do": `/for/complex-chronic/` limits section ("What Stream does not do").
+- 20 minutes: `/book-demo/`.
+
+---
+
 ## Variants: when the address isn't the clinician's
 
 **Draft, 29 Nov 2026. Penn, for Vera and the owner.** At about 10 of 25 qualified practices the only
@@ -570,11 +722,12 @@ add-on, "no integration project" moved to the scribe sentence, "in Stream" and "
 visit documented in Stream" added). Vera, 29 Nov 2026: PASS on the second read**, with
 integrative email 2 still held (see Hold below).
 
-**Hold: integrative email 2, both variants.** It says outside-record filing is turned on practice
+**Hold: integrative email 2, the kit's and both variants'.** It says outside-record filing is turned on practice
 by practice, but `/for/complex-chronic/` says filing is done (hero, step 01, feature cell, FAQ),
 while `document_excerpts` is dark in ai-scribe. Don't send it until that page says practice by
 practice, and add `/for/complex-chronic/` to D12 (its HIPAA trust items and trial-first button).
-Owner question. **Also before the manager variant goes out:** the owner confirms the Inlet fax
+Owner question. The kit's email 2 gives a `/longitudinal-patient-tracking/` fallback link; that
+one waits on D12 (`claude/marketing-lpt-filing`) instead. **Also before the manager variant goes out:** the owner confirms the Inlet fax
 catalog is synced to Stripe in prod (ai-scribe fax-billing-inlet-connect brief).
 
 ## Owner question: solo clinicians and a page with one button
@@ -594,11 +747,11 @@ true. Revisit after the first month if solo replies show the call is the obstacl
 
 ## Not in these kits
 
-- **Integrative / complex chronic** (`integrative`): its kit is next. Email lines only (the
-  `{practice_type_line}` already in `clinician-intro.md`, plus an email 2 variant), linking to
-  `/for/complex-chronic/`. No video, so no `/watch/` page. Never time saved; adult and paediatric.
-  It now has lines in both variants above (pass-along and manager, with an email 2 linking to
-  `/for/complex-chronic/`), but still no full kit.
+- **A video and `/watch/` page for integrative / complex chronic** (`integrative`). Its kit above
+  is email lines only: email 1 is section 4a with the `clinician-intro.md` line, and email 2
+  links to `/for/complex-chronic/` (held). There's no script in `video-scripts.md` for it, so it
+  has no video arm. If one is ever recorded: never time saved, adult and paediatric, outside
+  records first.
 - **`other`:** no kit and no outbound list.
 - **Stream's onboarding half** (spec #1616 (c), engineering's): kit visit types and the
   first-login proposals. Not built, and nothing here depends on it.
