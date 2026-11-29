@@ -293,9 +293,44 @@ recommendation changes to:
   emails yet.
 - **Revisit in January.** If role addresses get no replies, buy Apollo enrichment for the named
   person, at qualified practices only. That's about 1 credit each, not 1 per practice found.
-- **The real limit is the list, not the email.** Only 1 in 6 practices found qualified. Filter
-  for size before reading (Medicare group size, section 1), and in Dallas filter out solo
-  practices.
+- ~~**The real limit is the list, not the email.**~~ Superseded by the size decision below.
+
+### Re-scored with no lower size limit (29 Nov; same 44, nothing re-read)
+
+**Decision (2026-11-29, owner):** any size of independent clinical practice qualifies, from
+solo up to about 30 clinicians. The 3–10 range existed because cold calls and booked meetings
+cost about $500 per meeting; at the cost of an email, a small practice isn't a loss. Still
+required: operating, independent and clinician-led.
+
+| Of the 44 | Chattanooga | Dallas | Total |
+|---|---|---|---|
+| **Qualified, size counted on the team page** | **9 of 20** | **17 of 24** | **26 (59%)** |
+| Qualified as *likely* (size or clinic count not shown) | 4 | 0 | 4 |
+| Can't tell (owner, team or clinician-led not shown) | 2 | 1 | 3 |
+| Not independent | 1 | 0 | 1 |
+| Not a target practice (wound care; a suite landlord) | 0 | 2 | 2 |
+| Not operating, or no website | 4 | 4 | 8 |
+
+Two of the 26 are one physician with two websites. Treat them as one practice when sending.
+
+**Email among the 26:**
+
+| Source | Named | Role | Form only | None | Any usable address |
+|---|---|---|---|---|---|
+| Practice's own site | 2 | 14 | 9 | 1 | **16 of 26 (62%)** |
+| Apollo (verified, named person) | 17 | — | — | 9 none | **17 of 26 (65%)** |
+| Either | | | | | **22 of 26 (85%)** |
+
+- **All 17 Apollo addresses** are on the site's domain, or on a domain the site itself shows.
+- **Signals at the 26:** 7 taking new patients, 1 newly opened location, 0 hiring a clinician
+  or manager (2 general careers pages).
+- **Time:** median 2 minutes per practice, unchanged.
+
+**D1 on these numbers:** own sites give a usable address at 62%, well over section 5's third,
+so emails stay public-only. Apollo adds a named person, and reaches 6 of the 10 where the site
+has only a form or nothing. Enrich only those, at about 1 credit each (6 credits here). The
+yield is now set by how many practices Apollo's search finds, so read more of them rather than
+filtering harder. The domain check still comes first: it would have dropped 6 of 44 in seconds.
 
 ---
 
@@ -310,7 +345,8 @@ that spec; it doesn't define a second one.
 **The spec's rules this plan follows:**
 - **Six clinician types, by these exact slugs:** `post_acute`, `dpc`, `integrative`,
   `pediatrics`, `primary_care`, `other`. The first that fits wins, in that order. They are stored
-  in a HubSpot `clinician_type` dropdown. "3–10 clinicians" is a list filter, not a type.
+  in a HubSpot `clinician_type` dropdown. Size is a list filter, not a type: the spec says
+  3–10, and the owner widened it to about 1–30 on 29 Nov (section 1c); the spec still reads 3–10.
 - **Office address, phone, fax and practice size go on the card from the practice's own website
   only, never from the NPI registry.** An NPI phone may be used to *match* a listing to a
   registry record. It is never stored: not on the card, in a report, in HubSpot or in an agent's
@@ -441,7 +477,7 @@ The full table with sources is in ai-scribe, `docs/research/prospecting-data-sou
 |---|---|---|
 | D1 | **Emails: public sources only, or a vendor** | **Decide after Monday's re-run.** If the practices' own sites give a usable email for at least about a third of qualified practices, stay public-only. If not, buy **Hunter Starter** ($49/month, monthly, 2,000 credits; price from snippets, check before paying), with Apollo's free tier as the comparison. Not Definitive Healthcare (quote-only, estimated $25k–60k a year) or IQVIA OneKey (quote-only, built for pharma). Not bought lists (not researched; registry records already go stale, as the test showed). Doximity doesn't sell its data. |
 | D2 | **The approval model** | **One list a day, approve, edit or skip per row**, as PR 133 designed: a Gmail draft to you only, with each card above its email. Up to 10 rows a day in the first month. New here: approving a row also sets a HubSpot property, which becomes the only thing that lets a row be sent. Approval by rule ("send every row that meets X") only after two months, and only if you rarely skip. |
-| D3 | **Where to start** | **Independent primary care, 3–10 clinicians, Texas.** In the test, Texas kept 11 of 25 practices through the exclusions and New Jersey kept 6, because so much of New Jersey primary care is now system-owned. The Texas sample covers names A–C only, so Monday's re-run is the first check; revisit, and add a second state, after the first month. |
+| D3 | **Where to start** | **Independent primary care, any size up to about 30 clinicians, Texas.** **Decision (2026-11-29):** the owner removed the lower size limit and set the ceiling at about 30 (section 1c). In the test, Texas kept 11 of 25 practices through the exclusions and New Jersey kept 6, because so much of New Jersey primary care is now system-owned. The Texas sample covers names A–C only, so Monday's re-run is the first check; revisit, and add a second state, after the first month. |
 | D4 | **Network access for research** | **Yes, two changes.** **(a) Done 27 Nov.** Allow `data.cms.gov` and `download.cms.gov` in this environment, so the finder can read Medicare's files and the registry's monthly file. (b) A separate personal environment, "Prospect research", whose network can open any website. Only the research routine uses it, because practice websites can't be listed in advance. You create (b) in Settings; the session tools can only add named hosts. **(c)** Allow `huggingface.co` and `overpass-api.de`, for Foursquare's open places data and OpenStreetMap (section 1b). |
 | D5 | **A do-not-contact property in HubSpot** | **Yes.** Owen found none. Today only 8 contacts carry HubSpot's own unsubscribe flag (Owen), probably because almost nothing is sent through HubSpot marketing email. A "please stop" reply to a one-to-one email would otherwise never be recorded. One checkbox, `do_not_contact`, set the same day, and checked before every batch. |
 | D6 | **The privacy paragraph for prospects** | **Yes, before 5 Jan**, with Lane's draft in section 4. **Choose the retention period**; 12 months is in the draft, and the policy and the practice must match. Have counsel read it with the items in section 4. |
