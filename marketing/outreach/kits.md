@@ -389,6 +389,192 @@ script (d). Record/project: `/longitudinal-patient-tracking/`. Round-on-a-collea
 
 ---
 
+## Variants: when the address isn't the clinician's
+
+**Draft, 29 Nov 2026. Penn, for Vera and the owner.** At about 10 of 25 qualified practices the only
+address is a role inbox (info@, hello@, office@, frontdesk@), a named practice manager or operations
+lead, or a contact form. These are two variants of email 1, and of email 2 where it changes. The
+shared rules above bind every line. Footer as section 4a.
+
+**Solo practice, role inbox only:** the clinician probably reads it, so send the clinician's email 1
+with their name, not the pass-along.
+
+**Post-acute:** use a variant only for the clinician's own medical group. Never a facility's front
+desk or administrator (section 3: email the clinician, not the facility).
+
+**Contact form:** use the pass-along. Owen drafts the text; the owner pastes it in. If the form caps
+length, drop `{personal_line}` first.
+
+**Fields both variants add:**
+
+| Field | Filled from | If nothing true is on the record |
+|---|---|---|
+| `{clinician_name}` | The practice's own team page only, as it writes the name ("Dr. Reyes") | No variant: don't email |
+| `{first_name}` (manager only) | The manager's name on the practice's site | "Hi," with no name |
+
+**Links and the test.** One link per email, as in the kits. Tag them `utm_content=<arm>-pa-e1` and
+`<arm>-mg-e1` (and `-e2`), so these replies stay out of the T1 counts: the reader isn't the
+clinician the arm was assigned to. *For the owner:* count them separately in the test log.
+
+**Email 3 isn't sent in either variant.** It's written to someone who keeps the list by hand. Two
+emails to an inbox that isn't the clinician's is enough. *Recommendation, for the owner.*
+
+### Variant 1: pass-along (role inbox or front desk)
+
+The person who opens it doesn't have to read, judge or answer it. The note below the line is the
+clinician's email 1, short enough to forward as is.
+
+**Subject:** A note for {clinician_name}
+**Preview:** Short, from one physician to another. Fine to forward as is.
+
+> Hi,
+>
+> I'm Jake Kantrowitz, an internist and co-founder of River Records. Could you pass the note below to {clinician_name}? It's short and fine to forward as is. If that's not how your office handles mail like this, just delete it.
+>
+> Thank you,
+> Jake
+>
+> ---
+>
+> Hi {clinician_name},
+>
+> {personal_line} Most good clinicians I know keep each patient's problems, plans and loose ends by hand, in their notes. It works. It doesn't scale past the patients you remember, and it doesn't transfer: a partner covering for you starts from scratch. {practice_type_line}
+>
+> Your EHR keeps the record. Stream keeps the project. It's an AI scribe that files each visit under the problems it touches, so every plan for a problem is there, in order, when you open it in Stream. It works alongside any EHR.
+>
+> If that sounds familiar, I'd value 20 minutes: {link} Or just reply.
+>
+> If this isn't useful, tell me and I won't write again.
+>
+> Jake Kantrowitz, MD, PhD
+
+`{link}` is the kit's email 1 link for the arm (the `/watch/` page sentence, or `/book-demo/`), with
+`utm_content=<arm>-pa-e1`. `{personal_line}` is about the clinician, from the practice's site.
+
+**Email 2, day 4, same thread:**
+
+> Hi,
+>
+> One short follow-up for {clinician_name}, in case the first note didn't reach them. Again, fine to forward as is or to delete.
+>
+> Jake
+>
+> ---
+>
+> Hi {clinician_name},
+>
+> {the kit's email 2, from "One question I should have led with" through "I won't write again."}
+>
+> Jake
+
+The kit's email 2 link carries `utm_content=<arm>-pa-e2`. Same D12 hold as the kits: no email 2
+before `claude/marketing-lpt-filing` merges.
+
+**Per-kit lines (pass-along).** The note is the clinician's, so each kit's own lines carry over.
+
+| Kit | `{practice_type_line}` | Email 2 |
+|---|---|---|
+| Primary care | The kit's line, unchanged | Section 4a, CKD |
+| DPC | The DPC kit's new line | DPC kit (i) or (ii), by practice size |
+| Pediatrics | The kit's line, unchanged | Section 4a, "a child's asthma" |
+| Post-acute | The kit's line, unchanged | Post-acute kit, round-on-a-colleague |
+| Integrative | `clinician-intro.md`: With patients who come to you after a dozen specialists, that picture is most of the work. | See below |
+
+**Integrative email 2 (both variants link here).** *New, for Vera.* The note's second paragraph:
+
+> In Stream, each visit's Assessment & Plan is filed under its problem, so you can open a problem and read every plan you've written for it in Stream, in order, whether the patient is an adult or a child. Stream also summarizes the outside records you upload; filing their contents under problems is something we're turning on practice by practice. This page lays it out, including what Stream doesn't do: https://www.riverrecords.ai/for/complex-chronic/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-pa-e2
+
+Its question line: "when a new partner picks up a patient you've carried for a decade, how do they
+find your plan for their workup? Usually it means reading years of notes." For a solo practice, use
+the DPC (ii) shape: "for the patient you see a few times a year, where do you find your last plan for
+their workup?"
+
+**Claims (pass-along)**, each already made elsewhere: record/project, doesn't scale or transfer,
+files each visit under its problems, every plan in order, works alongside any EHR: section 4a and
+`/longitudinal-patient-tracking/`, `faqs.ts`. Integrative: every A&P for a problem in order, adults
+and children, a new partner inheriting a patient carried for a decade: `/for/complex-chronic/`
+(steps 01–02, hero). Outside records summarized, filing practice by practice: shared rules and
+`/for/complex-chronic/` step 01 (which states filing as done; the email says practice by practice).
+
+### Variant 2: manager (practice manager, administrator, operations lead)
+
+Often the buyer in a small practice. It leads with two jobs a manager owns: getting outside records
+to the right patient and clinician, and making sure a covering or new clinician can pick up a
+patient. No video arm: the scripts are written to clinicians, so the link is always `/book-demo/`.
+
+**Subject:** Outside records, and picking up a colleague's patients
+**Preview:** Your EHR keeps the record. Who keeps the rest?
+
+> Hi {first_name},
+>
+> We haven't met. I'm an internist and I co-founded River Records. {personal_line}
+>
+> Two jobs usually land on whoever runs the practice: getting each outside fax to the right patient and the right clinician, and making sure a clinician who is covering, or new, can pick up a patient's plan. {practice_type_line}
+>
+> Stream is an AI scribe that files each visit under the problems it touches, so a covering or new clinician opens the same problem view as the patient's usual clinician, with who wrote each entry, from the first visit documented in Stream. It works alongside any EHR, with no integration project: the note pastes in. Stream Inlet, our add-on for faxes and outside records, summarizes each one, matches it to a patient for your front desk to confirm, and assigns a clinician to review it.
+>
+> If either is on your list, I'd value 20 minutes: https://www.riverrecords.ai/book-demo/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-mg-e1 If it's {clinician_name}'s call, forward this to them, or just reply.
+>
+> If this isn't useful, tell me and I won't write again.
+>
+> Jake
+
+`{personal_line}` is about the practice or the person's role there, never the person otherwise.
+About 130 words with every field filled; if it runs over, drop `{practice_type_line}` first.
+Solo practice with a manager: drop `{practice_type_line}`; the fax half still stands.
+
+**Email 2, day 4, same thread:**
+
+> Hi {first_name},
+>
+> One question I should have led with: when a clinician is out and a colleague sees their patient, how does the colleague find the plan for {condition}? Usually it means reading back through notes.
+>
+> In Stream, each visit's Assessment & Plan is filed under its problem. The covering clinician opens the same problem view, with who wrote each entry. This page lays it out, including what Stream doesn't do: https://www.riverrecords.ai/longitudinal-patient-tracking/?utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1&utm_content=<arm>-mg-e2
+>
+> If this isn't useful, tell me and I won't write again.
+>
+> Jake
+
+Same D12 hold: not before `claude/marketing-lpt-filing` merges.
+
+**Per-kit lines (manager).** *All new, for Vera.*
+
+| Kit | `{practice_type_line}` | `{condition}` in email 2 |
+|---|---|---|
+| Primary care | In a group, that's every covering shift and every new hire who inherits a panel. | a patient's CKD |
+| DPC | In a membership practice, members expect whoever they see to know their history, including a clinician who just joined. | a member's diabetes |
+| Pediatrics | In pediatrics, a family expects whoever sees their child to know the history, whichever clinician is in that day. | a child's asthma |
+| Post-acute | With residents seen by several clinicians across shifts, every admission arrives with outside records and the handoff is where things get lost. | a resident's heart failure ("when a colleague rounds on another's residents") |
+| Integrative | With patients, adults and children, who arrive after years of subspecialists, the records come before the patient does, and a new partner inherits patients carried for a decade. | Email 2 links to `/for/complex-chronic/` instead: "how does a new partner find the plan for a patient's long workup?", then the integrative second paragraph above, with `<arm>-mg-e2` |
+
+**Claims (manager)**, each already made on a product page:
+- Each visit filed under its problems; a covering or new clinician opens the same problem view with
+  who wrote each entry: `/longitudinal-patient-tracking/` ("The handoff is where it shows"), section 4a.
+- Faxes and uploads summarized, matched to a patient for the front desk to confirm, assigned to a
+  clinician to review: `/intake/` (steps 03 and 05: "Front-desk staff see each document beside
+  Stream's proposed match, confirm it or create the patient, and assign the reviewing clinician").
+- Works alongside any EHR, no integration project, the note pastes in:
+  `/longitudinal-patient-tracking/` ("What Stream is not"), `faqs.ts`.
+- Post-acute "every admission arrives with outside records": post-acute kit, script (d).
+- Integrative line: `/for/complex-chronic/` (hero "chart arrives before they do", step 02 new partner).
+- DPC and pediatrics lines: no product claim; DPC kit email 2 (i) and `/for/pediatrics/` for the framing.
+
+**Kept out of the manager variant on purpose:** the practice task list on
+`/features/task-management/` (it pulls toward plan item tracking, early access, and the primary care
+kit already rules out the follow-up task list); Huddle's HCC flags (a coding pitch); Inlet's price;
+outside-record filing under problems as done.
+
+**Vera, 29 Nov 2026: FAIL on round 1 of this section; her fixes applied (Inlet named as an
+add-on, "no integration project" moved to the scribe sentence, "in Stream" and "from the first
+visit documented in Stream" added).** Not yet re-read by Vera.
+
+**Hold: integrative email 2, both variants.** It says outside-record filing is turned on practice
+by practice, but `/for/complex-chronic/` says filing is done (hero, step 01, feature cell, FAQ),
+while `document_excerpts` is dark in ai-scribe. Don't send it until that page says practice by
+practice, and add `/for/complex-chronic/` to D12 (its HIPAA trust items and trial-first button).
+Owner question. **Also before the manager variant goes out:** the owner confirms the Inlet fax
+catalog is synced to Stripe in prod (ai-scribe fax-billing-inlet-connect brief).
+
 ## Owner question: solo clinicians and a page with one button
 
 The spec (#1616 (b)) and section 3 say a solo clinician's ask is the trial, not a demo. Every
@@ -409,6 +595,8 @@ true. Revisit after the first month if solo replies show the call is the obstacl
 - **Integrative / complex chronic** (`integrative`): its kit is next. Email lines only (the
   `{practice_type_line}` already in `clinician-intro.md`, plus an email 2 variant), linking to
   `/for/complex-chronic/`. No video, so no `/watch/` page. Never time saved; adult and paediatric.
+  It now has lines in both variants above (pass-along and manager, with an email 2 linking to
+  `/for/complex-chronic/`), but still no full kit.
 - **`other`:** no kit and no outbound list.
 - **Stream's onboarding half** (spec #1616 (c), engineering's): kit visit types and the
   first-login proposals. Not built, and nothing here depends on it.
