@@ -722,11 +722,10 @@ add-on, "no integration project" moved to the scribe sentence, "in Stream" and "
 visit documented in Stream" added). Vera, 29 Nov 2026: PASS on the second read**, with
 integrative email 2 still held (see Hold below).
 
-**Hold: integrative email 2, the kit's and both variants'.** Filing: cleared once the
-/for/complex-chronic/ fix (including the meta description) merges, on branch
-`claude/marketing-prospect-research-w0wf3n`. Still waiting on the owner's D12 call for that page:
-its "HIPAA Compliant" trust items and trial-first button. The /longitudinal-patient-tracking/
-fallback waits on `claude/marketing-lpt-filing` instead. **Also before the manager variant goes
+**Hold: integrative email 2, the kit's and both variants'.** Lifts when PR 139 (the
+/for/complex-chronic/ filing fix) merges. D12 for that page is settled: the owner keeps the
+"HIPAA Compliant" badge and the trial button (29 Nov). The /longitudinal-patient-tracking/
+fallback still waits on `claude/marketing-lpt-filing`. **Also before the manager variant goes
 out:** the owner confirms the Inlet fax catalog is synced to Stripe in prod (ai-scribe
 fax-billing-inlet-connect brief).
 

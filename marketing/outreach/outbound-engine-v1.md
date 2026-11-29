@@ -454,7 +454,7 @@ single complaint is worth reading closely.
 | D9 | Record four videos | **Primary care first** (T1 can start with one type), then the rest before T3. About 10 minutes each with retakes; this isn't a measured figure. |
 | D10 | Let research reach the NPI registry | **Yes:** allow `npiregistry.cms.hhs.gov` in this cloud environment's network settings. It's one public government host. Without it, cards rely on practice websites alone. |
 | D11 | Create the five HubSpot contact properties (section 2) and reconnect HubSpot with notes and lists permissions | **Yes.** Without the properties, cards have nowhere to live. Without the reconnect, Owen can't read lists or past notes (he couldn't today). |
-| D12 | The time and "HIPAA Compliant" lines on `/for/snf/`, `/for/dpc/`, `/for/pediatrics/` (section 5) | **Review before 5 Jan.** Either soften them, or link the `/watch/` pages to `/longitudinal-patient-tracking/` instead of `/for/*`. That page carries none of them. |
+| D12 | The time and "HIPAA Compliant" lines on `/for/snf/`, `/for/dpc/`, `/for/pediatrics/` (section 5) | **Review before 5 Jan.** Either soften them, or link the `/watch/` pages to `/longitudinal-patient-tracking/` instead of `/for/*`. That page carries none of them. **Decision (2026-11-29, owner), `/for/complex-chronic/` only:** leave the "HIPAA Compliant" badge and keep the trial as its main button. The other three pages are still open. |
 | D13 | Ad identification in the footer (CAN-SPAM requires one) | **Answered 27 Nov:** "This is a sales email from River Records." added to the footer in section 4a. Counsel to confirm the wording (Lane; `prospecting-pipeline.md`, section 4). |
 
 ---
