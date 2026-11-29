@@ -68,7 +68,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'What happens to documents that arrive by fax?',
-        a: 'With Stream Inlet, inbound faxes and uploaded records are read, summarized, and their clinical content filed under the problems it concerns, with every extracted fact linking back to the page it came from. Nothing is auto-filed into the chart without review.',
+        a: 'With Stream Inlet, inbound faxes and uploaded records are read and summarized, matched to a patient for your staff to confirm, and assigned to a clinician to review. Filing their clinical content under the problems it concerns, linked to the page it came from, is something we’re turning on practice by practice. Nothing is auto-filed into the chart without review.',
       },
       {
         q: 'Does it work in languages other than English?',
