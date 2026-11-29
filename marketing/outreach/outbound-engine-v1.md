@@ -213,8 +213,15 @@ For pediatrics, use "a child's asthma" in place of "a patient's CKD". Vera appro
 >
 > Jake
 
-**Footer on all three:** Jake Kantrowitz, MD, PhD · Co-Founder & CEO, River Records ·
-{postal_address} · "Don't want these? Reply 'unsubscribe' and you won't hear from us again."
+**Footer on all three** (and on every kit variant):
+
+> Jake Kantrowitz, MD, PhD · Co-Founder & CEO, River Records · {postal_address}
+> This is a sales email from River Records. Don't want these? Reply "unsubscribe" and you won't hear from us again.
+
+The second line's first sentence is the ad identification CAN-SPAM requires (D7 in
+`prospecting-pipeline.md`, Lane's suggested wording, drafted 29 Nov). It sits in the footer so
+the body still reads as one person writing to another. **For counsel to confirm**, with the rest
+of section 4's list. `{postal_address}` is still D6 here: a business address, not a home one.
 
 **Where the claims come from** (Vera's sources): record/project, `index.astro` and
 `/longitudinal-patient-tracking/`. Hand-kept system doesn't scale or transfer, the same two pages.
