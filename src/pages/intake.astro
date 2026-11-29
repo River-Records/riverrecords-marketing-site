@@ -69,11 +69,11 @@ const faqs = [
   },
   {
     q: 'Does Stream update the chart automatically?',
-    a: 'No, and that’s deliberate. Every excerpt, medication list, and proposed task waits for a human decision. Stream’s job is to put the right thing in front of the right person, ready to accept in one click.',
+    a: 'No, and that’s deliberate. Every summary, patient match and review assignment waits for a person, and so do excerpts, document medications and proposed tasks where they’re on (we’re turning them on practice by practice). Stream’s job is to put the right thing in front of the right person, ready to accept in one click.',
   },
   {
     q: 'Does it reconcile our medication list?',
-    a: 'No. Stream shows the medications each document mentions, tells you it’s that one document’s view, and leaves reconciliation to you. A reconciled patient medication list is on the roadmap.',
+    a: 'No. Where document medications are on (we’re turning them on practice by practice), Stream shows the medications each document mentions, tells you it’s that one document’s view, and leaves reconciliation to you. A reconciled patient medication list is on the roadmap.',
   },
   {
     q: 'Can I upload documents that didn’t come by fax?',
@@ -89,6 +89,8 @@ const faqs = [
   },
 ];
 
+const EA = 'Early access: we’re turning excerpts, document medications and proposed tasks on practice by practice.';
+
 const trustPoints = [
   { lead: 'Excerpts can’t leak into your note.', rest: ' Structurally prevented, enforced by the build.' },
   { lead: 'Every fact traces to a highlighted sentence on the page', rest: ' — not a citation number.' },
@@ -96,15 +98,15 @@ const trustPoints = [
   { lead: 'Multi-patient fax batches are detected and held', rest: ', not silently split into the wrong charts.' },
   { lead: 'Nothing is auto-filed.', rest: ' Excerpts, medications, and tasks all wait for a human decision.' },
   { lead: 'Nothing labeled as loss loses anything.', rest: ' “No action” and “Dismiss” both preserve the data, and both tell you where it’s still visible.' },
-  { lead: 'Outside content lands under the problem it’s about', rest: ', not in a documents folder.' },
+  { lead: 'Outside content lands under the problem it’s about', rest: ', not in a documents folder, where excerpts are on.' },
   { lead: 'A carrier retry never creates a duplicate.', rest: '' },
   { lead: 'Each practice’s data is isolated in its own database', rest: ', and carrier credentials are write-only — never displayed again after entry.' },
 ];
 ---
 <Base
-  title={`${PRODUCT} — Faxes and records, filed under the problem they’re about`}
-  description="Stream reads inbound faxes and uploads, files them to the right patient, and sorts their content under the problems it belongs to. Every fact links to its page."
-  ogImage="/intake/og-intake.png">
+  title={`${PRODUCT} — Faxes and records, read and routed to the right patient`}
+  description="Stream reads and summarizes inbound faxes and uploads, matches each to the right patient for your staff to confirm, and assigns a clinician to review it. Filing under problems is something we’re turning on practice by practice."
+  ogImage="/og-default.png">
 
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
@@ -123,6 +125,8 @@ const trustPoints = [
 .intake-page h1, .intake-page h2, .intake-page h3 { font-family: var(--font-serif); }
 .ic { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
 .ic-narrow { max-width: 720px; margin: 0 auto; padding: 0 28px; }
+/* Early-access line for outputs switched on practice by practice */
+.ea-note { font-size: 0.88rem; line-height: 1.6; color: var(--ink-muted); border-left: 3px solid var(--accent); padding: 2px 0 2px 12px; margin: 10px 0 16px; max-width: 60ch; }
 .il {
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -765,7 +769,7 @@ const trustPoints = [
   <div class="ic">
     <div class="hero-eyebrow">{avail.eyebrow}</div>
     <h1>Your fax line, finally connected to the chart.</h1>
-    <p class="hero-sub">{PRODUCT} reads every fax and upload, files it to the right patient, and lays its clinical content out under the problems it belongs to — each fact one click from the sentence it came from. Nothing is filed, written, or actioned without a human decision.</p>
+    <p class="hero-sub">{PRODUCT} reads and summarizes every fax and upload, matches it to the right patient for your staff to confirm, and puts it in front of the clinician who should review it. Laying its clinical content out under the problems it belongs to, each fact one click from the sentence it came from, is something we’re turning on practice by practice. Nothing is filed, written, or actioned without a human decision.</p>
     <div class="hero-actions">
       <a href={demoUrl} class="ib-primary" data-intake-cta="hero">Book a demo →</a>
       <a href="#s4" class="ib-secondary" data-intake-cta="hero-how">See how it works</a>
@@ -805,6 +809,7 @@ const trustPoints = [
         <h2>Documents are sources, not containers.</h2>
         <p>Most systems attach a document to a chart, or worse, turn it into a visit that never happened in your clinic.</p>
         <p>Stream projects a document onto the patient’s <strong>problems</strong>. A discharge summary touching diabetes, hypertension, and CKD produces three excerpts, one under each problem, each labeled with who wrote it. Each problem then reads as one view: your notes and the outside world’s, in order, marked by source.</p>
+        <p class="ea-note">{EA}</p>
       </div>
       <figure class="reframe-figure">
         <svg viewBox="0 0 420 300" role="img" aria-labelledby="reframe-svg-title">
@@ -861,6 +866,7 @@ const trustPoints = [
       <h2>Every fact, one click from the page it came from.</h2>
       <p>Before Stream reads a word, it records where every sentence sits on every page. So a fact on the Huddle isn’t a footnote: click it, and the source PDF opens scrolled to that sentence, highlighted.</p>
       <p class="provenance-kicker">No fact on this screen has to be taken on faith.</p>
+      <p class="ea-note">{EA}</p>
     </div>
 
     <div class="provenance-stage">
@@ -947,6 +953,7 @@ const trustPoints = [
         <div class="how-step-num">06</div>
         <h3>The clinical content comes out.</h3>
         <p>Excerpts, medications, and proposed follow-ups — each described below.</p>
+        <p class="ea-note">{EA}</p>
       </div>
 
     </div>
@@ -958,7 +965,7 @@ const trustPoints = [
   <div class="ic">
     <div class="il">WATCH IT</div>
     <h2>A chest CT, start to filed.</h2>
-    <p class="s-watch-lede">Jake uploads a real radiology report and follows it through to an excerpt under a pulmonary nodule, linked back to the highlighted source.</p>
+    <p class="s-watch-lede">Jake uploads a real radiology report and follows it through to an excerpt under a pulmonary nodule, linked back to the highlighted source. Excerpts are early access: we’re turning them on practice by practice.</p>
     <LoomEmbed video={videoByKey('intake')} variant="wide" caption={false} context="intake" />
   </div>
 </section>
@@ -970,6 +977,7 @@ const trustPoints = [
       <div>
         <div class="il">OUTPUT 1 — EXCERPTS</div>
         <h2>Excerpts land on the problem they’re about.</h2>
+        <p class="ea-note">{EA}</p>
         <p>One per document, per problem: <strong>what the data says</strong>, <strong>what was done</strong>, <strong>what happens next</strong>, plus ICD codes where the document gives them.</p>
         <p><strong>Extracted, not written.</strong> Every fact is checked against a verbatim span of the source. Anything that can’t be grounded is dropped.</p>
         <p><strong>Merged with your problems.</strong> “Attention deficit” snaps onto your existing “Attention deficit hyperactivity disorder” instead of spawning a near-duplicate. A problem you have no note for gets its own row.</p>
@@ -1033,6 +1041,7 @@ const trustPoints = [
       <div>
         <div class="il">OUTPUT 2 — MEDICATIONS</div>
         <h2>What the document says about medications. Not a reconciled list — and we say so.</h2>
+        <p class="ea-note">{EA}</p>
         <p>Every medication a document mentions, verified against the source. Click a drug, land on that line of the PDF.</p>
         <p>The list appears only in <strong>Review Required</strong>, never on the problem view — under a problem list it would read as <em>the current regimen</em>, and it’s one document’s snapshot, possibly months stale. One Dismiss clears the group, per user and reversibly.</p>
         <p>There’s no Accept button, on purpose: it would imply a write to a reconciled medication list that doesn’t happen.</p>
@@ -1083,6 +1092,7 @@ const trustPoints = [
       <div>
         <div class="il">OUTPUT 3 — PROPOSED TASKS</div>
         <h2>Three real follow-ups, not thirty plausible ones.</h2>
+        <p class="ea-note">{EA}</p>
         <p>Only what the document actually asks for — <em>“Repeat BMP in 1–2 weeks”</em>, <em>“Refer to cardiology for stress echo”</em> — each with its problem and <strong>the exact quote that justifies it</strong>. Timeframes come verbatim, or stay empty. We don’t invent urgency.</p>
         <p><strong>The quality bar is the feature.</strong> No quote, no task. Ongoing medications, boilerplate, plan summaries and duplicates are left out, and for many documents the right answer is an empty list.</p>
         <p><strong>Nothing is created behind your back.</strong> Accept, edit or delete, then one Save commits it, with a conflict check between reviewers. Accepted tasks go to a named assignee.</p>
@@ -1128,7 +1138,7 @@ const trustPoints = [
       <div>
         <div class="il">OUTPUT 4 — THE SUMMARY</div>
         <h2>Sometimes you want the document, not the facts.</h2>
-        <p>Every document gets a short clinical summary — enough to know what arrived without opening twelve pages — beside its excerpts, medications and tasks.</p>
+        <p>Every document gets a short clinical summary — enough to know what arrived without opening twelve pages — beside its excerpts, medications and proposed tasks where they’re on.</p>
         <p><strong>Include in note</strong> adds it, or the whole document, to your Scratchpad, marked with its source. Like everything on this page, nothing happens on its own.</p>
       </div>
       <div class="mock">
@@ -1175,6 +1185,7 @@ const trustPoints = [
         <li class="trust-item"><strong>{point.lead}</strong>{point.rest}</li>
       ))}
     </ol>
+    <p class="ea-note">{EA}</p>
   </div>
 </section>
 
@@ -1183,7 +1194,7 @@ const trustPoints = [
   <div class="ic">
     <div class="il">ONE SURFACE, THREE DOORS</div>
     <h2>Learn the review panel once.</h2>
-    <p class="doors-lede">The same panel is mounted in three places, with everything available at each: excerpts, medications, proposed tasks, the summary, mark-reviewed, and reassign.</p>
+    <p class="doors-lede">The same panel is mounted in three places, with everything available at each: the summary, mark-reviewed and reassign, plus excerpts, medications and proposed tasks where they’re on.</p>
     <div class="doors-grid">
       <div class="door-card">
         <h3>Documents</h3>

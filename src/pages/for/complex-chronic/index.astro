@@ -84,11 +84,11 @@ const faqs = [
   },
   {
     q: "What happens to the records a new patient brings with them?",
-    a: "Upload a consult PDF, paste free text, or take in a fax. Stream summarizes it and files the relevant pieces under the right problem. A 300-page stack from a dozen prior clinicians becomes a problem list you can actually read before the first visit.",
+    a: "Upload a consult PDF, paste free text, or take in a fax. Stream summarizes it when it comes in, so a 300-page stack from a dozen prior clinicians becomes something you can actually read before the first visit. Filing what each record says under the right problem, linked to the page it came from, is something we’re turning on practice by practice.",
   },
   {
     q: "Does this work for a paediatric developmental or integrative practice?",
-    a: "Yes, and for the same reason it works for adult complex chronic care. A child seen from infancy through adolescence accumulates neuropsych evaluations, school reports, and notes from speech, occupational and psychological therapy — the same multi-source record problem, over a longer relationship. Stream files each of them under the problem it belongs to, and the resulting problem list is also how a clinician joining the practice picks up a patient somebody else has carried for years.",
+    a: "Yes, and for the same reason it works for adult complex chronic care. A child seen from infancy through adolescence accumulates neuropsych evaluations, school reports, and notes from speech, occupational and psychological therapy — the same multi-source record problem, over a longer relationship. Stream summarizes each one as it arrives (filing its contents under problems is something we’re turning on practice by practice), and the problem list built from every visit you document in Stream is also how a clinician joining the practice picks up a patient somebody else has carried for years.",
   },
   {
     q: "Does Stream work with MDHQ, Cerbo, Charm or Elation?",
@@ -110,7 +110,7 @@ const jsonLd = {
     {
       "@type": "MedicalWebPage",
       "name": "AI Medical Scribe for Complex Chronic and Integrative Practice",
-      "description": "Stream is an AI medical scribe built for practices treating complex, multi-system chronic illness. It files every visit under the medical problem it belongs to and turns inbound outside records into a readable problem list.",
+      "description": "Stream is an AI medical scribe built for practices treating complex, multi-system chronic illness. It files every visit under the medical problem it belongs to and summarizes inbound outside records so they can be read before the first visit.",
       "medicalAudience": {
         "@type": "MedicalAudience",
         "audienceType": "Clinician",
@@ -132,7 +132,7 @@ const jsonLd = {
 ---
 <Page readable="specialty"
   title="AI Medical Scribe for Complex Chronic Illness — Stream"
-  description="Stream is the AI scribe for practices treating complex, multi-system chronic illness. It turns the records a new patient arrives with into a problem list, and keeps a months-long workup visible instead of scattered across dated notes. 30-day free trial.">
+  description="Stream is the AI scribe for practices treating complex, multi-system chronic illness. It summarizes the records a new patient arrives with so you can read them before the first visit, and keeps a months-long workup visible instead of scattered across dated notes. 30-day free trial.">
 
 <Fragment slot="head">
   <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
@@ -243,7 +243,7 @@ const jsonLd = {
 <!-- HERO -->
 <HeroSection
   eyebrow="Built for integrative & complex chronic practice"
-  sub="Mast cell disease, dysautonomia, Ehlers-Danlos, tick-borne illness, autoimmunity, long COVID, PANS/PANDAS. Adults and children reach you after years and many clinicians, carrying records to match. Stream files all of it by medical problem, so the thread you are following stays visible across a workup that runs for months — or a relationship that runs for a decade."
+  sub="Mast cell disease, dysautonomia, Ehlers-Danlos, tick-borne illness, autoimmunity, long COVID, PANS/PANDAS. Adults and children reach you after years and many clinicians, carrying records to match. Stream files every visit by medical problem, so the thread you are following stays visible across a workup that runs for months — or a relationship that runs for a decade."
   primaryLabel="Start free for 30 days"
   secondaryHref="/book-demo/"
   secondaryLabel="Talk to a clinician first"
@@ -292,8 +292,8 @@ const jsonLd = {
       <div class="how-step reveal">
         <div class="how-step-copy">
           <div class="how-step-num">Step 01 — Before the first visit</div>
-          <h3>Turn the box of records into a problem list.</h3>
-          <p>Upload the consult PDFs, the neuropsych evaluation, the school report; paste the free text; take in the fax. Stream summarizes what arrived and files the relevant pieces under the problem each one belongs to. The stack from a dozen prior clinicians, or from a decade of speech, occupational and psychological therapy, becomes something you can read before the patient sits down — two lines instead of twenty pages, per problem.</p>
+          <h3>Read the box of records before the first visit.</h3>
+          <p>Upload the consult PDFs, the neuropsych evaluation, the school report; paste the free text; take in the fax. Stream summarizes what arrived, so the stack from a dozen prior clinicians, or from a decade of speech, occupational and psychological therapy, becomes something you can read before the patient sits down. Filing the relevant pieces under the problem each one belongs to, linked to the page it came from, is something we’re turning on practice by practice.</p>
           <p class="how-step-aside">The intake is the work. This is the step the other specialty pages treat as a footnote.</p>
         </div>
         <div class="how-step-visual">
@@ -307,7 +307,7 @@ const jsonLd = {
         <div class="how-step-copy">
           <div class="how-step-num">Step 02 — Across the workup</div>
           <h3>See one problem across the whole workup.</h3>
-          <p>Open any problem and view every Assessment &amp; Plan you have written for it, in order, plus an on-demand recap of how it evolved. What you tried, what you ruled out, and why you moved on — recoverable in seconds rather than reconstructed from memory at the start of every visit.</p>
+          <p>Open any problem and view every Assessment &amp; Plan you have written for it, in order, plus an on-demand recap of how it evolved. What you tried, what you ruled out, and why you moved on — recoverable rather than reconstructed from memory at the start of every visit.</p>
           <p class="how-step-aside">Also how a new partner inherits a patient you have carried for a decade. Pastes into MDHQ, Cerbo, Charm, Elation — or works on its own.</p>
         </div>
         <div class="how-step-visual">
@@ -343,10 +343,10 @@ const jsonLd = {
       <h2>Ordered by what this work actually demands.</h2>
     </div>
     <div class="features-grid reveal">
-      <FeatureCell icon="📁" title="External Record Ingestion" body="Upload a consult PDF, paste free text, or take in a fax. Stream summarizes it and files the relevant pieces under the right problem. For a patient arriving with years of outside workup, this is the feature that matters most." />
+      <FeatureCell icon="📁" title="External Record Ingestion" body="Upload a consult PDF, paste free text, or take in a fax. Stream summarizes it when it arrives; filing the relevant pieces under the right problem is something we’re turning on practice by practice. For a patient arriving with years of outside workup, this is the feature that matters most." />
       <FeatureCell icon="🗂️" title="Problem-Oriented Chart" body="Every visit's Assessment & Plan is filed under the medical problem it belongs to. A multi-system patient keeps a multi-system structure instead of being flattened into one document per visit." />
       <FeatureCell icon="📈" title="Timeline + Recap" body="Open any problem and see every A&P you've written for it over time, plus an on-demand recap. The reasoning behind a months-long workup stays recoverable — and a clinician joining the practice can pick up a patient carried for years without reading the whole chart." />
-      <FeatureCell icon="🔭" title="Pre-Visit Huddle" body="Five minutes before a visit, Huddle surfaces what's active, what's been falling off your radar, and what's still pending — drawn from the whole history, not just the last note." />
+      <FeatureCell icon="🔭" title="Pre-Visit Huddle" body="Before a visit, Huddle surfaces what's active, what's been falling off your radar, and what's still pending — drawn from the whole history, not just the last note." />
       <FeatureCell icon="✅" title="Automatic Task Tracking" body="Pending labs, timed collections, outside records you requested and long-dated follow-ups are pulled from each visit and tied to their problem — so an eight-week interval doesn't swallow them." />
       <FeatureCell icon="💻" title="Coding When You Want It" body="ICD and CPT capture suggestions at the point of care. Useful for the visits you do bill, and entirely ignorable in a cash-pay practice." />
     </div>

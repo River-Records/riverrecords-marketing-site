@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     q: "How do I know the list is right?",
-    a: "Every closed slot names the visit that satisfied it and quotes the phrase from the chart that justified it. Every open one shows the window it's measured against. You can audit any row in about four seconds.",
+    a: "Every closed slot names the visit that satisfied it and quotes the phrase from the chart that justified it. Every open one shows the window it's measured against. You can audit any row.",
   },
   {
     q: "We're a small practice. We know our patients.",
@@ -400,7 +400,7 @@ const annualSlots = Array.from({ length: 16 }, (_, i) => `${i + 3} yr`);
       <div class="how-step reveal">
         <div class="how-step-copy">
           <div class="how-step-num">Beat 03 — The list</div>
-          <h3>A list you can audit in four seconds.</h3>
+          <h3>A list you can audit row by row.</h3>
           <p>When a visit satisfies a slot, the slot closes with a reason that names its proof — the date and the exact phrase from the chart that justified it. Not "closed." Not "complete." Every open slot shows the window it is being measured against.</p>
           <p class="how-step-aside">Copy to clipboard or export to PDF. Works alongside any EHR — no integration to set up, nothing for your EHR vendor to approve.</p>
         </div>
@@ -552,9 +552,9 @@ const annualSlots = Array.from({ length: 16 }, (_, i) => `${i + 3} yr`);
       <FeatureCell icon="📈" title="Tracks development over time" body="Each problem — a feeding concern, a milestone question, asthma, ADHD — gets its own block that updates every visit, so you see the trajectory rather than a stack of dated notes." />
       <FeatureCell icon="♻️" title="Reuse prior documentation" body="Pull forward and build on relevant history from previous visits instead of starting from scratch — producing a more complete note every time." />
       <FeatureCell icon="🔭" title="Pre-visit huddle" body="See active problems, what's been falling off your attention, and outstanding items before a visit — useful for catching overdue screenings or developmental follow-ups." />
-      <FeatureCell icon="📁" title="Outside records, filed" body="Specialist consults, ER visits, and school or therapy reports get summarized and filed under the right problem — not left as separate attachments." />
+      <FeatureCell icon="📁" title="Outside records, summarized" body="Specialist consults, ER visits, and school or therapy reports get summarized. Filing them under the right problem, instead of leaving them as separate attachments, is something we’re turning on practice by practice." />
       <FeatureCell icon="📄" title="Forms, without the hunt" body="Immunisations, growth, problems and prior injuries sit in one place instead of four, which is the slow part of a school or sports physical. See the guide to school and sports physicals." />
-      <FeatureCell icon="✅" title="Automatic task tracking" body="Referrals, catch-up immunizations, and pending labs are extracted from each visit and tied to the relevant problem so nothing slips between visits." />
+      <FeatureCell icon="✅" title="Automatic task tracking" body="Referrals, catch-up immunizations, and pending labs are extracted from each visit, tied to the relevant problem, and kept on one list between visits." />
       <FeatureCell icon="🌐" title="22 languages" body="Document visits with families who speak different languages, with translation to English — without losing fidelity." />
     </div>
   </div>

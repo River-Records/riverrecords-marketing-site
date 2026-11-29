@@ -12,7 +12,7 @@ import { pricing } from '../../../config/pricing';
 ---
 <Page readable="specialty"
   title="AI Scribe for SNF & Long-Term Care — Stream"
-  description="Stream is the AI medical scribe built for skilled nursing and long-term care. Import discharge summaries, build a problem-oriented chart from day one, and never lose track of a follow-up. 30-day free trial.">
+  description="Stream is the AI medical scribe built for skilled nursing and long-term care. Upload discharge summaries and read them summarized before the first visit, build a problem-oriented chart from every visit you document, and keep follow-ups in view. 30-day free trial.">
 
 <Fragment slot="head">
   <script type="application/ld+json" is:inline>
@@ -20,7 +20,7 @@ import { pricing } from '../../../config/pricing';
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "AI Scribe for SNF & Long-Term Care",
-    "description": "Stream is the AI medical scribe built for skilled nursing and long-term care. Import discharge summaries, build a problem-oriented chart from day one.",
+    "description": "Stream is the AI medical scribe built for skilled nursing and long-term care. Upload discharge summaries and read them summarized, and build a problem-oriented chart from every visit you document.",
     "medicalAudience": {
       "@type": "MedicalAudience",
       "audienceType": "Clinician",
@@ -141,14 +141,14 @@ import { pricing } from '../../../config/pricing';
 <!-- HERO -->
 <HeroSection
   eyebrow="Built for SNF · LTC · Post-Acute Care"
-  sub="Upload the discharge summary, Stream builds a problem-oriented chart in minutes. From day one, you know exactly where this patient stands — and where to take them next."
+  sub="Upload the discharge summary and Stream summarizes it before your first visit. From then on, every visit you document is filed under its problem, so you know where this patient stands — and where to take them next."
   primaryHref="/book-demo/"
   primaryLabel="Talk to a clinician first"
   secondaryHref="https://stream.riverrecords.ai/onboard/stream-pro"
   secondaryLabel="Try it on your next visit"
   trustItems={[pricing.trustNoCc, pricing.trustTrial, pricing.trustIntro, pricing.trustHipaa]}
 >
-  Your new admission just arrived<br>with a 40-page discharge summary.<br><em>Stream reads it so you don't have to.</em>
+  Your new admission just arrived<br>with a 40-page discharge summary.<br><em>Stream reads it and hands you the summary.</em>
 </HeroSection>
 
 <!-- PROOF STRIP -->
@@ -161,7 +161,7 @@ import { pricing } from '../../../config/pricing';
     <h2 class="reveal">Every admission is a chart<br>you have to rebuild from scratch.</h2>
     <p class="pain-lead reveal">Skilled nursing and long-term care carries some of the most complex documentation in medicine. High-acuity admissions, detailed outside records, and patients whose histories span years — all landing on your desk at once. Stream is built for exactly this.</p>
     <div class="pain-cards reveal">
-      <PainCard icon="📄" title="The admission stack" body="A new patient arrives from the hospital with a discharge summary, consult notes, labs, and imaging reports. Reading and summarizing all of it before you can even begin to plan care takes hours you don't have." />
+      <PainCard icon="📄" title="The admission stack" body="A new patient arrives from the hospital with a discharge summary, consult notes, labs, and imaging reports. Reading and summarizing all of it comes before you can even begin to plan care." />
       <PainCard icon="🔄" title="Complex patients, fragmented records" body="Your patients have long histories across multiple systems. Piecing together what happened before they arrived — and making sure nothing important gets missed — is a clinical risk, not just an inconvenience." />
       <PainCard icon="✅" title="Follow-ups that fall through the cracks" body="Pending labs, wound care updates, specialist referrals, medication reconciliation. In a busy SNF, open loops don't just create paperwork — they create patient safety risk." />
     </div>
@@ -172,7 +172,7 @@ import { pricing } from '../../../config/pricing';
 <section style="padding: 56px 0;">
   <div class="container">
     <PhilBlock label="Why post-acute care needs something different" name="Jake Kantrowitz, MD" title="Primary Care Physician · Co-Founder, River Records">
-      "Every SNF admission is a longitudinal project that started somewhere else. The discharge summary is chapter one. Stream is the tool that turns that stack of outside records into a chart you can actually use — from day one."
+      "Every SNF admission is a longitudinal project that started somewhere else. The discharge summary is chapter one. Stream summarizes that stack of outside records before your first visit, then builds a chart you can actually use from every visit you document."
     </PhilBlock>
   </div>
 </section>
@@ -182,17 +182,17 @@ import { pricing } from '../../../config/pricing';
   <div class="container">
     <div class="how-header reveal">
       <span class="section-label">How it works</span>
-      <h2>From discharge summary to organized chart in minutes.</h2>
-      <p>Not hours. Not days. Minutes.</p>
+      <h2>From discharge summary to a chart you can work from.</h2>
+      <p>Summarized on arrival, then organized by problem with every visit you document.</p>
     </div>
     <div class="how-steps">
 
       <div class="how-step reveal">
         <div class="how-step-copy">
-          <div class="how-step-num">Step 01 — Seed the chart</div>
-          <h3>Upload the discharge summary. Stream does the rest.</h3>
-          <p>When a new patient arrives, upload their discharge summary or any outside records directly into Stream. Within a couple of minutes, Stream extracts the key problems, medications, and clinical history — and organizes everything into a problem-oriented chart ready for your first encounter. No manual summarizing. No starting from scratch.</p>
-          <p class="how-step-aside">Works with discharge summaries, consult notes, labs, and PDF records. Upload once — Stream handles the rest.</p>
+          <div class="how-step-num">Step 01 — Before the first visit</div>
+          <h3>Upload the discharge summary. Stream summarizes it.</h3>
+          <p>When a new patient arrives, upload their discharge summary or any outside records directly into Stream. Stream summarizes them, so you can read what matters before your first encounter. Filing the key problems, medications and history from those records into the problem-oriented chart is something we’re turning on practice by practice.</p>
+          <p class="how-step-aside">Works with discharge summaries, consult notes, labs, and PDF records.</p>
         </div>
         <div class="how-step-visual">
           <StepMock header="Problem Summary" flush>
@@ -204,8 +204,8 @@ import { pricing } from '../../../config/pricing';
       <div class="how-step reverse reveal">
         <div class="how-step-copy">
           <div class="how-step-num">Step 02 — Round and document</div>
-          <h3>Speak naturally during rounds. Notes are done before you leave the room.</h3>
-          <p>Record your encounter or dictate as you go. Stream transcribes in real time, structures the note by problem, and updates the chart automatically. Each visit builds on the last — so the chart gets smarter with every encounter, not just longer.</p>
+          <h3>Speak naturally during rounds. Stream drafts the note by problem.</h3>
+          <p>Record your encounter or dictate as you go. Stream transcribes in real time, structures the note by problem, and adds each visit to the patient’s problem view in Stream. Each visit builds on the last — so the chart gets smarter with every encounter, not just longer.</p>
           <p class="how-step-aside">Supports 22 languages. Works ambient or with direct dictation. Customizable templates for SNF and LTC documentation requirements.</p>
         </div>
         <div class="how-step-visual">
@@ -217,9 +217,9 @@ import { pricing } from '../../../config/pricing';
 
       <div class="how-step reveal">
         <div class="how-step-copy">
-          <div class="how-step-num">Step 03 — Track every open loop</div>
-          <h3>Nothing falls through the cracks between visits.</h3>
-          <p>Follow-up tasks are generated automatically from every note — labs to recheck, referrals to track, medication changes to reconcile. Every open loop is captured and visible, so you're never relying on memory or a paper list to manage your panel.</p>
+          <div class="how-step-num">Step 03 — Keep follow-ups in view</div>
+          <h3>Follow-ups stay on one list between visits.</h3>
+          <p>Follow-up tasks are suggested from every note — labs to recheck, referrals to follow up, medication changes to reconcile — and kept on one list, so you're not relying on memory or a paper list to manage your panel.</p>
           <p class="how-step-aside">Coming soon: referral loop tracking and inter-facility communication — so you always know what happened after the handoff.</p>
         </div>
         <div class="how-step-visual">
@@ -241,10 +241,10 @@ import { pricing } from '../../../config/pricing';
       <h2>Every feature built for high-complexity, longitudinal care.</h2>
     </div>
     <div class="features-grid reveal">
-      <FeatureCell icon="📁" title="Discharge Summary Import" body="Upload outside records and Stream extracts the problems, medications, and history — building a structured chart from day one of admission." />
+      <FeatureCell icon="📁" title="Discharge Summary Import" body="Upload outside records and Stream summarizes them. Filing the problems, medications and history into the structured chart is something we’re turning on practice by practice." />
       <FeatureCell icon="🗂️" title="Problem-Oriented Chart" body="Every encounter updates a living chart organized by medical problem. Complex patients with long histories stay organized, not buried." />
       <FeatureCell icon="🎙️" title="Real-Time AI Scribe" body="Ambient recording or direct dictation during rounds. Stream writes a complete, structured note while you focus on your patient." />
-      <FeatureCell icon="✅" title="Automatic Task Tracking" body="Follow-up tasks extracted from every note automatically. Nothing gets lost between visits or across your panel." />
+      <FeatureCell icon="✅" title="Automatic Task Tracking" body="Follow-up tasks are suggested from every note and kept on one list between visits and across your panel." />
       <FeatureCell icon="💻" title="ICD & CPT Coding" body="Diagnosis and procedure codes suggested at the point of care. Accurate coding without slowing down your rounds." />
       <FeatureCell icon="📋" title="Patient & Problem Summaries" body="One-tap summaries for any problem or patient — perfect for handoffs, family conversations, and care plan meetings." />
     </div>
@@ -282,7 +282,7 @@ import { pricing } from '../../../config/pricing';
 <section class="final-cta">
   <div class="container">
     <CtaDark primaryHref="/book-demo/" primaryLabel="Talk to a clinician first" secondaryHref="https://stream.riverrecords.ai/onboard/stream-pro" secondaryLabel="Try it on your next visit">
-      From admission to organized chart in minutes.<br><em>See it live on a 20-minute demo.</em>
+      From admission to an organized chart, visit by visit.<br><em>See it live on a 20-minute demo.</em>
       <Fragment slot="body">We'll walk you through the discharge summary workflow and show you exactly how Stream works in a SNF setting. No pitch — just the product.</Fragment>
     </CtaDark>
   </div>
