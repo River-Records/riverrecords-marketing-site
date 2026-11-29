@@ -117,7 +117,35 @@ session. **Check the pricing page before paying.**
 | Tracking off / plain text | Yes; plain-text send drops tracking | Yes, per campaign | Yes |
 | BAA / HIPAA statement | None found | None found | None found |
 
-**Recommendation: Smartlead Basic.** It costs the least, has unlimited mailboxes and warm-up, and
+**Re-checked on the vendors' own pricing pages, 29 Nov 2026:**
+- **Smartlead Base:** $32/month as shown (a Monthly/Yearly toggle; which was selected wasn't
+  confirmed). Unlimited mailboxes and warm-up, 2,000 contacts, 6,000 sends a month, 2,000 verified
+  emails a month. Black Friday offer: 50% off the first month.
+- **Instantly Growth:** $47/month monthly. Unlimited mailboxes and warm-up, 1,000 uploaded contacts,
+  5,000 emails a month.
+- **Apollo:**
+  - Free ($0, 900 credits, 1 mailbox, no warm-up).
+  - Basic ($49/seat/month billed annually, 30,000 credits, warm-up, but **1 mailbox per user**).
+  - Professional ($79/seat/month billed annually, unlimited mailboxes).
+  - Warming four mailboxes in Apollo needs Professional.
+
+**Decision (2026-11-29, owner): Smartlead for sending and warm-up; Apollo only as needed** (email
+lookups where the practice's own site has none, on the free plan unless volume grows).
+
+**Smartlead setup, when you sign up:**
+1. Connect the four Google mailboxes by OAuth: `jake@` and `jacob@` on stream- and
+   chart-riverrecords.com.
+2. Turn on warm-up for all four the same day. Start low and let it ramp. Keep it running the whole
+   time, including after cold sends start.
+3. Add the custom tracking domain (`go.stream-riverrecords.com`, the CNAME Smartlead gives you).
+   Turn **open tracking off**.
+4. Before any campaign: add the global block list, and load every `do_not_contact` contact from
+   HubSpot into it.
+5. Cold sends start no earlier than two weeks after warm-up (about 15 Dec), at 10 per mailbox per
+   day. Real volume starts 5 Jan (section 1, step 9).
+6. Never put patient information in an email or reply template. No BAA was found on 24 Nov.
+
+**Earlier recommendation (24 Nov): Smartlead Basic.** It costs the least, has unlimited mailboxes and warm-up, and
 its lead allowance fits the first month. Instantly is the equivalent alternative. Choose lemlist only
 if you want its LinkedIn steps, which we don't recommend yet. None of these tools offers a BAA, so
 **never put patient information in an email or a reply template.** Nothing in this sequence does.
@@ -287,7 +315,7 @@ this volume is the first sample that means something.
 | # | Decision | Recommendation |
 |---|---|---|
 | D1 | Which domains to send from | **stream-riverrecords.com and chart-riverrecords.com first, mail-riverrecords.com third. Leave riverrecords.online parked.** (Answered 25 Nov; see 1a.) |
-| D2 | Sending tool | **Smartlead Basic**, monthly at first. Switch to annual once it's working. **Decision (2026-11-29, owner): send from Gmail for now**, one at a time, from the owner's own address, as HTML with a linked "20 minutes" (no raw tracking URL) and the footer in small grey text. Keep it to about 10 new contacts a day from the main domain, log each send and reply in HubSpot, and do follow-ups by hand in the same thread. Smartlead and the warmed domains stay the plan for volume. |
+| D2 | Sending tool | **Smartlead**, monthly at first. Switch to annual once it's working. **Decision (2026-11-29, owner): Smartlead, with Apollo only as needed; meanwhile, send from Gmail for now**, one at a time, from the owner's own address, as HTML with a linked "20 minutes" (no raw tracking URL) and the footer in small grey text. Keep it to about 10 new contacts a day from the main domain, log each send and reply in HubSpot, and do follow-ups by hand in the same thread. Smartlead and the warmed domains stay the plan for volume. |
 | D3 | Start date for volume | Warm up from 1 Dec. **First cold sends 5 Jan.** |
 | D4 | Unsubscribe route | **Reply "unsubscribe"**, with same-day suppression. It keeps each email to one link. Switch to a one-click footer link if volume ever nears 5,000/day to Gmail. |
 | D5 | Change one line in the approved `clinician-intro.md` (email 1's "outstanding … the chart" sentence) | **Yes.** Vera flagged it, and the same sentence goes to the 1:1 intros too. |
