@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: 'Does Stream update the chart automatically?',
-    a: 'No, and that’s deliberate. Every excerpt, medication list, and proposed task waits for a human decision. Stream’s job is to put the right thing in front of the right person, ready to accept in one click.',
+    a: 'No, and that’s deliberate. Every summary, patient match and review assignment waits for a person, and so do excerpts, document medications and proposed tasks where they’re on (we’re turning them on practice by practice). Stream’s job is to put the right thing in front of the right person, ready to accept in one click.',
   },
   {
     q: 'Does it reconcile our medication list?',
@@ -89,7 +89,7 @@ const faqs = [
   },
 ];
 
-const EA = 'Early access: we’re turning excerpts, document medications and proposed tasks on practice by practice, so we can set them up with you.';
+const EA = 'Early access: we’re turning excerpts, document medications and proposed tasks on practice by practice.';
 
 const trustPoints = [
   { lead: 'Excerpts can’t leak into your note.', rest: ' Structurally prevented, enforced by the build.' },
@@ -106,7 +106,7 @@ const trustPoints = [
 <Base
   title={`${PRODUCT} — Faxes and records, read and routed to the right patient`}
   description="Stream reads and summarizes inbound faxes and uploads, matches each to the right patient for your staff to confirm, and assigns a clinician to review it. Filing content under problems is turning on practice by practice."
-  ogImage="/intake/og-intake.png">
+  ogImage="/og-default.png">
 
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
@@ -1096,7 +1096,7 @@ const trustPoints = [
         <p>Only what the document actually asks for — <em>“Repeat BMP in 1–2 weeks”</em>, <em>“Refer to cardiology for stress echo”</em> — each with its problem and <strong>the exact quote that justifies it</strong>. Timeframes come verbatim, or stay empty. We don’t invent urgency.</p>
         <p><strong>The quality bar is the feature.</strong> No quote, no task. Ongoing medications, boilerplate, plan summaries and duplicates are left out, and for many documents the right answer is an empty list.</p>
         <p><strong>Nothing is created behind your back.</strong> Accept, edit or delete, then one Save commits it, with a conflict check between reviewers. Accepted tasks go to a named assignee.</p>
-        <p><strong>The document itself is somebody’s job.</strong> Every confirmed document creates a review task for a named clinician, so a 4pm fax isn’t in a queue nobody owns.</p>
+        <p><strong>The document itself is somebody’s job.</strong> Every confirmed document is assigned to a named clinician to review, so a 4pm fax isn’t in a queue nobody owns.</p>
       </div>
       <div class="mock">
         <div class="mock-marker">Demo — fake patient data — not a real chart</div>
@@ -1138,7 +1138,7 @@ const trustPoints = [
       <div>
         <div class="il">OUTPUT 4 — THE SUMMARY</div>
         <h2>Sometimes you want the document, not the facts.</h2>
-        <p>Every document gets a short clinical summary — enough to know what arrived without opening twelve pages — beside its excerpts, medications and tasks.</p>
+        <p>Every document gets a short clinical summary — enough to know what arrived without opening twelve pages — beside its excerpts, medications and proposed tasks where they’re on.</p>
         <p><strong>Include in note</strong> adds it, or the whole document, to your Scratchpad, marked with its source. Like everything on this page, nothing happens on its own.</p>
       </div>
       <div class="mock">
@@ -1194,7 +1194,7 @@ const trustPoints = [
   <div class="ic">
     <div class="il">ONE SURFACE, THREE DOORS</div>
     <h2>Learn the review panel once.</h2>
-    <p class="doors-lede">The same panel is mounted in three places, with everything available at each: the summary, mark-reviewed and reassign, plus excerpts, medications and proposed tasks where they’re on.</p>
+    <p class="doors-lede">The same panel is mounted in up to three places, with everything available at each: the summary, mark-reviewed and reassign, plus excerpts, medications and proposed tasks where they’re on.</p>
     <div class="doors-grid">
       <div class="door-card">
         <h3>Documents</h3>
@@ -1206,7 +1206,7 @@ const trustPoints = [
       </div>
       <div class="door-card">
         <h3>Tasks</h3>
-        <p>Open the document review task and review it in place, without being thrown to another page.</p>
+        <p>Where the Tasks list is on, open the document review task and review it in place, without being thrown to another page.</p>
       </div>
     </div>
   </div>
