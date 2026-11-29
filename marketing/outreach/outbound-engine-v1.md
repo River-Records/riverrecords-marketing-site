@@ -287,7 +287,7 @@ this volume is the first sample that means something.
 | # | Decision | Recommendation |
 |---|---|---|
 | D1 | Which domains to send from | **stream-riverrecords.com and chart-riverrecords.com first, mail-riverrecords.com third. Leave riverrecords.online parked.** (Answered 25 Nov; see 1a.) |
-| D2 | Sending tool | **Smartlead Basic**, monthly at first. Switch to annual once it's working. |
+| D2 | Sending tool | **Smartlead Basic**, monthly at first. Switch to annual once it's working. **Decision (2026-11-29, owner): send from Gmail for now**, one at a time, from the owner's own address, as HTML with a linked "20 minutes" (no raw tracking URL) and the footer in small grey text. Keep it to about 10 new contacts a day from the main domain, log each send and reply in HubSpot, and do follow-ups by hand in the same thread. Smartlead and the warmed domains stay the plan for volume. |
 | D3 | Start date for volume | Warm up from 1 Dec. **First cold sends 5 Jan.** |
 | D4 | Unsubscribe route | **Reply "unsubscribe"**, with same-day suppression. It keeps each email to one link. Switch to a one-click footer link if volume ever nears 5,000/day to Gmail. |
 | D5 | Change one line in the approved `clinician-intro.md` (email 1's "outstanding … the chart" sentence) | **Yes.** Vera flagged it, and the same sentence goes to the 1:1 intros too. |
