@@ -722,13 +722,13 @@ add-on, "no integration project" moved to the scribe sentence, "in Stream" and "
 visit documented in Stream" added). Vera, 29 Nov 2026: PASS on the second read**, with
 integrative email 2 still held (see Hold below).
 
-**Hold: integrative email 2, the kit's and both variants'.** It says outside-record filing is turned on practice
-by practice, but `/for/complex-chronic/` says filing is done (hero, step 01, feature cell, FAQ),
-while `document_excerpts` is dark in ai-scribe. Don't send it until that page says practice by
-practice, and add `/for/complex-chronic/` to D12 (its HIPAA trust items and trial-first button).
-Owner question. The kit's email 2 gives a `/longitudinal-patient-tracking/` fallback link; that
-one waits on D12 (`claude/marketing-lpt-filing`) instead. **Also before the manager variant goes out:** the owner confirms the Inlet fax
-catalog is synced to Stripe in prod (ai-scribe fax-billing-inlet-connect brief).
+**Hold: integrative email 2, the kit's and both variants'.** Filing: cleared once the
+/for/complex-chronic/ fix (including the meta description) merges, on branch
+`claude/marketing-prospect-research-w0wf3n`. Still waiting on the owner's D12 call for that page:
+its "HIPAA Compliant" trust items and trial-first button. The /longitudinal-patient-tracking/
+fallback waits on `claude/marketing-lpt-filing` instead. **Also before the manager variant goes
+out:** the owner confirms the Inlet fax catalog is synced to Stripe in prod (ai-scribe
+fax-billing-inlet-connect brief).
 
 ## Owner question: solo clinicians and a page with one button
 
