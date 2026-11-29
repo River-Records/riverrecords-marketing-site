@@ -553,6 +553,7 @@ Same D12 hold: not before `claude/marketing-lpt-filing` merges.
 - Faxes and uploads summarized, matched to a patient for the front desk to confirm, assigned to a
   clinician to review: `/intake/` (steps 03 and 05: "Front-desk staff see each document beside
   Stream's proposed match, confirm it or create the patient, and assign the reviewing clinician").
+- Inlet named as an add-on (price kept out by the shared rules): /pricing/ ("Stream Inlet, the fax and records intake add-on"; metered on top of Stream Pro).
 - Works alongside any EHR, no integration project, the note pastes in:
   `/longitudinal-patient-tracking/` ("What Stream is not"), `faqs.ts`.
 - Post-acute "every admission arrives with outside records": post-acute kit, script (d).
@@ -566,7 +567,8 @@ outside-record filing under problems as done.
 
 **Vera, 29 Nov 2026: FAIL on round 1 of this section; her fixes applied (Inlet named as an
 add-on, "no integration project" moved to the scribe sentence, "in Stream" and "from the first
-visit documented in Stream" added).** Not yet re-read by Vera.
+visit documented in Stream" added). Vera, 29 Nov 2026: PASS on the second read**, with
+integrative email 2 still held (see Hold below).
 
 **Hold: integrative email 2, both variants.** It says outside-record filing is turned on practice
 by practice, but `/for/complex-chronic/` says filing is done (hero, step 01, feature cell, FAQ),
