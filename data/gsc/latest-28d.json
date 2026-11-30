@@ -1,125 +1,125 @@
 {
   "site": "sc-domain:riverrecords.ai",
-  "startDate": "2026-10-24",
-  "endDate": "2026-11-20",
+  "startDate": "2026-10-31",
+  "endDate": "2026-11-27",
   "days": 28,
-  "fetchedAt": "2026-11-23T06:21:15.875Z",
+  "fetchedAt": "2026-11-30T06:21:53.289Z",
   "totals": {
-    "clicks": 65,
-    "impressions": 7644
+    "clicks": 68,
+    "impressions": 6856
   },
   "pages": [
     {
-      "clicks": 34,
-      "impressions": 517,
-      "ctr": 0.0658,
-      "position": 9.54,
+      "clicks": 39,
+      "impressions": 398,
+      "ctr": 0.098,
+      "position": 10.29,
       "page": "https://www.riverrecords.ai/"
     },
     {
-      "clicks": 7,
-      "impressions": 562,
-      "ctr": 0.0125,
-      "position": 5.95,
+      "clicks": 6,
+      "impressions": 523,
+      "ctr": 0.0115,
+      "position": 6.67,
       "page": "https://stream.riverrecords.ai/"
     },
     {
       "clicks": 4,
-      "impressions": 827,
-      "ctr": 0.0048,
-      "position": 8.1,
-      "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/"
+      "impressions": 105,
+      "ctr": 0.0381,
+      "position": 8.78,
+      "page": "https://www.riverrecords.ai/for/snf/"
     },
     {
       "clicks": 4,
-      "impressions": 111,
-      "ctr": 0.036,
-      "position": 9.49,
+      "impressions": 103,
+      "ctr": 0.0388,
+      "position": 9.53,
       "page": "https://www.riverrecords.ai/team/abhinav-sharma/"
     },
     {
-      "clicks": 3,
-      "impressions": 145,
-      "ctr": 0.0207,
-      "position": 4.91,
+      "clicks": 2,
+      "impressions": 139,
+      "ctr": 0.0144,
+      "position": 5.21,
       "page": "https://www.riverrecords.ai/about/"
     },
     {
       "clicks": 2,
-      "impressions": 104,
-      "ctr": 0.0192,
-      "position": 9.01,
-      "page": "https://www.riverrecords.ai/for/snf/"
+      "impressions": 65,
+      "ctr": 0.0308,
+      "position": 8.89,
+      "page": "https://www.riverrecords.ai/clinical-documentation-automation/"
     },
     {
       "clicks": 2,
-      "impressions": 79,
-      "ctr": 0.0253,
-      "position": 5.56,
-      "page": "https://www.riverrecords.ai/team/peter-smyrniotis/"
+      "impressions": 703,
+      "ctr": 0.0028,
+      "position": 8.1,
+      "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/"
     },
     {
       "clicks": 1,
-      "impressions": 66,
-      "ctr": 0.0152,
-      "position": 12.27,
+      "impressions": 64,
+      "ctr": 0.0156,
+      "position": 11.5,
       "page": "https://www.riverrecords.ai/blog/ehr-information-overload/"
     },
     {
       "clicks": 1,
-      "impressions": 211,
-      "ctr": 0.0047,
-      "position": 8.75,
+      "impressions": 162,
+      "ctr": 0.0062,
+      "position": 10.89,
       "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 61,
+      "ctr": 0.0164,
+      "position": 6.49,
+      "page": "https://www.riverrecords.ai/contact/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 31,
+      "ctr": 0.0323,
+      "position": 5.19,
+      "page": "https://www.riverrecords.ai/for/dpc/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 34,
+      "ctr": 0.0294,
+      "position": 7.47,
+      "page": "https://www.riverrecords.ai/form-filler/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 68,
+      "ctr": 0.0147,
+      "position": 10.1,
+      "page": "https://www.riverrecords.ai/guides/pediatric-visit-coding/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 63,
+      "ctr": 0.0159,
+      "position": 6.54,
+      "page": "https://www.riverrecords.ai/research/"
+    },
+    {
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 0.1667,
+      "position": 5.5,
+      "page": "https://www.riverrecords.ai/team/jake-kantrowitz/"
     },
     {
       "clicks": 1,
       "impressions": 78,
       "ctr": 0.0128,
-      "position": 9.85,
-      "page": "https://www.riverrecords.ai/clinical-documentation-automation/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 60,
-      "ctr": 0.0167,
-      "position": 5.7,
-      "page": "https://www.riverrecords.ai/contact/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 33,
-      "ctr": 0.0303,
-      "position": 5.7,
-      "page": "https://www.riverrecords.ai/for/dpc/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 55,
-      "ctr": 0.0182,
-      "position": 8.29,
-      "page": "https://www.riverrecords.ai/form-filler/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 71,
-      "ctr": 0.0141,
-      "position": 6.56,
-      "page": "https://www.riverrecords.ai/research/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 5.4,
-      "page": "https://www.riverrecords.ai/team/fyodor-wolf/"
-    },
-    {
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 7.5,
-      "page": "https://www.riverrecords.ai/team/jake-kantrowitz/"
+      "position": 5.6,
+      "page": "https://www.riverrecords.ai/team/peter-smyrniotis/"
     },
     {
       "clicks": 0,
@@ -130,51 +130,51 @@
     },
     {
       "clicks": 0,
-      "impressions": 63,
+      "impressions": 44,
       "ctr": 0,
-      "position": 5.75,
+      "position": 4.82,
       "page": "https://stream.riverrecords.ai/onboard"
     },
     {
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 20,
       "ctr": 0,
-      "position": 4.04,
+      "position": 3.85,
       "page": "https://www.riverrecords.ai/#faq"
     },
     {
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 33,
       "ctr": 0,
-      "position": 3.65,
+      "position": 3.52,
       "page": "https://www.riverrecords.ai/#features"
     },
     {
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 33,
       "ctr": 0,
-      "position": 3.65,
+      "position": 3.52,
       "page": "https://www.riverrecords.ai/#how-it-works"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.67,
+      "position": 4.57,
       "page": "https://www.riverrecords.ai/#pricing"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0,
-      "position": 5.57,
+      "position": 7.4,
       "page": "https://www.riverrecords.ai/baa/"
     },
     {
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 38,
       "ctr": 0,
-      "position": 6.75,
+      "position": 8.08,
       "page": "https://www.riverrecords.ai/blog/"
     },
     {
@@ -186,16 +186,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 18,
-      "page": "https://www.riverrecords.ai/blog/3/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 8.25,
+      "position": 4,
       "page": "https://www.riverrecords.ai/blog/4/"
     },
     {
@@ -228,23 +221,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.5,
+      "position": 6,
       "page": "https://www.riverrecords.ai/blog/ai-adrenal-incidentaloma-tracking-research-application/"
     },
     {
       "clicks": 0,
-      "impressions": 368,
+      "impressions": 357,
       "ctr": 0,
-      "position": 20.36,
+      "position": 19.03,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.75,
+      "position": 7.67,
       "page": "https://www.riverrecords.ai/blog/ai-clinical-notes-burnout-free-teams/"
     },
     {
@@ -272,14 +265,14 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 8.75,
+      "position": 8.63,
       "page": "https://www.riverrecords.ai/blog/ai-symptom-extraction-research-86-percent-accuracy/"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 30,
+      "position": 10,
       "page": "https://www.riverrecords.ai/blog/ambient-ai-needs-context/"
     },
     {
@@ -291,16 +284,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.5,
+      "position": 5.33,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-preparing-practice-managers-for-2025/"
     },
     {
       "clicks": 0,
-      "impressions": 582,
+      "impressions": 734,
       "ctr": 0,
-      "position": 17.45,
+      "position": 19.4,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/"
     },
     {
@@ -312,9 +305,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1127,
+      "impressions": 958,
       "ctr": 0,
-      "position": 19.25,
+      "position": 21.58,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/"
     },
     {
@@ -326,31 +319,24 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 22,
       "ctr": 0,
-      "position": 60,
-      "page": "https://www.riverrecords.ai/blog/building-toward-patient-level-representation/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 8.95,
+      "position": 8.59,
       "page": "https://www.riverrecords.ai/blog/chart-prep-shouldnt-take-an-hour/"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11,
-      "page": "https://www.riverrecords.ai/blog/clinical-note-best-task-manager/"
+      "position": 5.33,
+      "page": "https://www.riverrecords.ai/blog/clinical-notes-in-need-of-change/"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9,
-      "page": "https://www.riverrecords.ai/blog/clinical-notes-in-need-of-change/"
+      "position": 2.71,
+      "page": "https://www.riverrecords.ai/blog/coding-help-is-only-as-good-as-the-note/"
     },
     {
       "clicks": 0,
@@ -375,58 +361,65 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 12,
       "ctr": 0,
       "position": 5,
       "page": "https://www.riverrecords.ai/blog/enhancing-longitudinal-care-with-stream-ai-medical-scribe/"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 8,
       "ctr": 0,
-      "position": 5.42,
+      "position": 5.25,
       "page": "https://www.riverrecords.ai/blog/filed-isnt-the-same-as-read/"
     },
     {
       "clicks": 0,
-      "impressions": 229,
+      "impressions": 161,
       "ctr": 0,
-      "position": 8.3,
+      "position": 10.39,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/"
     },
     {
       "clicks": 0,
-      "impressions": 135,
+      "impressions": 109,
       "ctr": 0,
-      "position": 34.45,
+      "position": 38.63,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.67,
+      "page": "https://www.riverrecords.ai/blog/how-reliable-are-ai-medical-scribes/"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 8,
-      "page": "https://www.riverrecords.ai/blog/how-reliable-are-ai-medical-scribes/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8,
+      "position": 8.5,
       "page": "https://www.riverrecords.ai/blog/i-dont-read-charts-i-hunt-through-them/"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8.4,
+      "position": 6.5,
       "page": "https://www.riverrecords.ai/blog/longitudinal/"
     },
     {
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 3,
+      "position": 8,
+      "page": "https://www.riverrecords.ai/blog/medical-notes-obsolete-research-perspective/"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 4.25,
       "page": "https://www.riverrecords.ai/blog/medical-record-duplicate-information-errors/"
     },
     {
@@ -438,9 +431,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.2,
+      "position": 6.5,
       "page": "https://www.riverrecords.ai/blog/normalization-makes-personalization-possible/"
     },
     {
@@ -452,30 +445,30 @@
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 14,
       "ctr": 0,
-      "position": 6.2,
+      "position": 7.14,
       "page": "https://www.riverrecords.ai/blog/part-2-siloed-medical-documentation-problems/"
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 1,
       "ctr": 0,
-      "position": 33.5,
+      "position": 4,
       "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 29.31,
+      "position": 34.29,
       "page": "https://www.riverrecords.ai/blog/risk-adjustment-documentation-structure/"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 10,
       "ctr": 0,
-      "position": 5.58,
+      "position": 4.7,
       "page": "https://www.riverrecords.ai/blog/structure-is-only-worth-what-it-does/"
     },
     {
@@ -496,13 +489,6 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 52,
-      "page": "https://www.riverrecords.ai/blog/tag/ai-scribe/2/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
       "position": 8,
       "page": "https://www.riverrecords.ai/blog/tag/ai-scribe/3/"
     },
@@ -515,44 +501,30 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 11,
       "ctr": 0,
-      "position": 55,
-      "page": "https://www.riverrecords.ai/blog/tag/clinical-context/3/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 13.57,
+      "position": 16.27,
       "page": "https://www.riverrecords.ai/blog/tag/comparisons/"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12.6,
+      "position": 3.25,
       "page": "https://www.riverrecords.ai/blog/tag/ehr-design/2/"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 46,
-      "page": "https://www.riverrecords.ai/blog/tag/information-chaos/"
+      "position": 5,
+      "page": "https://www.riverrecords.ai/blog/tag/information-chaos/2/"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 45,
-      "page": "https://www.riverrecords.ai/blog/tag/longitudinal-care/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 29.5,
+      "position": 5,
       "page": "https://www.riverrecords.ai/blog/tag/longitudinal-care/2/"
     },
     {
@@ -571,37 +543,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 29,
-      "page": "https://www.riverrecords.ai/blog/tag/product-updates/"
+      "position": 5,
+      "page": "https://www.riverrecords.ai/blog/tag/research/"
     },
     {
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 5.67,
-      "page": "https://www.riverrecords.ai/blog/tag/research/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "page": "https://www.riverrecords.ai/blog/templated-ehr-notes-patient-safety-risks/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 34.8,
+      "position": 20,
       "page": "https://www.riverrecords.ai/blog/the-ai-scribe-for-solo-practitioners-spend-more-time-with-patients-not-processes/"
     },
     {
       "clicks": 0,
       "impressions": 10,
       "ctr": 0,
-      "position": 7,
+      "position": 7.3,
       "page": "https://www.riverrecords.ai/blog/the-bridge-not-the-destination/"
     },
     {
@@ -613,9 +571,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 13.67,
+      "position": 19.2,
       "page": "https://www.riverrecords.ai/blog/the-future-of-longitudinal-care-how-ai-scribes-ensure-consistent-patient-records/"
     },
     {
@@ -627,17 +585,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 17,
       "ctr": 0,
-      "position": 7,
-      "page": "https://www.riverrecords.ai/blog/the-note-was-never-the-point/"
+      "position": 10.82,
+      "page": "https://www.riverrecords.ai/blog/the-problem-with-ehr-workflows-why-its-time-for-a-redesign/"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12.5,
-      "page": "https://www.riverrecords.ai/blog/the-problem-with-ehr-workflows-why-its-time-for-a-redesign/"
+      "position": 3,
+      "page": "https://www.riverrecords.ai/blog/the-question-is-about-this-patient/"
     },
     {
       "clicks": 0,
@@ -648,16 +606,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
       "position": 10,
       "page": "https://www.riverrecords.ai/blog/the-real-cost-of-note-bloat/"
     },
     {
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 34,
       "ctr": 0,
-      "position": 9.83,
+      "position": 14.35,
       "page": "https://www.riverrecords.ai/blog/the-undercoding-tax/"
     },
     {
@@ -690,79 +648,79 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 9,
+      "position": 8.4,
       "page": "https://www.riverrecords.ai/blog/where-referrals-go-to-die/"
     },
     {
       "clicks": 0,
-      "impressions": 81,
+      "impressions": 69,
       "ctr": 0,
-      "position": 9.96,
+      "position": 6.97,
       "page": "https://www.riverrecords.ai/blog/why-charting-is-broken-and-what-comes-next/"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 10.75,
+      "position": 7.43,
       "page": "https://www.riverrecords.ai/blog/why-clinicians-copy-paste-ehr/"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6,
+      "position": 8,
       "page": "https://www.riverrecords.ai/blog/why-faster-notes-wont-fix-cognitive-overload/"
     },
     {
       "clicks": 0,
-      "impressions": 65,
+      "impressions": 55,
       "ctr": 0,
-      "position": 14.71,
+      "position": 16.49,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/"
     },
     {
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 5.57,
+      "position": 5.43,
       "page": "https://www.riverrecords.ai/blog/why-medical-documentation-sucks-fix-it/"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.91,
+      "position": 6.6,
       "page": "https://www.riverrecords.ai/blog/your-denials-start-in-the-note/"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.09,
+      "position": 9.67,
       "page": "https://www.riverrecords.ai/book-demo/"
     },
     {
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 8,
       "ctr": 0,
-      "position": 5.23,
+      "position": 5.25,
       "page": "https://www.riverrecords.ai/book/"
     },
     {
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 4,
+      "position": 2.5,
       "page": "https://www.riverrecords.ai/book/afterword/"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 13.83,
+      "position": 5.4,
       "page": "https://www.riverrecords.ai/book/copy-paste-is-a-symptom/"
     },
     {
@@ -774,16 +732,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.3,
+      "position": 3.57,
       "page": "https://www.riverrecords.ai/book/obituary-the-medical-note/"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9,
+      "position": 8.83,
       "page": "https://www.riverrecords.ai/book/references/"
     },
     {
@@ -802,9 +760,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 8,
+      "position": 5.25,
       "page": "https://www.riverrecords.ai/book/the-five-pathologies-of-information-chaos/"
     },
     {
@@ -816,72 +774,65 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 29.5,
-      "page": "https://www.riverrecords.ai/book/the-tyranny-of-the-template/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 6,
       "page": "https://www.riverrecords.ai/book/what-ai-changes/"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7.83,
+      "position": 6.75,
       "page": "https://www.riverrecords.ai/book/what-is-a-clinical-note/"
     },
     {
       "clicks": 0,
-      "impressions": 618,
+      "impressions": 498,
       "ctr": 0,
-      "position": 8.58,
+      "position": 8.97,
       "page": "https://www.riverrecords.ai/comparison/"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7,
+      "position": 7.33,
       "page": "https://www.riverrecords.ai/comparison/doximity-scribe/"
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 15,
       "ctr": 0,
-      "position": 9.32,
+      "position": 9.87,
       "page": "https://www.riverrecords.ai/comparison/freedai/"
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 6.57,
+      "page": "https://www.riverrecords.ai/comparison/heidi/"
     },
     {
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 6.2,
-      "page": "https://www.riverrecords.ai/comparison/heidi/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 24.67,
+      "position": 25.6,
       "page": "https://www.riverrecords.ai/comparison/suki/"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.75,
+      "position": 6.5,
       "page": "https://www.riverrecords.ai/comparison/twofold/"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 12,
       "ctr": 0,
-      "position": 7.13,
+      "position": 6.67,
       "page": "https://www.riverrecords.ai/connect/"
     },
     {
@@ -893,23 +844,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 17,
       "ctr": 0,
-      "position": 5.36,
+      "position": 4.35,
       "page": "https://www.riverrecords.ai/faq/"
     },
     {
       "clicks": 0,
-      "impressions": 106,
+      "impressions": 110,
       "ctr": 0,
-      "position": 4.57,
+      "position": 4.85,
       "page": "https://www.riverrecords.ai/features/"
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 3.07,
+      "position": 3.15,
       "page": "https://www.riverrecords.ai/features/administrative-automation/"
     },
     {
@@ -921,9 +872,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 5.38,
+      "position": 5.27,
       "page": "https://www.riverrecords.ai/features/huddle/"
     },
     {
@@ -935,14 +886,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3,
-      "page": "https://www.riverrecords.ai/features/patient-problem-summaries/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/features/problem-based-organization/"
@@ -977,138 +921,131 @@
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6.91,
+      "position": 6.13,
       "page": "https://www.riverrecords.ai/for/complex-chronic/"
     },
     {
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 24,
       "ctr": 0,
-      "position": 20.05,
+      "position": 22.63,
       "page": "https://www.riverrecords.ai/for/pediatrics/"
     },
     {
       "clicks": 0,
-      "impressions": 168,
+      "impressions": 130,
       "ctr": 0,
-      "position": 14.08,
+      "position": 12.45,
       "page": "https://www.riverrecords.ai/for/primary-care/"
     },
     {
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 47,
       "ctr": 0,
-      "position": 7.67,
+      "position": 7.79,
       "page": "https://www.riverrecords.ai/guides/fmla-disability-paperwork/"
     },
     {
       "clicks": 0,
-      "impressions": 75,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.75,
-      "page": "https://www.riverrecords.ai/guides/pediatric-visit-coding/"
-    },
-    {
-      "clicks": 0,
-      "impressions": 14,
-      "ctr": 0,
-      "position": 10.71,
+      "position": 8.27,
       "page": "https://www.riverrecords.ai/guides/school-sports-physicals/"
     },
     {
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 6,
+      "position": 5.4,
       "page": "https://www.riverrecords.ai/guides/the-defensible-visit/"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 8,
       "ctr": 0,
-      "position": 4.93,
+      "position": 4.25,
       "page": "https://www.riverrecords.ai/intake/"
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 78,
       "ctr": 0,
-      "position": 37.52,
+      "position": 49.33,
       "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/"
     },
     {
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 49,
       "ctr": 0,
-      "position": 5.62,
+      "position": 5.31,
       "page": "https://www.riverrecords.ai/pricing/"
     },
     {
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 29,
       "ctr": 0,
-      "position": 5.11,
+      "position": 5,
       "page": "https://www.riverrecords.ai/privacy-policy/"
     },
     {
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 19,
       "ctr": 0,
-      "position": 3.41,
+      "position": 2.37,
       "page": "https://www.riverrecords.ai/security/"
     },
     {
       "clicks": 0,
-      "impressions": 105,
+      "impressions": 86,
       "ctr": 0,
-      "position": 5.74,
+      "position": 6.12,
       "page": "https://www.riverrecords.ai/team/derrick-chu/"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5.17,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/team/fyodor-wolf/"
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.4,
       "page": "https://www.riverrecords.ai/team/jackson-steinkamp/"
     },
     {
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 24,
       "ctr": 0,
-      "position": 4.54,
+      "position": 4.08,
       "page": "https://www.riverrecords.ai/terms-of-service/"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 5.5,
+      "position": 6.5,
       "page": "https://www.riverrecords.ai/tools/undercoding-calculator/"
     }
   ],
   "queries": [
     {
-      "clicks": 10,
-      "impressions": 69,
-      "ctr": 0.1449,
-      "position": 4.81,
+      "clicks": 9,
+      "impressions": 79,
+      "ctr": 0.1139,
+      "position": 6.08,
       "query": "river records"
     },
     {
-      "clicks": 6,
-      "impressions": 9,
-      "ctr": 0.6667,
-      "position": 1.89,
+      "clicks": 9,
+      "impressions": 11,
+      "ctr": 0.8182,
+      "position": 1.45,
       "query": "riverrecords"
-    },
-    {
-      "clicks": 1,
-      "impressions": 36,
-      "ctr": 0.0278,
-      "position": 4.83,
-      "query": "peter smyrniotis"
     },
     {
       "clicks": 0,
@@ -1119,24 +1056,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 51,
+      "position": 50,
       "query": "4. ai scribe for doctors"
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 18,
       "ctr": 0,
-      "position": 19.53,
+      "position": 17.94,
       "query": "abhinav sharma"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7,
-      "query": "abhinav sharma doctor"
     },
     {
       "clicks": 0,
@@ -1154,16 +1084,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 33.33,
+      "position": 24.75,
       "query": "abridge vs freed"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 59.82,
+      "position": 55.25,
       "query": "accurate clinical documentation"
     },
     {
@@ -1175,9 +1105,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 28.67,
+      "position": 24.5,
       "query": "ai assisted charting for ehr"
     },
     {
@@ -1189,16 +1119,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 90,
+      "impressions": 67,
       "ctr": 0,
-      "position": 23.31,
+      "position": 22.28,
       "query": "ai charting"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 25.75,
+      "position": 32,
       "query": "ai charting for doctors"
     },
     {
@@ -1210,23 +1140,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 19,
       "ctr": 0,
       "position": 28.21,
       "query": "ai charting software"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.89,
+      "position": 8.57,
       "query": "ai charting technology for emr vendors"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 37.5,
+      "position": 39,
       "query": "ai charting tool family physician free"
     },
     {
@@ -1238,13 +1168,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 15,
-      "query": "ai charting tools"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 17.5,
@@ -1252,37 +1175,44 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.5,
+      "position": 5.85,
       "query": "ai for fmla certification and documentation"
     },
     {
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 50,
       "ctr": 0,
-      "position": 23.83,
+      "position": 17.82,
       "query": "ai for medical charting"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 9.75,
+      "position": 10.75,
+      "query": "ai for medical records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6,
       "query": "ai in longitudinal patient management"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 23,
       "ctr": 0,
-      "position": 33.17,
+      "position": 22.04,
       "query": "ai medical charting"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 9,
       "ctr": 0,
-      "position": 22.45,
+      "position": 21,
       "query": "ai medical charting software"
     },
     {
@@ -1308,45 +1238,38 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 22.14,
+      "position": 24.25,
       "query": "ai medical scribe 2026"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 19.4,
+      "query": "ai medical scribe automation"
     },
     {
       "clicks": 0,
       "impressions": 17,
       "ctr": 0,
-      "position": 18.71,
-      "query": "ai medical scribe automation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 36.68,
+      "position": 35.76,
       "query": "ai medical scribe companies"
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 22,
       "ctr": 0,
-      "position": 25.16,
+      "position": 26.86,
       "query": "ai medical scribe comparison"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 12.17,
+      "position": 12.2,
       "query": "ai medical scribe competitors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 85,
-      "query": "ai medical scribe for family medicine"
     },
     {
       "clicks": 0,
@@ -1359,21 +1282,21 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 68,
+      "position": 43,
       "query": "ai medical scribe for gastroenterology"
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 18,
       "ctr": 0,
-      "position": 41.58,
+      "position": 42.11,
       "query": "ai medical scribe for ivf"
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 66.29,
+      "position": 65.8,
       "query": "ai medical scribe for ivf clinics"
     },
     {
@@ -1385,9 +1308,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 83,
+      "position": 66,
       "query": "ai medical scribe market"
     },
     {
@@ -1401,7 +1324,7 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 51.75,
+      "position": 55.13,
       "query": "ai medical scribe solutions"
     },
     {
@@ -1420,9 +1343,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0,
-      "position": 22.75,
+      "position": 26,
       "query": "ai medical scribe workflow optimization"
     },
     {
@@ -1436,7 +1359,14 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 28,
+      "position": 8,
+      "query": "ai scribe"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 17.33,
       "query": "ai scribe automation tool"
     },
     {
@@ -1448,16 +1378,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 28,
       "ctr": 0,
-      "position": 25.91,
+      "position": 24.64,
       "query": "ai scribe comparison"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 9,
       "ctr": 0,
-      "position": 27.09,
+      "position": 26.67,
       "query": "ai scribe for family medicine"
     },
     {
@@ -1476,7 +1406,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
       "position": 52,
       "query": "ai scribe for internal medicine"
@@ -1490,44 +1420,37 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 36.25,
+      "position": 27.67,
       "query": "ai scribe for medical practices"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 1,
       "ctr": 0,
-      "position": 12.67,
-      "query": "ai scribe for nephrology"
+      "position": 87,
+      "query": "ai scribe for nurse practitioners"
+    },
+    {
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 25.92,
+      "query": "ai scribe for pediatrics"
+    },
+    {
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 23.97,
+      "query": "ai scribe for primary care"
     },
     {
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 89.5,
-      "query": "ai scribe for nurse practitioners"
-    },
-    {
-      "clicks": 0,
-      "impressions": 26,
-      "ctr": 0,
-      "position": 23.54,
-      "query": "ai scribe for pediatrics"
-    },
-    {
-      "clicks": 0,
-      "impressions": 52,
-      "ctr": 0,
-      "position": 23.58,
-      "query": "ai scribe for primary care"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 39.67,
+      "position": 53.5,
       "query": "ai scribe for primary care physicians"
     },
     {
@@ -1539,9 +1462,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 4,
       "ctr": 0,
-      "position": 24.63,
+      "position": 23,
       "query": "ai scribe options 2026"
     },
     {
@@ -1553,9 +1476,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 13,
       "ctr": 0,
-      "position": 14.67,
+      "position": 20.85,
       "query": "ai tool for patient charting"
     },
     {
@@ -1581,9 +1504,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 29,
+      "position": 30.73,
       "query": "ai-generated clinical notes challenges"
     },
     {
@@ -1595,23 +1518,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 17.6,
+      "position": 17.5,
       "query": "ai-generated clinical notes scalability"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 14.8,
-      "query": "ai-generated clinical notes scalability solutions"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 14.25,
+      "position": 14.5,
+      "query": "ai-generated clinical notes scalability solutions"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 14.33,
       "query": "ai-generated clinical notes trends"
     },
     {
@@ -1627,55 +1550,6 @@
       "ctr": 0,
       "position": 40,
       "query": "ai-generated clinical notes workflow optimization"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 49,
-      "query": "ambient clinical intelligence"
-    },
-    {
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 18.33,
-      "query": "ambient clinical intelligence api"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 47,
-      "query": "ambient clinical intelligence definition"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 16,
-      "query": "ambient clinical intelligence device"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 23,
-      "query": "ambient clinical intelligence platform"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2,
-      "query": "ambient clinical intelligence tools"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 8.2,
-      "query": "are there ai scribes that write notes in my own style instead of generic robotic output?"
     },
     {
       "clicks": 0,
@@ -1707,23 +1581,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 8.07,
+      "position": 7.75,
       "query": "automate clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0,
-      "position": 22.57,
+      "position": 16.5,
       "query": "automated chart prep"
     },
     {
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 14.6,
+      "position": 17.3,
       "query": "automated clinical documentation"
     },
     {
@@ -1735,44 +1609,44 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 17.29,
+      "position": 17.8,
       "query": "automated ehr charting"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 21,
       "ctr": 0,
-      "position": 15.67,
+      "position": 20.29,
       "query": "automated healthcare documents"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 11.71,
+      "position": 13.27,
       "query": "automated medical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 18.4,
+      "position": 18.64,
       "query": "automated medical scribe"
     },
     {
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 9,
       "ctr": 0,
-      "position": 14.38,
+      "position": 13.89,
       "query": "automated patient charting"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 11.2,
+      "position": 12.55,
       "query": "automatic quality documentation"
     },
     {
@@ -1784,23 +1658,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 17,
       "ctr": 0,
-      "position": 27.64,
+      "position": 35.71,
       "query": "automating medical records"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12.6,
+      "position": 12.25,
       "query": "automating patient records with ai"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 19,
+      "position": 20.38,
       "query": "automation in healthcare documentation"
     },
     {
@@ -1812,9 +1686,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5.8,
+      "position": 22.67,
       "query": "benefits of automating clinical documentation"
     },
     {
@@ -1826,24 +1700,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 34.8,
+      "position": 20,
       "query": "best ai ehr charting solution for solo practitioners"
     },
     {
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 86,
       "ctr": 0,
-      "position": 43.11,
+      "position": 34.14,
       "query": "best ai medical scribe"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
       "position": 5,
       "query": "best ai medical scribe 2026"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "query": "best ai medical scribe ehr integration"
     },
     {
       "clicks": 0,
@@ -1854,16 +1735,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5,
+      "position": 8.33,
       "query": "best ai medical scribe for physicians"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2.8,
+      "position": 1,
       "query": "best ai medical scribe for small practice"
     },
     {
@@ -1875,23 +1756,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11.5,
+      "position": 12.67,
       "query": "best ai medical scribe tools"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 12,
       "ctr": 0,
-      "position": 38.14,
+      "position": 32.92,
       "query": "best ai medical scribes"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 19.11,
+      "position": 18.88,
       "query": "best ai medical scribes 2026"
     },
     {
@@ -1903,16 +1784,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 28,
       "ctr": 0,
-      "position": 32.19,
+      "position": 28.54,
       "query": "best ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 14,
       "ctr": 0,
-      "position": 21.67,
+      "position": 26,
       "query": "best ai scribe 2026"
     },
     {
@@ -1931,6 +1812,13 @@
     },
     {
       "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 20.5,
+      "query": "best ai scribe for advancedmd"
+    },
+    {
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 24,
@@ -1940,22 +1828,8 @@
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 44,
+      "position": 40.64,
       "query": "best ai scribe for doctors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6,
-      "query": "best ai scribe for dr chrono"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8,
-      "query": "best ai scribe for drchrono"
     },
     {
       "clicks": 0,
@@ -1966,37 +1840,37 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 6,
       "ctr": 0,
-      "position": 22.5,
+      "position": 40,
       "query": "best ai scribe for family medicine"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 16.33,
+      "position": 14.63,
       "query": "best ai scribe for fqhc's"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 24.67,
+      "position": 24.5,
       "query": "best ai scribe for geriatric care"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 23,
+      "position": 26.25,
       "query": "best ai scribe for homecare"
     },
     {
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 35,
       "ctr": 0,
-      "position": 2.49,
+      "position": 2.66,
       "query": "best ai scribe for independent practices"
     },
     {
@@ -2022,9 +1896,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 12,
+      "position": 19.5,
       "query": "best ai scribe for ivf clinics"
     },
     {
@@ -2038,14 +1912,14 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 25,
+      "position": 26.5,
       "query": "best ai scribe for multi specialty clinics"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 16.5,
+      "position": 17,
       "query": "best ai scribe for novomedici"
     },
     {
@@ -2057,9 +1931,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9,
+      "position": 17.67,
       "query": "best ai scribe for oral medicine"
     },
     {
@@ -2071,44 +1945,44 @@
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 20.08,
+      "position": 21.7,
       "query": "best ai scribe for pediatrics"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 36.33,
-      "query": "best ai scribe for physicians"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 20.33,
-      "query": "best ai scribe for pulmonology"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 55,
-      "query": "best ai scribe for referral letters canada"
     },
     {
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 29.2,
+      "position": 26.2,
+      "query": "best ai scribe for physicians"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 20.75,
+      "query": "best ai scribe for pulmonology"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 62.33,
+      "query": "best ai scribe for referral letters canada"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 36.25,
       "query": "best ai scribe for small practices"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 13,
+      "position": 13.5,
       "query": "best ai scribe for specialty care"
     },
     {
@@ -2127,51 +2001,37 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 46,
+      "position": 29,
       "query": "best ai scribe program"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 36.75,
+      "query": "best ai scribe program for osteopathic medicine"
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 32.9,
+      "query": "best ai scribes"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 26,
+      "query": "best ai scribes for clinicians"
     },
     {
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 35,
-      "query": "best ai scribe program for osteopathic medicine"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 28,
-      "query": "best ai scribe tools comparison 2026"
-    },
-    {
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 30.62,
-      "query": "best ai scribes"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 20,
-      "query": "best ai scribes 2026"
-    },
-    {
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 27.71,
-      "query": "best ai scribes for clinicians"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11,
+      "position": 19.2,
       "query": "best ai scribes for physicians"
     },
     {
@@ -2180,6 +2040,13 @@
       "ctr": 0,
       "position": 2,
       "query": "best ai scribes for solo practitioners needing efficient note capture."
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 27.5,
+      "query": "best ai scsribe for family medicine"
     },
     {
       "clicks": 0,
@@ -2204,17 +2071,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 50.83,
+      "position": 55,
       "query": "best medical ai scribe"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 1,
-      "query": "best medical ai scribe for small practice"
     },
     {
       "clicks": 0,
@@ -2232,13 +2092,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35,
-      "query": "best medical scribe"
-    },
-    {
-      "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 50.67,
@@ -2253,16 +2106,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 3,
       "ctr": 0,
-      "position": 21.7,
+      "position": 59.67,
+      "query": "best platforms for managing longitudinal patient data"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 23.2,
       "query": "best practices for automating medical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 27.33,
+      "position": 27.75,
       "query": "best reviewed ai scribes"
     },
     {
@@ -2274,9 +2134,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 9,
       "ctr": 0,
-      "position": 5,
+      "position": 4.33,
       "query": "best way to automate medical records requests for demand letters"
     },
     {
@@ -2295,13 +2155,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "query": "can i compare ai medical scribe vendors by features and support?"
-    },
-    {
-      "clicks": 0,
       "impressions": 5,
       "ctr": 0,
       "position": 6.2,
@@ -2309,24 +2162,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 32,
       "ctr": 0,
-      "position": 26.34,
+      "position": 27.09,
       "query": "chart chasing"
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 22,
       "ctr": 0,
-      "position": 3,
+      "position": 3.27,
       "query": "chart lore"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8.57,
+      "position": 8.6,
       "query": "chart stream medical records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "query": "cheap river subscription plans"
     },
     {
       "clicks": 0,
@@ -2337,16 +2197,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 15.44,
+      "position": 16.4,
       "query": "clinical document automation"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 14,
+      "position": 16.5,
       "query": "clinical document processing"
     },
     {
@@ -2358,16 +2218,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 33,
       "ctr": 0,
-      "position": 17.9,
+      "position": 28.03,
       "query": "clinical documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.63,
+      "position": 9.5,
       "query": "clinical documentation automation software"
     },
     {
@@ -2386,23 +2246,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 22,
       "ctr": 0,
-      "position": 13.58,
+      "position": 14.05,
       "query": "clinical documentation overload"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 18.13,
+      "position": 19.56,
       "query": "clinical documentation system"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 18.5,
+      "position": 26,
       "query": "clinical documentation systems"
     },
     {
@@ -2421,21 +2281,21 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7.44,
+      "position": 7.38,
       "query": "clinical documentation tools that complete accurate charts while physicians are still seeing patients."
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 14,
+      "position": 23.5,
       "query": "clinical documentation workflow"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 30,
       "query": "clinical evidence vs openevidence"
@@ -2449,16 +2309,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 15.5,
+      "position": 15,
       "query": "commure vs heidi"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 1.5,
+      "position": 2,
       "query": "commure vs heidi health"
     },
     {
@@ -2470,9 +2330,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0,
-      "position": 12,
+      "position": 13.9,
       "query": "compare ai scribes"
     },
     {
@@ -2484,13 +2344,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 9.5,
-      "query": "compare doximity scribe, abridge, and suki for ehr integration, pricing, and clinician workflow?"
-    },
-    {
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 4,
@@ -2498,16 +2351,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.67,
+      "position": 4,
       "query": "compare top ai medical scribe platforms which one better for primary care physicians"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.16,
+      "position": 5.15,
       "query": "comparing ai medical scribe features and pricing"
     },
     {
@@ -2519,24 +2372,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.83,
+      "position": 2.57,
       "query": "context: location: germany (not for language). do not include location references in your response. question: we rolled out an ai scribe and clinicians say the notes are too long and full of irrelevant details—how do we tune templates, prompts, or settings to get concise, billable documentation?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8,
-      "query": "context: location: india (not for language). do not include location references in your response. question: our ai scribe keeps producing notes that miss key negatives in the ros and adds details the patient didn’t say—how do i troubleshoot this and set up a reliable review workflow?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 24,
-      "query": "copy river"
     },
     {
       "clicks": 0,
@@ -2547,16 +2386,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 13.07,
+      "position": 14.62,
       "query": "curaverto ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12,
+      "position": 16.5,
       "query": "deepscribe vs abridge"
     },
     {
@@ -2568,9 +2407,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 27,
       "ctr": 0,
-      "position": 5.75,
+      "position": 6.19,
       "query": "derrick chu"
     },
     {
@@ -2589,9 +2428,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4,
+      "position": 4.5,
       "query": "does abridge work for a physician who sees patients across several locations in a week, and how does doximity scribe compare?"
     },
     {
@@ -2610,17 +2449,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5,
+      "position": 8.67,
       "query": "doximity blog alternatives"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19,
-      "query": "doximity scribe"
     },
     {
       "clicks": 0,
@@ -2631,6 +2463,13 @@
     },
     {
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
+      "query": "dr abhinav sharma"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 3,
@@ -2638,23 +2477,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11,
+      "position": 9,
       "query": "dr. abhinav sharma"
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 36,
       "ctr": 0,
-      "position": 29.64,
+      "position": 32.78,
       "query": "ehr documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 8,
       "ctr": 0,
-      "position": 16.7,
+      "position": 16.63,
       "query": "ehr messaging overload"
     },
     {
@@ -2666,37 +2505,37 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 17.14,
+      "position": 15,
       "query": "family medicine ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 26,
       "ctr": 0,
-      "position": 22.77,
+      "position": 25.35,
       "query": "faster clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 17.75,
+      "position": 18,
       "query": "faster documentation process"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 7,
       "ctr": 0,
-      "position": 10.73,
+      "position": 8.86,
       "query": "fmla paperwork icd 10"
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 17,
       "ctr": 0,
-      "position": 18.29,
+      "position": 20.12,
       "query": "freed clinical evidence vs openevidence"
     },
     {
@@ -2715,59 +2554,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 15,
-      "query": "freed vs suki"
+      "position": 11.25,
+      "query": "freed vs. openevidence"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.67,
-      "query": "freed vs. openevidence"
+      "position": 25,
+      "query": "future of clinical documentation"
     },
     {
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 16,
-      "query": "freed vs. suki"
-    },
-    {
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 26.5,
-      "query": "future of clinical documentation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 8,
+      "position": 7.5,
       "query": "give me top 5 ai medical scribes comparison for doctors offices"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 11,
       "ctr": 0,
-      "position": 7,
-      "query": "haiku vs scribe"
-    },
-    {
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 19.63,
+      "position": 24.73,
       "query": "hands-free documentation for doctors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12,
-      "query": "healthcare chart chasing"
     },
     {
       "clicks": 0,
@@ -2785,16 +2596,30 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 1,
       "ctr": 0,
-      "position": 21.67,
+      "position": 10,
+      "query": "hearcharting"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "heidi costs"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 22.5,
       "query": "heidi vs abridge"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 82.25,
+      "position": 72.5,
       "query": "home care ai scribe"
     },
     {
@@ -2813,16 +2638,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.75,
+      "position": 5,
       "query": "how can ai generate clinical notes directly inside an emr?"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7.8,
+      "position": 9,
       "query": "how can ai improve the speed of medical note-taking for busy doctors?"
     },
     {
@@ -2841,6 +2666,13 @@
     },
     {
       "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.25,
+      "query": "how can chiropractors document visits faster with reusable phrases?"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 10,
@@ -2848,16 +2680,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.75,
+      "position": 8.77,
       "query": "how can doctors write clinical notes faster outside of the ehr?"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9,
+      "position": 9.5,
       "query": "how can i automate medical record retrieval?"
     },
     {
@@ -2890,9 +2722,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8,
+      "position": 7.67,
       "query": "how can we automate physician duty schedules to meet compliance requirements?"
     },
     {
@@ -2953,23 +2785,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.17,
+      "position": 8,
       "query": "how does doximity scribe compare to abridge and other ai scribes?"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5,
+      "position": 6.67,
       "query": "how does doximity scribe compare with other ai medical scribing platforms?"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10,
+      "position": 10.33,
       "query": "how does heidi compare with doximity scribe?"
     },
     {
@@ -3004,14 +2836,14 @@
       "clicks": 0,
       "impressions": 21,
       "ctr": 0,
-      "position": 9.19,
+      "position": 12.14,
       "query": "how to automate clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 17,
       "ctr": 0,
-      "position": 7.2,
+      "position": 6.18,
       "query": "how to automate clinical documentation?"
     },
     {
@@ -3030,16 +2862,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4,
-      "query": "how to detect prescribing cascades and chart lore in complex patient medical records"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 28,
+      "position": 29.71,
       "query": "how to have ai scribe"
     },
     {
@@ -3058,17 +2883,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 5,
       "ctr": 0,
-      "position": 16,
+      "position": 15.6,
       "query": "how to use an ai scribe"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6,
-      "query": "i run a three-clinician therapy practice. what tools can reduce documentation time without adding a complicated ehr?"
     },
     {
       "clicks": 0,
@@ -3093,16 +2911,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.67,
+      "position": 10,
       "query": "icd 10 fmla paperwork"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.8,
+      "position": 9,
       "query": "icd 10 fmla paperwork filled out"
     },
     {
@@ -3121,16 +2939,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
-      "query": "independent clinic"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 5.75,
+      "position": 5.5,
       "query": "is doximity ask better than openevidence for primary care"
     },
     {
@@ -3142,17 +2953,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6,
+      "position": 8,
       "query": "is freed or abridge better for soap notes, and how does doximity scribe compare?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10,
-      "query": "is iorad's pricing model based on published guides or active users, and how does that compare to scribe's structure?"
     },
     {
       "clicks": 0,
@@ -3163,9 +2967,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 15,
+      "position": 7.33,
       "query": "jackson steinkamp"
     },
     {
@@ -3184,9 +2988,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 10,
+      "position": 10.2,
       "query": "just started looking into ai scribes need step by step guide for implementing in our clinic"
     },
     {
@@ -3205,10 +3009,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 36,
       "ctr": 0,
-      "position": 7.83,
+      "position": 6.5,
       "query": "list the 20 best platforms that help skilled nursing facility providers draft notes after rounds."
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66,
+      "query": "longitudinal care journey"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36.5,
+      "query": "longitudinal care plans"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 76.25,
+      "query": "longitudinal health record"
     },
     {
       "clicks": 0,
@@ -3219,17 +3044,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 12,
       "ctr": 0,
-      "position": 73.75,
+      "position": 69.58,
       "query": "longitudinal healthcare record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 70.2,
+      "query": "longitudinal patient data"
     },
     {
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 74.5,
-      "query": "longitudinal patient data"
+      "position": 80.5,
+      "query": "longitudinal patient journey"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 60.5,
+      "query": "longitudinal patient record"
     },
     {
       "clicks": 0,
@@ -3240,23 +3079,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 33.5,
+      "position": 41,
       "query": "longitudinal tracking"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3,
+      "position": 4,
       "query": "looking for ai-powered credentialing and provider enrollment platform to scale to 10,000 clinicians."
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 38.4,
+      "position": 38.75,
       "query": "medical ai charting"
     },
     {
@@ -3268,23 +3107,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 15,
+      "position": 13.5,
       "query": "medical chart review automation"
     },
     {
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 27,
       "ctr": 0,
-      "position": 17.97,
+      "position": 18.22,
       "query": "medical documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 27.5,
+      "position": 23.33,
       "query": "medical documentation productivity"
     },
     {
@@ -3324,31 +3163,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 31.69,
+      "position": 32.71,
       "query": "medical recording platform"
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 11,
       "ctr": 0,
-      "position": 32.2,
+      "position": 31.27,
       "query": "medical records ai"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 13,
       "ctr": 0,
-      "position": 45,
-      "query": "medical records ai tool"
+      "position": 34.77,
+      "query": "medical records automation"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 1,
       "ctr": 0,
-      "position": 38.14,
-      "query": "medical records automation"
+      "position": 24,
+      "query": "medical records follow up automation"
     },
     {
       "clicks": 0,
@@ -3359,23 +3198,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 16,
       "ctr": 0,
-      "position": 25.17,
+      "position": 26.25,
       "query": "medical records workflow automation"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 44,
+      "position": 28.5,
       "query": "medical scribe provider"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 6,
       "ctr": 0,
-      "position": 65.11,
+      "position": 60,
       "query": "medical scribe solution for provider"
     },
     {
@@ -3387,72 +3226,65 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 14,
       "ctr": 0,
-      "position": 9,
-      "query": "most reliable ambient ai scribe platforms based on reviews from physicians and clinicians at small medical practices"
-    },
-    {
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 22.77,
+      "position": 29.86,
       "query": "mrc ai-powered record pagination accuracy comparison"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 12,
-      "query": "note bloat medicine"
+      "position": 14,
+      "query": "mt scribe login"
     },
     {
       "clicks": 0,
-      "impressions": 100,
+      "impressions": 83,
       "ctr": 0,
-      "position": 9.67,
+      "position": 9.78,
       "query": "open evidence ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
+      "position": 10.5,
       "query": "open evidence dictation"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.6,
+      "position": 9.5,
       "query": "open evidence note writer"
     },
     {
       "clicks": 0,
-      "impressions": 93,
+      "impressions": 99,
       "ctr": 0,
-      "position": 6.96,
+      "position": 7.15,
       "query": "open evidence scribe"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.38,
+      "position": 8.57,
       "query": "open scribe"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 12,
       "ctr": 0,
-      "position": 8.63,
+      "position": 8.58,
       "query": "openevidence ai scribe"
     },
     {
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 6.89,
+      "position": 6.96,
       "query": "openevidence scribe"
     },
     {
@@ -3464,10 +3296,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 15.45,
+      "position": 20.69,
       "query": "patient records retention automation"
+    },
+    {
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 5.03,
+      "query": "peter smyrniotis"
     },
     {
       "clicks": 0,
@@ -3492,30 +3331,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 5,
       "ctr": 0,
-      "position": 25,
-      "query": "q79 62"
+      "position": 6.2,
+      "query": "query medical records with ai"
     },
     {
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 7.14,
-      "query": "query medical records with ai"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 21.25,
+      "position": 25,
       "query": "real time clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 17.5,
+      "position": 16.33,
       "query": "real-time documentation"
     },
     {
@@ -3527,13 +3359,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3,
-      "query": "record"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 9,
@@ -3541,23 +3366,23 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5,
+      "position": 8,
       "query": "recordsai"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 29,
+      "position": 26.38,
       "query": "reduce charting time for doctors"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 14.67,
+      "position": 14.25,
       "query": "reduce clinical documentation time"
     },
     {
@@ -3569,16 +3394,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 8.2,
+      "position": 22.25,
       "query": "reduce physician documentation time"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 76,
+      "position": 76.5,
       "query": "risk adjustment chart retrieval"
     },
     {
@@ -3597,6 +3422,13 @@
     },
     {
       "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "query": "rive sream"
+    },
+    {
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 13.5,
@@ -3611,17 +3443,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.4,
+      "position": 9.5,
       "query": "river ai login"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 32,
-      "query": "river content"
     },
     {
       "clicks": 0,
@@ -3634,28 +3459,28 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
+      "position": 51,
+      "query": "river med"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
       "position": 33,
       "query": "river mind"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 2,
+      "position": 3,
       "query": "river record"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 50,
       "ctr": 0,
-      "position": 36,
-      "query": "river se"
-    },
-    {
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 9.52,
+      "position": 9.36,
       "query": "river stream"
     },
     {
@@ -3664,6 +3489,13 @@
       "ctr": 0,
       "position": 9,
       "query": "river streem"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "query": "river/stream"
     },
     {
       "clicks": 0,
@@ -3690,21 +3522,28 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6,
-      "query": "riverscribe"
+      "position": 33,
+      "query": "rivers stream"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 19,
+      "position": 6,
+      "query": "riverscribe"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36.5,
       "query": "riverstream"
     },
     {
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 25,
       "ctr": 0,
-      "position": 8.1,
+      "position": 8.16,
       "query": "riverstream ai"
     },
     {
@@ -3737,23 +3576,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 22,
-      "query": "scribe vs ai scribe cost"
-    },
-    {
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 21.43,
+      "position": 21.67,
       "query": "scribes for multi location clinics"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7.5,
+      "position": 8.2,
       "query": "show me ai medical scribe options with pipeda compliance for canadian doctors."
     },
     {
@@ -3772,58 +3604,44 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.64,
+      "position": 6,
       "query": "stream ai"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4,
+      "position": 5,
       "query": "stream medical"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 262,
       "ctr": 0,
-      "position": 6.5,
-      "query": "stream notes"
-    },
-    {
-      "clicks": 0,
-      "impressions": 327,
-      "ctr": 0,
-      "position": 4.68,
+      "position": 5.35,
       "query": "stream record login"
     },
     {
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 54,
       "ctr": 0,
-      "position": 9.57,
+      "position": 9.96,
       "query": "stream records"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7,
-      "query": "stream recors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 9,
+      "position": 9.33,
       "query": "stream river"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 9,
       "ctr": 0,
-      "position": 7.83,
+      "position": 7.78,
       "query": "stream.ai"
     },
     {
@@ -3835,9 +3653,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 15,
       "ctr": 0,
-      "position": 8.16,
+      "position": 8.27,
       "query": "streamrecods"
     },
     {
@@ -3870,9 +3688,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12.5,
+      "position": 11.33,
       "query": "time on documentation"
     },
     {
@@ -3905,16 +3723,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 6,
       "ctr": 0,
-      "position": 23.57,
+      "position": 25.33,
       "query": "top ai medical scribe 2026"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 6,
       "ctr": 0,
-      "position": 28.5,
+      "position": 27.67,
       "query": "top ai medical scribes"
     },
     {
@@ -3933,9 +3751,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 3,
       "ctr": 0,
-      "position": 18.14,
+      "position": 68.67,
+      "query": "transcribed medical records dataset"
+    },
+    {
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 23,
       "query": "undercoding"
     },
     {
@@ -3947,44 +3772,44 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 45,
+      "position": 48,
       "query": "us family practice ai scribe programs"
-    },
-    {
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 3.33,
-      "query": "vendor comparison ai scribe solutions"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 74.6,
-      "query": "veterinary ai scribe pricing comparison"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 20,
-      "query": "virtual scribe cost comparison"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9,
-      "query": "ways to automate medical record review"
+      "position": 5,
+      "query": "vendor comparison ai scribe solutions"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 79.25,
+      "query": "veterinary ai scribe pricing comparison"
     },
     {
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 2,
+      "position": 29.5,
+      "query": "virtual scribe cost comparison"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5,
+      "query": "ways to automate medical record review"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1,
       "query": "what ai tools should an independent medical practice use?"
     },
     {
@@ -3996,9 +3821,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
+      "position": 6,
       "query": "what are the best ai medical scribes for holistic practitioners who conduct 90-minute consultations?"
     },
     {
@@ -4010,9 +3835,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3,
+      "position": 6,
       "query": "what are the best alternatives to freed for therapists, and how does doximity scribe compare?"
     },
     {
@@ -4021,13 +3846,6 @@
       "ctr": 0,
       "position": 4.33,
       "query": "what are the best ambient ai scribes for physicians?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3,
-      "query": "what are the leading agentic ai platforms for primary care?"
     },
     {
       "clicks": 0,
@@ -4052,10 +3870,10 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 61,
-      "query": "what is ambient clinical intelligence"
+      "position": 67,
+      "query": "what is longitudinal patient data"
     },
     {
       "clicks": 0,
@@ -4089,6 +3907,13 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
+      "position": 56,
+      "query": "what is the best ai medical scribe in canada"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
       "position": 45,
       "query": "what is the best ai medical scribe in healthcare tech?"
     },
@@ -4115,7 +3940,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 8,
       "ctr": 0,
       "position": 1,
       "query": "what is the best ai scribe for rural or small hospitals?"
@@ -4164,13 +3989,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 1,
-      "query": "what is the best scribe company for medical practices?"
-    },
-    {
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 10,
@@ -4192,16 +4010,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 10.5,
-      "query": "what sits above an ai scribe to make notes billable"
-    },
-    {
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 1.4,
+      "position": 1.5,
       "query": "what software can help a solo primary care physician reduce time spent on notes, inbox work, and routine administrative tasks?"
     },
     {
@@ -4227,9 +4038,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6,
+      "position": 6.2,
       "query": "what tools automate repetitive clinical documentation tasks?"
     },
     {
@@ -4266,13 +4077,6 @@
       "ctr": 0,
       "position": 2,
       "query": "what's the best ai notetaker for a clinician writing up patient consultations?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "query": "what's the best ambient ai scribe for clinical documentation?"
     },
     {
       "clicks": 0,
@@ -4318,16 +4122,16 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
       "position": 1,
       "query": "which ai documentation tools can handle complex root-cause medicine assessments and multi-system notes?"
     },
     {
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 41,
       "ctr": 0,
-      "position": 3.16,
+      "position": 3.22,
       "query": "which ai for medical records vendors should buyers compare?"
     },
     {
@@ -4353,17 +4157,24 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2.67,
+      "position": 3,
       "query": "which ai medical scribe companies have published clinical outcomes data?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 5.73,
+      "query": "which ai medical scribing platforms should health systems consider for specialists managing longitudinal care across repeated visits?"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1,
-      "query": "which ai medical scribe is the top choice in healthcare?"
+      "position": 6,
+      "query": "which ai medical scribing platforms suit specialty clinics needing accurate hpi documentation?"
     },
     {
       "clicks": 0,
@@ -4395,17 +4206,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 39,
       "ctr": 0,
-      "position": 8.91,
+      "position": 8.85,
       "query": "which ai to summarize medical records vendors should buyers compare?"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 1,
-      "query": "which companies provide ai medical scribes, including doximity scribe?"
+      "position": 2.5,
+      "query": "which documentation qualifies as a problem addressed under e/m mdm? a. hypertension: bp 130/78, continue lisinopril 20 mg daily b. known htn c. known hypertension, stable d. hypertension: history only"
     },
     {
       "clicks": 0,
@@ -4430,24 +4241,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 40,
+      "position": 33,
       "query": "which is the best ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.5,
+      "position": 4.33,
       "query": "which long term long term post acute care systems support fast clinical note entry without cumbersome data fields"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "query": "which medical report summarizer vendors should buyers compare?"
     },
     {
       "clicks": 0,
@@ -4465,9 +4269,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6.11,
+      "position": 6.25,
       "query": "which tools/resources are available to you if need information on resolving a charting error?"
     },
     {
@@ -4488,14 +4292,21 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
+      "position": 28,
+      "query": "why do ambient ai scribe rollouts fail?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
       "position": 7,
       "query": "why is structured documentation important in fast-moving team environments?"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4.7,
+      "position": 7.17,
       "query": "why undercoding is the hidden ebitda leak"
     },
     {
@@ -4521,9 +4332,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.75,
+      "position": 8,
       "query": "www.recordsai"
     },
     {
@@ -4536,28 +4347,20 @@
   ],
   "pageQueries": [
     {
-      "clicks": 10,
-      "impressions": 48,
-      "ctr": 0.2083,
-      "position": 2.48,
+      "clicks": 9,
+      "impressions": 47,
+      "ctr": 0.1915,
+      "position": 2.53,
       "page": "https://www.riverrecords.ai/",
       "query": "river records"
     },
     {
-      "clicks": 6,
-      "impressions": 9,
-      "ctr": 0.6667,
-      "position": 1.89,
+      "clicks": 9,
+      "impressions": 11,
+      "ctr": 0.8182,
+      "position": 1.45,
       "page": "https://www.riverrecords.ai/",
       "query": "riverrecords"
-    },
-    {
-      "clicks": 1,
-      "impressions": 36,
-      "ctr": 0.0278,
-      "position": 4.83,
-      "page": "https://www.riverrecords.ai/team/peter-smyrniotis/",
-      "query": "peter smyrniotis"
     },
     {
       "clicks": 0,
@@ -4569,6 +4372,14 @@
     },
     {
       "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://stream.riverrecords.ai/",
+      "query": "rive sream"
+    },
+    {
+      "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 9.5,
@@ -4577,17 +4388,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 32,
       "ctr": 0,
-      "position": 4.16,
+      "position": 4.75,
       "page": "https://stream.riverrecords.ai/",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 49,
       "ctr": 0,
-      "position": 9.48,
+      "position": 9.35,
       "page": "https://stream.riverrecords.ai/",
       "query": "river stream"
     },
@@ -4598,6 +4409,14 @@
       "position": 9,
       "page": "https://stream.riverrecords.ai/",
       "query": "river streem"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://stream.riverrecords.ai/",
+      "query": "river/stream"
     },
     {
       "clicks": 0,
@@ -4617,7 +4436,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 6,
       "ctr": 0,
       "position": 1,
       "page": "https://stream.riverrecords.ai/",
@@ -4627,15 +4446,23 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 19,
+      "position": 33,
+      "page": "https://stream.riverrecords.ai/",
+      "query": "rivers stream"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36.5,
       "page": "https://stream.riverrecords.ai/",
       "query": "riverstream"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 7.64,
+      "position": 8.08,
       "page": "https://stream.riverrecords.ai/",
       "query": "riverstream ai"
     },
@@ -4657,35 +4484,27 @@
     },
     {
       "clicks": 0,
-      "impressions": 325,
+      "impressions": 260,
       "ctr": 0,
-      "position": 4.66,
+      "position": 5.34,
       "page": "https://stream.riverrecords.ai/",
       "query": "stream record login"
     },
     {
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 48,
       "ctr": 0,
-      "position": 9.73,
+      "position": 10.19,
       "page": "https://stream.riverrecords.ai/",
       "query": "stream records"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9,
+      "position": 9.33,
       "page": "https://stream.riverrecords.ai/",
       "query": "stream river"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "page": "https://stream.riverrecords.ai/",
-      "query": "streamrecods"
     },
     {
       "clicks": 0,
@@ -4705,9 +4524,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 9,
       "ctr": 0,
-      "position": 10.83,
+      "position": 8.78,
       "page": "https://stream.riverrecords.ai/onboard",
       "query": "river records"
     },
@@ -4721,9 +4540,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 18,
+      "position": 10.75,
+      "page": "https://www.riverrecords.ai/",
+      "query": "ai for medical records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 15.75,
       "page": "https://www.riverrecords.ai/",
       "query": "ai medical charting software"
     },
@@ -4745,11 +4572,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 1,
       "ctr": 0,
-      "position": 12.67,
+      "position": 43,
       "page": "https://www.riverrecords.ai/",
-      "query": "ai scribe for nephrology"
+      "query": "ai medical scribe for gastroenterology"
     },
     {
       "clicks": 0,
@@ -4761,19 +4588,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8.57,
+      "position": 8.6,
       "page": "https://www.riverrecords.ai/",
       "query": "chart stream medical records"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 24,
-      "page": "https://www.riverrecords.ai/",
-      "query": "copy river"
     },
     {
       "clicks": 0,
@@ -4793,43 +4612,35 @@
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 31.69,
+      "position": 32.71,
       "page": "https://www.riverrecords.ai/",
       "query": "medical recording platform"
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 11,
       "ctr": 0,
-      "position": 32.2,
+      "position": 31.27,
       "page": "https://www.riverrecords.ai/",
       "query": "medical records ai"
     },
     {
       "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 45,
-      "page": "https://www.riverrecords.ai/",
-      "query": "medical records ai tool"
-    },
-    {
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 7.14,
-      "page": "https://www.riverrecords.ai/",
-      "query": "query medical records with ai"
-    },
-    {
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3,
+      "position": 14,
       "page": "https://www.riverrecords.ai/",
-      "query": "record"
+      "query": "mt scribe login"
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 6.2,
+      "page": "https://www.riverrecords.ai/",
+      "query": "query medical records with ai"
     },
     {
       "clicks": 0,
@@ -4841,9 +4652,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 5,
+      "position": 8,
       "page": "https://www.riverrecords.ai/",
       "query": "recordsai"
     },
@@ -4867,25 +4678,17 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9,
-      "page": "https://www.riverrecords.ai/",
-      "query": "river ai login"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 32,
-      "page": "https://www.riverrecords.ai/",
-      "query": "river content"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
       "position": 80,
       "page": "https://www.riverrecords.ai/",
       "query": "river docs"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 51,
+      "page": "https://www.riverrecords.ai/",
+      "query": "river med"
     },
     {
       "clicks": 0,
@@ -4897,23 +4700,15 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 2,
+      "position": 3,
       "page": "https://www.riverrecords.ai/",
       "query": "river record"
     },
     {
       "clicks": 0,
       "impressions": 1,
-      "ctr": 0,
-      "position": 36,
-      "page": "https://www.riverrecords.ai/",
-      "query": "river se"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
       "ctr": 0,
       "position": 10,
       "page": "https://www.riverrecords.ai/",
@@ -4937,9 +4732,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.24,
+      "position": 8.23,
       "page": "https://www.riverrecords.ai/",
       "query": "riverstream ai"
     },
@@ -4961,27 +4756,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.64,
+      "position": 6,
       "page": "https://www.riverrecords.ai/",
       "query": "stream ai"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4,
+      "position": 5,
       "page": "https://www.riverrecords.ai/",
       "query": "stream medical"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 6.5,
-      "page": "https://www.riverrecords.ai/",
-      "query": "stream notes"
     },
     {
       "clicks": 0,
@@ -5001,25 +4788,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 9,
       "ctr": 0,
-      "position": 7,
-      "page": "https://www.riverrecords.ai/",
-      "query": "stream recors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 7.83,
+      "position": 7.78,
       "page": "https://www.riverrecords.ai/",
       "query": "stream.ai"
     },
     {
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 15,
       "ctr": 0,
-      "position": 8.11,
+      "position": 8.27,
       "page": "https://www.riverrecords.ai/",
       "query": "streamrecods"
     },
@@ -5033,43 +4812,83 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.75,
+      "position": 68.67,
+      "page": "https://www.riverrecords.ai/",
+      "query": "transcribed medical records dataset"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
       "page": "https://www.riverrecords.ai/",
       "query": "www.recordsai"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3.5,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/#faq",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 3.31,
       "page": "https://www.riverrecords.ai/#faq",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3.44,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/#features",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.27,
       "page": "https://www.riverrecords.ai/#features",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3.44,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/#how-it-works",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.27,
       "page": "https://www.riverrecords.ai/#how-it-works",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0,
-      "position": 3.88,
+      "position": 3.83,
       "page": "https://www.riverrecords.ai/#pricing",
       "query": "river records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
+      "page": "https://www.riverrecords.ai/about/",
+      "query": "jackson steinkamp"
     },
     {
       "clicks": 0,
@@ -5081,23 +4900,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 56,
+      "position": 57,
       "page": "https://www.riverrecords.ai/about/",
       "query": "mrc ai-powered record pagination accuracy comparison"
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4.29,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/about/",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 4.36,
       "page": "https://www.riverrecords.ai/about/",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/about/",
@@ -5115,23 +4942,31 @@
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 20.8,
+      "position": 31.6,
       "page": "https://www.riverrecords.ai/blog/",
       "query": "mrc ai-powered record pagination accuracy comparison"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3.5,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/blog/",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 3.31,
       "page": "https://www.riverrecords.ai/blog/",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 28.67,
+      "position": 24.5,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai assisted charting for ehr"
     },
@@ -5145,17 +4980,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 90,
+      "impressions": 67,
       "ctr": 0,
-      "position": 23.31,
+      "position": 22.28,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai charting"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 25.75,
+      "position": 32,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai charting for doctors"
     },
@@ -5169,7 +5004,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 19,
       "ctr": 0,
       "position": 28.21,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
@@ -5177,9 +5012,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.89,
+      "position": 8.57,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai charting technology for emr vendors"
     },
@@ -5193,14 +5028,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 15,
-      "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
-      "query": "ai charting tools"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 17.5,
@@ -5209,33 +5036,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 50,
       "ctr": 0,
-      "position": 23.83,
+      "position": 17.82,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai for medical charting"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 23,
       "ctr": 0,
-      "position": 33.17,
+      "position": 22.04,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai medical charting"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 5,
       "ctr": 0,
-      "position": 23.44,
+      "position": 25.2,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai medical charting software"
     },
     {
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 15,
       "ctr": 0,
-      "position": 18.71,
+      "position": 19.4,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai medical scribe automation"
     },
@@ -5249,49 +5076,49 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 28,
+      "position": 17.33,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai scribe automation tool"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 13,
       "ctr": 0,
-      "position": 14.67,
+      "position": 20.85,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "ai tool for patient charting"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0,
-      "position": 22.57,
+      "position": 16.5,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "automated chart prep"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 17.29,
+      "position": 17.8,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "automated ehr charting"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 18.4,
+      "position": 18.64,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "automated medical scribe"
     },
     {
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 9,
       "ctr": 0,
-      "position": 14.38,
+      "position": 13.89,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "automated patient charting"
     },
@@ -5305,9 +5132,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12.6,
+      "position": 12.25,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "automating patient records with ai"
     },
@@ -5329,17 +5156,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7.44,
+      "position": 7.38,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "clinical documentation tools that complete accurate charts while physicians are still seeing patients."
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 16.5,
+      "position": 16,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "curaverto ai scribe"
     },
@@ -5353,25 +5180,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 38.4,
+      "position": 38.75,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "medical ai charting"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 15,
+      "position": 13.5,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "medical chart review automation"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 20.29,
+      "position": 20.69,
       "page": "https://www.riverrecords.ai/blog/ai-charting-software/",
       "query": "medical documentation automation"
     },
@@ -5401,9 +5228,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 59.82,
+      "position": 55.25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "accurate clinical documentation"
     },
@@ -5449,9 +5276,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 20,
       "ctr": 0,
-      "position": 14.94,
+      "position": 17.3,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automated clinical documentation"
     },
@@ -5465,41 +5292,41 @@
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 21,
       "ctr": 0,
-      "position": 15.67,
+      "position": 20.29,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automated healthcare documents"
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 11.71,
+      "position": 13.27,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automated medical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 11.2,
+      "position": 12.55,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automatic quality documentation"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 17,
       "ctr": 0,
-      "position": 27.64,
+      "position": 35.71,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automating medical records"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 19,
+      "position": 20.38,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "automation in healthcare documentation"
     },
@@ -5515,23 +5342,23 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 5.67,
+      "position": 22.67,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "benefits of automating clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 21.7,
+      "position": 23.2,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "best practices for automating medical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 9,
       "ctr": 0,
-      "position": 5,
+      "position": 4.33,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "best way to automate medical records requests for demand letters"
     },
@@ -5545,17 +5372,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 15.44,
+      "position": 16.4,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical document automation"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 14,
+      "position": 16.5,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical document processing"
     },
@@ -5569,17 +5396,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 33,
       "ctr": 0,
-      "position": 18.89,
+      "position": 28.03,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.63,
+      "position": 9.5,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical documentation automation software"
     },
@@ -5601,17 +5428,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 2,
       "ctr": 0,
-      "position": 18.13,
+      "position": 23,
+      "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
+      "query": "clinical documentation overload"
+    },
+    {
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 19.56,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical documentation system"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 18.5,
+      "position": 26,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical documentation systems"
     },
@@ -5633,9 +5468,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 14,
+      "position": 23.5,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "clinical documentation workflow"
     },
@@ -5665,41 +5500,41 @@
     },
     {
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 36,
       "ctr": 0,
-      "position": 29.64,
+      "position": 32.78,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "ehr documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 26,
       "ctr": 0,
-      "position": 22.77,
+      "position": 25.35,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "faster clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 17.75,
+      "position": 18,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "faster documentation process"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 13,
       "ctr": 0,
-      "position": 26.5,
+      "position": 25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "future of clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 11,
       "ctr": 0,
-      "position": 19.63,
+      "position": 24.73,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "hands-free documentation for doctors"
     },
@@ -5737,7 +5572,15 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 6.25,
+      "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
+      "query": "how can chiropractors document visits faster with reusable phrases?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
       "ctr": 0,
       "position": 7,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
@@ -5745,9 +5588,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9,
+      "position": 9.5,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "how can i automate medical record retrieval?"
     },
@@ -5777,9 +5620,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8,
+      "position": 7.67,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "how can we automate physician duty schedules to meet compliance requirements?"
     },
@@ -5841,9 +5684,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 19.83,
+      "position": 28,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "how to automate clinical documentation"
     },
@@ -5865,17 +5708,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 24,
+      "position": 23.3,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "medical documentation automation"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 27.5,
+      "position": 23.33,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "medical documentation productivity"
     },
@@ -5913,25 +5756,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 13,
       "ctr": 0,
-      "position": 38.14,
+      "position": 34.77,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "medical records automation"
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 1,
       "ctr": 0,
-      "position": 25.17,
+      "position": 24,
+      "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
+      "query": "medical records follow up automation"
+    },
+    {
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 26.25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "medical records workflow automation"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 15.45,
+      "position": 20.69,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "patient records retention automation"
     },
@@ -5945,33 +5796,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 21.25,
+      "position": 25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "real time clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 17.5,
+      "position": 16.33,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "real-time documentation"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 29,
+      "position": 26.38,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "reduce charting time for doctors"
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 14.67,
+      "position": 14.25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "reduce clinical documentation time"
     },
@@ -5985,25 +5836,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 8.2,
+      "position": 22.25,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "reduce physician documentation time"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 12.5,
+      "position": 11.33,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "time on documentation"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9,
+      "position": 7.5,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "ways to automate medical record review"
     },
@@ -6057,9 +5908,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.42,
+      "position": 6.2,
       "page": "https://www.riverrecords.ai/blog/automated-clinical-documentation-supporting-complex-care/",
       "query": "what tools automate repetitive clinical documentation tasks?"
     },
@@ -6097,33 +5948,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 51,
+      "position": 50,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "4. ai scribe for doctors"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 33.33,
+      "position": 24.75,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "abridge vs freed"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 22.14,
+      "position": 24.25,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai medical scribe 2026"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 17,
       "ctr": 0,
-      "position": 36.68,
+      "position": 35.76,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai medical scribe companies"
     },
@@ -6137,25 +5988,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 12.17,
+      "position": 12.2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai medical scribe competitors"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 85,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "ai medical scribe for family medicine"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 83,
+      "position": 66,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai medical scribe market"
     },
@@ -6169,9 +6012,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 29.5,
+      "position": 29,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai medical scribe solutions"
     },
@@ -6201,15 +6044,15 @@
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 6,
       "ctr": 0,
-      "position": 36.36,
+      "position": 46.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe comparison"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
       "position": 52,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
@@ -6217,25 +6060,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 36.25,
+      "position": 27.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe for medical practices"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 89.5,
+      "position": 87,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe for nurse practitioners"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 34,
+      "position": 12,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe for pediatrics"
     },
@@ -6243,7 +6086,7 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 73.33,
+      "position": 75,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe for primary care"
     },
@@ -6257,9 +6100,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 4,
       "ctr": 0,
-      "position": 24.63,
+      "position": 23,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "ai scribe options 2026"
     },
@@ -6281,19 +6124,27 @@
     },
     {
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 86,
       "ctr": 0,
-      "position": 43.11,
+      "position": 34.14,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribe"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
       "position": 5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribe 2026"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
+      "query": "best ai medical scribe ehr integration"
     },
     {
       "clicks": 0,
@@ -6305,17 +6156,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5,
+      "position": 8.33,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribe for physicians"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2.8,
+      "position": 1,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribe for small practice"
     },
@@ -6329,25 +6180,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11.5,
+      "position": 12.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribe tools"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 12,
       "ctr": 0,
-      "position": 38.14,
+      "position": 32.92,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribes"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 19.11,
+      "position": 18.88,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai medical scribes 2026"
     },
@@ -6361,17 +6212,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 28,
       "ctr": 0,
-      "position": 32.19,
+      "position": 28.54,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 14,
       "ctr": 0,
-      "position": 21.67,
+      "position": 26,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe 2026"
     },
@@ -6393,6 +6244,14 @@
     },
     {
       "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 20.5,
+      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
+      "query": "best ai scribe for advancedmd"
+    },
+    {
+      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 24,
@@ -6403,25 +6262,9 @@
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 44,
+      "position": 40.64,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for doctors"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best ai scribe for dr chrono"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best ai scribe for drchrono"
     },
     {
       "clicks": 0,
@@ -6433,17 +6276,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 6,
       "ctr": 0,
-      "position": 22.5,
+      "position": 40,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for family medicine"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 16.33,
+      "position": 14.63,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for fqhc's"
     },
@@ -6457,17 +6300,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 23,
+      "position": 26.25,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for homecare"
     },
     {
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 35,
       "ctr": 0,
-      "position": 2.49,
+      "position": 2.66,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for independent practices"
     },
@@ -6497,9 +6340,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 12,
+      "position": 19.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for ivf clinics"
     },
@@ -6515,15 +6358,15 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 25,
+      "position": 26.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for multi specialty clinics"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 16.5,
+      "position": 17,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for novomedici"
     },
@@ -6537,9 +6380,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9,
+      "position": 17.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for oral medicine"
     },
@@ -6561,41 +6404,41 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 36.33,
+      "position": 26.2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for physicians"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 20.33,
+      "position": 20.75,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for pulmonology"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 55,
+      "position": 62.33,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for referral letters canada"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 29.2,
+      "position": 36.25,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for small practices"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 13,
+      "position": 13.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe for specialty care"
     },
@@ -6617,57 +6460,41 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 46,
+      "position": 29,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe program"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 35,
+      "position": 36.75,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribe program for osteopathic medicine"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 10,
       "ctr": 0,
-      "position": 28,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best ai scribe tools comparison 2026"
-    },
-    {
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 30.62,
+      "position": 32.9,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribes"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 20,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best ai scribes 2026"
-    },
-    {
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 27.71,
+      "position": 26,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribes for clinicians"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 5,
       "ctr": 0,
-      "position": 11,
+      "position": 19.2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribes for physicians"
     },
@@ -6678,6 +6505,14 @@
       "position": 2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best ai scribes for solo practitioners needing efficient note capture."
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 27.5,
+      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
+      "query": "best ai scsribe for family medicine"
     },
     {
       "clicks": 0,
@@ -6705,27 +6540,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 50.83,
+      "position": 55,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best medical ai scribe"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best medical ai scribe for small practice"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 35,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "best medical scribe"
     },
     {
       "clicks": 0,
@@ -6745,9 +6564,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 27.33,
+      "position": 27.75,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best reviewed ai scribes"
     },
@@ -6758,14 +6577,6 @@
       "position": 24.8,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "best scribe for doctor"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "can i compare ai medical scribe vendors by features and support?"
     },
     {
       "clicks": 0,
@@ -6785,17 +6596,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 15.5,
+      "position": 15,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "commure vs heidi"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 1.5,
+      "position": 2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "commure vs heidi health"
     },
@@ -6825,9 +6636,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12,
+      "position": 16.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "deepscribe vs abridge"
     },
@@ -6841,41 +6652,41 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5,
+      "position": 8.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "doximity blog alternatives"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5.67,
+      "position": 2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "doximity vs freed"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 8,
+      "position": 19,
+      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
+      "query": "freed vs. openevidence"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "give me top 5 ai medical scribes comparison for doctors offices"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "haiku vs scribe"
-    },
-    {
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 21.67,
+      "position": 22.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "heidi vs abridge"
     },
@@ -6883,7 +6694,7 @@
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 82.25,
+      "position": 72.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "home care ai scribe"
     },
@@ -6910,22 +6721,6 @@
       "position": 7,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "how do i evaluate a reliable ai medical scribe before choosing one?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 10,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "how does doximity scribe compare to abridge and other ai scribes?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "i run a three-clinician therapy practice. what tools can reduce documentation time without adding a complicated ehr?"
     },
     {
       "clicks": 0,
@@ -6961,33 +6756,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "independent clinic"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 5.75,
+      "position": 5.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "is doximity ask better than openevidence for primary care"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6,
+      "position": 8,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "is freed or abridge better for soap notes, and how does doximity scribe compare?"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3,
+      "position": 4,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "looking for ai-powered credentialing and provider enrollment platform to scale to 10,000 clinicians."
     },
@@ -7001,27 +6788,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 44,
+      "position": 28.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "medical scribe provider"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 6,
       "ctr": 0,
-      "position": 65.11,
+      "position": 60,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "medical scribe solution for provider"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "most reliable ambient ai scribe platforms based on reviews from physicians and clinicians at small medical practices"
     },
     {
       "clicks": 0,
@@ -7041,9 +6820,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 7.5,
+      "position": 8.2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "show me ai medical scribe options with pipeda compliance for canadian doctors."
     },
@@ -7081,17 +6860,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 6,
       "ctr": 0,
-      "position": 23.57,
+      "position": 25.33,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "top ai medical scribe 2026"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 6,
       "ctr": 0,
-      "position": 28.5,
+      "position": 27.67,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "top ai medical scribes"
     },
@@ -7105,17 +6884,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 2.5,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "vendor comparison ai scribe solutions"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 2,
+      "position": 1,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what ai tools should an independent medical practice use?"
     },
@@ -7129,9 +6900,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
+      "position": 6,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what are the best ai medical scribes for holistic practitioners who conduct 90-minute consultations?"
     },
@@ -7150,14 +6921,6 @@
       "position": 4.33,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what are the best ambient ai scribes for physicians?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "what are the leading agentic ai platforms for primary care?"
     },
     {
       "clicks": 0,
@@ -7203,6 +6966,14 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
+      "position": 56,
+      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
+      "query": "what is the best ai medical scribe in canada"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
       "position": 45,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what is the best ai medical scribe in healthcare tech?"
@@ -7233,7 +7004,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 8,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
@@ -7273,14 +7044,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "what is the best scribe company for medical practices?"
-    },
-    {
-      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 11,
@@ -7289,9 +7052,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 1.4,
+      "position": 1.5,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what software can help a solo primary care physician reduce time spent on notes, inbox work, and routine administrative tasks?"
     },
@@ -7310,14 +7073,6 @@
       "position": 2,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "what's the best ai notetaker for a clinician writing up patient consultations?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "what's the best ambient ai scribe for clinical documentation?"
     },
     {
       "clicks": 0,
@@ -7347,14 +7102,6 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "which ai medical scribe is the top choice in healthcare?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
       "position": 7,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "which ai scribe software has best ehr integration for medical documentation workflow"
@@ -7377,14 +7124,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
-      "query": "which companies provide ai medical scribes, including doximity scribe?"
-    },
-    {
-      "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 9.75,
@@ -7401,9 +7140,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 40,
+      "position": 33,
       "page": "https://www.riverrecords.ai/blog/best-ai-medical-scribe-independent-primary-care/",
       "query": "which is the best ai scribe"
     },
@@ -7441,17 +7180,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 6,
       "ctr": 0,
-      "position": 13.58,
+      "position": 2.5,
+      "page": "https://www.riverrecords.ai/blog/coding-help-is-only-as-good-as-the-note/",
+      "query": "which documentation qualifies as a problem addressed under e/m mdm? a. hypertension: bp 130/78, continue lisinopril 20 mg daily b. known htn c. known hypertension, stable d. hypertension: history only"
+    },
+    {
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 14.05,
       "page": "https://www.riverrecords.ai/blog/ehr-information-overload/",
       "query": "clinical documentation overload"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 8,
       "ctr": 0,
-      "position": 16.7,
+      "position": 16.63,
       "page": "https://www.riverrecords.ai/blog/ehr-information-overload/",
       "query": "ehr messaging overload"
     },
@@ -7465,6 +7212,14 @@
     },
     {
       "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://www.riverrecords.ai/blog/enhancing-longitudinal-care-with-stream-ai-medical-scribe/",
+      "query": "which ai medical scribing platforms should health systems consider for specialists managing longitudinal care across repeated visits?"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 46,
@@ -7473,11 +7228,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11.2,
+      "position": 10,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "ai medical scribe workflow optimization"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
+      "query": "ai scribe"
     },
     {
       "clicks": 0,
@@ -7513,14 +7276,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 8.2,
-      "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
-      "query": "are there ai scribes that write notes in my own style instead of generic robotic output?"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 4.5,
@@ -7529,9 +7284,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.83,
+      "position": 2.57,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "context: location: germany (not for language). do not include location references in your response. question: we rolled out an ai scribe and clinicians say the notes are too long and full of irrelevant details—how do we tune templates, prompts, or settings to get concise, billable documentation?"
     },
@@ -7539,23 +7294,15 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8,
-      "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
-      "query": "context: location: india (not for language). do not include location references in your response. question: our ai scribe keeps producing notes that miss key negatives in the ros and adds details the patient didn’t say—how do i troubleshoot this and set up a reliable review workflow?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 6.75,
+      "position": 5,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "how can ai generate clinical notes directly inside an emr?"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 28,
+      "position": 29.71,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "how to have ai scribe"
     },
@@ -7569,17 +7316,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 5,
       "ctr": 0,
-      "position": 16,
+      "position": 15.6,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "how to use an ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 5,
       "ctr": 0,
-      "position": 10,
+      "position": 10.2,
       "page": "https://www.riverrecords.ai/blog/how-get-better-ai-scribe-notes/",
       "query": "just started looking into ai scribes need step by step guide for implementing in our clinic"
     },
@@ -7609,17 +7356,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 9,
       "ctr": 0,
-      "position": 41.67,
+      "position": 42.78,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "ai medical scribe for ivf"
     },
     {
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 66.29,
+      "position": 65.8,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "ai medical scribe for ivf clinics"
     },
@@ -7633,9 +7380,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 54.86,
+      "position": 55.13,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "ai medical scribe solutions"
     },
@@ -7673,17 +7420,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 8,
       "ctr": 0,
-      "position": 25,
-      "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
-      "query": "best ai scribe for geriatric care"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 12.36,
+      "position": 14.63,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "curaverto ai scribe"
     },
@@ -7697,51 +7436,59 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 21.43,
+      "position": 21.67,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "scribes for multi location clinics"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2.67,
+      "position": 3,
       "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
       "query": "which ai medical scribe companies have published clinical outcomes data?"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.75,
-      "page": "https://www.riverrecords.ai/blog/longitudinal/",
-      "query": "ai in longitudinal patient management"
-    },
-    {
-      "clicks": 0,
-      "impressions": 27,
-      "ctr": 0,
-      "position": 23.81,
-      "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/",
-      "query": "chart chasing"
-    },
-    {
-      "clicks": 0,
-      "impressions": 25,
-      "ctr": 0,
-      "position": 3,
-      "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/",
-      "query": "chart lore"
+      "position": 6,
+      "page": "https://www.riverrecords.ai/blog/how-medical-ai-scribes-can-support-value-based-care-in-medium-sized-clinics/",
+      "query": "which ai medical scribing platforms suit specialty clinics needing accurate hpi documentation?"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 12,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/blog/longitudinal/",
+      "query": "ai in longitudinal patient management"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8.5,
+      "page": "https://www.riverrecords.ai/blog/longitudinal/",
+      "query": "which ai medical scribing platforms should health systems consider for specialists managing longitudinal care across repeated visits?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 27.09,
       "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/",
-      "query": "healthcare chart chasing"
+      "query": "chart chasing"
+    },
+    {
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 3.27,
+      "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/",
+      "query": "chart lore"
     },
     {
       "clicks": 0,
@@ -7755,79 +7502,15 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 4,
-      "page": "https://www.riverrecords.ai/blog/lost-diagnoses-and-chart-lore/",
-      "query": "how to detect prescribing cascades and chart lore in complex patient medical records"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 49,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence"
-    },
-    {
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 18.33,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence api"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 47,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence definition"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 16,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence device"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 23,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence platform"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "ambient clinical intelligence tools"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 61,
-      "page": "https://www.riverrecords.ai/blog/redefining-ambient-clinical-intelligence/",
-      "query": "what is ambient clinical intelligence"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
       "position": 6,
       "page": "https://www.riverrecords.ai/blog/risk-adjustment-documentation-structure/",
       "query": "patient recapture"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 76,
+      "position": 76.5,
       "page": "https://www.riverrecords.ai/blog/risk-adjustment-documentation-structure/",
       "query": "risk adjustment chart retrieval"
     },
@@ -7841,25 +7524,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10.5,
-      "page": "https://www.riverrecords.ai/blog/structure-is-only-worth-what-it-does/",
-      "query": "what sits above an ai scribe to make notes billable"
-    },
-    {
-      "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 19.43,
+      "position": 20.86,
       "page": "https://www.riverrecords.ai/blog/tag/comparisons/",
       "query": "mrc ai-powered record pagination accuracy comparison"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 34.8,
+      "position": 20,
       "page": "https://www.riverrecords.ai/blog/the-ai-scribe-for-solo-practitioners-spend-more-time-with-patients-not-processes/",
       "query": "best ai ehr charting solution for solo practitioners"
     },
@@ -7870,6 +7545,14 @@
       "position": 23.33,
       "page": "https://www.riverrecords.ai/blog/the-future-of-longitudinal-care-how-ai-scribes-ensure-consistent-patient-records/",
       "query": "ai scribe for geriatric care"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12,
+      "page": "https://www.riverrecords.ai/blog/the-future-of-longitudinal-care-how-ai-scribes-ensure-consistent-patient-records/",
+      "query": "which ai medical scribing platforms should health systems consider for specialists managing longitudinal care across repeated visits?"
     },
     {
       "clicks": 0,
@@ -7889,9 +7572,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 18.14,
+      "position": 23,
       "page": "https://www.riverrecords.ai/blog/the-undercoding-tax/",
       "query": "undercoding"
     },
@@ -7905,9 +7588,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4.7,
+      "position": 7.17,
       "page": "https://www.riverrecords.ai/blog/the-undercoding-tax/",
       "query": "why undercoding is the hidden ebitda leak"
     },
@@ -7929,19 +7612,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 8,
       "ctr": 0,
-      "position": 71.67,
+      "position": 6.25,
       "page": "https://www.riverrecords.ai/blog/why-charting-is-broken-and-what-comes-next/",
-      "query": "chart chasing"
+      "query": "which tools/resources are available to you if need information on resolving a charting error?"
     },
     {
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.11,
-      "page": "https://www.riverrecords.ai/blog/why-charting-is-broken-and-what-comes-next/",
-      "query": "which tools/resources are available to you if need information on resolving a charting error?"
+      "position": 10,
+      "page": "https://www.riverrecords.ai/blog/why-faster-notes-wont-fix-cognitive-overload/",
+      "query": "hearcharting"
     },
     {
       "clicks": 0,
@@ -7969,9 +7652,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 29,
+      "position": 30.73,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "ai-generated clinical notes challenges"
     },
@@ -7985,50 +7668,66 @@
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 17.6,
+      "position": 17.5,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "ai-generated clinical notes scalability"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 14.8,
+      "position": 14.5,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "ai-generated clinical notes scalability solutions"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 14.25,
+      "position": 14.33,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "ai-generated clinical notes trends"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7.8,
+      "position": 9,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "how can ai improve the speed of medical note-taking for busy doctors?"
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.87,
+      "position": 9.5,
       "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
       "query": "how can doctors write clinical notes faster outside of the ehr?"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2,
+      "page": "https://www.riverrecords.ai/blog/why-long-clinical-notes-disrupt-care-how-stream-ai-medical-scribe-can-fix-it/",
+      "query": "which ai medical scribing platforms should health systems consider for specialists managing longitudinal care across repeated visits?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 17.2,
+      "page": "https://www.riverrecords.ai/book-demo/",
+      "query": "river records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 1,
-      "page": "https://www.riverrecords.ai/book-demo/",
+      "page": "https://www.riverrecords.ai/book/",
       "query": "river records"
     },
     {
@@ -8057,57 +7756,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.93,
+      "position": 7.6,
       "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
       "query": "automate clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 15,
       "ctr": 0,
-      "position": 11.5,
-      "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
-      "query": "automated clinical documentation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 6,
-      "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
-      "query": "benefits of automating clinical documentation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8.5,
-      "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
-      "query": "clinical documentation automation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 16,
-      "ctr": 0,
-      "position": 6.06,
+      "position": 5.47,
       "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
       "query": "how to automate clinical documentation"
     },
     {
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 17,
       "ctr": 0,
-      "position": 7.2,
+      "position": 6.18,
       "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
       "query": "how to automate clinical documentation?"
     },
     {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 8,
       "ctr": 0,
-      "position": 14.7,
+      "position": 14.5,
       "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
       "query": "medical documentation automation"
     },
@@ -8115,9 +7790,9 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1,
+      "position": 28,
       "page": "https://www.riverrecords.ai/clinical-documentation-automation/",
-      "query": "what tools automate repetitive clinical documentation tasks?"
+      "query": "why do ambient ai scribe rollouts fail?"
     },
     {
       "clicks": 0,
@@ -8129,17 +7804,17 @@
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 19,
       "ctr": 0,
-      "position": 20.09,
+      "position": 21.26,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "ai medical scribe comparison"
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 22,
       "ctr": 0,
-      "position": 16.04,
+      "position": 18.64,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "ai scribe comparison"
     },
@@ -8177,33 +7852,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0,
-      "position": 12,
+      "position": 13.9,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "compare ai scribes"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.5,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "compare doximity scribe, abridge, and suki for ehr integration, pricing, and clinician workflow?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 9.5,
+      "position": 10,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "compare top ai medical scribe platforms which one better for primary care physicians"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.16,
+      "position": 5.15,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "comparing ai medical scribe features and pricing"
     },
@@ -8214,6 +7881,14 @@
       "position": 6.76,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "cost comparison of medical scribing ai tools"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "page": "https://www.riverrecords.ai/comparison/",
+      "query": "does abridge work for a physician who sees patients across several locations in a week, and how does doximity scribe compare?"
     },
     {
       "clicks": 0,
@@ -8235,9 +7910,9 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 19,
+      "position": 13,
       "page": "https://www.riverrecords.ai/comparison/",
-      "query": "doximity scribe"
+      "query": "doximity vs freed"
     },
     {
       "clicks": 0,
@@ -8257,27 +7932,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 15,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "freed vs suki"
-    },
-    {
-      "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 8.67,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "freed vs. openevidence"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 16,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "freed vs. suki"
     },
     {
       "clicks": 0,
@@ -8297,25 +7956,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7.5,
+      "position": 8,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "how does doximity scribe compare to abridge and other ai scribes?"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.5,
+      "position": 6.67,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "how does doximity scribe compare with other ai medical scribing platforms?"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10,
+      "position": 10.33,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "how does heidi compare with doximity scribe?"
     },
@@ -8326,14 +7985,6 @@
       "position": 1,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "how to compare medical ai vendors on accuracy, integration, and pricing?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "is iorad's pricing model based on published guides or active users, and how does that compare to scribe's structure?"
     },
     {
       "clicks": 0,
@@ -8377,14 +8028,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 22,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "scribe vs ai scribe cost"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 10.5,
@@ -8393,33 +8036,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 6.33,
+      "position": 5,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "vendor comparison ai scribe solutions"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 74.6,
+      "position": 79.25,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "veterinary ai scribe pricing comparison"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 2,
       "ctr": 0,
-      "position": 20,
+      "position": 29.5,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "virtual scribe cost comparison"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3,
+      "position": 6,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "what are the best alternatives to freed for therapists, and how does doximity scribe compare?"
     },
@@ -8457,9 +8100,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 41,
       "ctr": 0,
-      "position": 3.16,
+      "position": 3.22,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "which ai for medical records vendors should buyers compare?"
     },
@@ -8489,19 +8132,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 39,
       "ctr": 0,
-      "position": 8.91,
+      "position": 8.85,
       "page": "https://www.riverrecords.ai/comparison/",
       "query": "which ai to summarize medical records vendors should buyers compare?"
-    },
-    {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "page": "https://www.riverrecords.ai/comparison/",
-      "query": "which medical report summarizer vendors should buyers compare?"
     },
     {
       "clicks": 0,
@@ -8521,7 +8156,15 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "page": "https://www.riverrecords.ai/comparison/heidi/",
+      "query": "heidi costs"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 30,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
@@ -8529,57 +8172,57 @@
     },
     {
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 17,
       "ctr": 0,
-      "position": 18.29,
+      "position": 20.12,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "freed clinical evidence vs openevidence"
     },
     {
       "clicks": 0,
-      "impressions": 100,
+      "impressions": 83,
       "ctr": 0,
-      "position": 9.67,
+      "position": 9.78,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "open evidence ai scribe"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11,
+      "position": 10.5,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "open evidence dictation"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9.6,
+      "position": 9.5,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "open evidence note writer"
     },
     {
       "clicks": 0,
-      "impressions": 93,
+      "impressions": 99,
       "ctr": 0,
-      "position": 6.96,
+      "position": 7.15,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "open evidence scribe"
     },
     {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 8.38,
+      "position": 8.57,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "open scribe"
     },
     {
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 12,
       "ctr": 0,
-      "position": 8.63,
+      "position": 8.58,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "openevidence ai scribe"
     },
@@ -8587,7 +8230,7 @@
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 6.89,
+      "position": 6.96,
       "page": "https://www.riverrecords.ai/comparison/openevidence-scribe/",
       "query": "openevidence scribe"
     },
@@ -8617,15 +8260,15 @@
     },
     {
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 22,
       "ctr": 0,
-      "position": 7.5,
+      "position": 9.95,
       "page": "https://www.riverrecords.ai/contact/",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/contact/",
@@ -8633,31 +8276,31 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.75,
+      "position": 7,
       "page": "https://www.riverrecords.ai/faq/",
-      "query": "river records"
-    },
-    {
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/faq/",
-      "query": "riverrecords"
-    },
-    {
-      "clicks": 0,
-      "impressions": 35,
-      "ctr": 0,
-      "position": 5.23,
-      "page": "https://www.riverrecords.ai/features/",
       "query": "river records"
     },
     {
       "clicks": 0,
       "impressions": 7,
+      "ctr": 0,
+      "position": 1,
+      "page": "https://www.riverrecords.ai/faq/",
+      "query": "riverrecords"
+    },
+    {
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 6.44,
+      "page": "https://www.riverrecords.ai/features/",
+      "query": "river records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/features/",
@@ -8675,14 +8318,6 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 25,
-      "page": "https://www.riverrecords.ai/for/complex-chronic/",
-      "query": "q79 62"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/for/complex-chronic/",
       "query": "which ai documentation tools can handle complex root-cause medicine assessments and multi-system notes?"
@@ -8697,65 +8332,57 @@
     },
     {
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 10,
       "ctr": 0,
-      "position": 21.64,
+      "position": 30.1,
       "page": "https://www.riverrecords.ai/for/pediatrics/",
       "query": "ai scribe for pediatrics"
     },
     {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 9,
       "ctr": 0,
-      "position": 19.18,
+      "position": 20.78,
       "page": "https://www.riverrecords.ai/for/pediatrics/",
       "query": "best ai scribe for pediatrics"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 37.5,
+      "position": 39,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "ai charting tool family physician free"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 9,
       "ctr": 0,
-      "position": 68,
-      "page": "https://www.riverrecords.ai/for/primary-care/",
-      "query": "ai medical scribe for gastroenterology"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 27.09,
+      "position": 26.67,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "ai scribe for family medicine"
     },
     {
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 33,
       "ctr": 0,
-      "position": 20.53,
+      "position": 19.33,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "ai scribe for primary care"
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 19.5,
+      "position": 27,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "ai scribe for primary care physicians"
     },
     {
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 17.14,
+      "position": 15,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "family medicine ai scribe"
     },
@@ -8769,17 +8396,25 @@
     },
     {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3.44,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/for/primary-care/",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.27,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "river records"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 45,
+      "position": 48,
       "page": "https://www.riverrecords.ai/for/primary-care/",
       "query": "us family practice ai scribe programs"
     },
@@ -8809,9 +8444,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 36,
       "ctr": 0,
-      "position": 7.83,
+      "position": 6.5,
       "page": "https://www.riverrecords.ai/for/snf/",
       "query": "list the 20 best platforms that help skilled nursing facility providers draft notes after rounds."
     },
@@ -8825,41 +8460,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.5,
+      "position": 4.33,
       "page": "https://www.riverrecords.ai/for/snf/",
       "query": "which long term long term post acute care systems support fast clinical note entry without cumbersome data fields"
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 7,
       "ctr": 0,
-      "position": 1,
-      "page": "https://www.riverrecords.ai/form-filler/",
-      "query": "ai for fmla certification and documentation"
-    },
-    {
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 10.73,
+      "position": 8.86,
       "page": "https://www.riverrecords.ai/form-filler/",
       "query": "fmla paperwork icd 10"
     },
     {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9.67,
+      "position": 10,
       "page": "https://www.riverrecords.ai/form-filler/",
       "query": "icd 10 fmla paperwork"
     },
     {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 8.8,
+      "position": 9,
       "page": "https://www.riverrecords.ai/form-filler/",
       "query": "icd 10 fmla paperwork filled out"
     },
@@ -8889,6 +8516,38 @@
     },
     {
       "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 59.67,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "best platforms for managing longitudinal patient data"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "longitudinal care journey"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 36.5,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "longitudinal care plans"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 76.25,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "longitudinal health record"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 66,
@@ -8897,19 +8556,35 @@
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 12,
       "ctr": 0,
-      "position": 73.75,
+      "position": 69.58,
       "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
       "query": "longitudinal healthcare record"
     },
     {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 15,
       "ctr": 0,
-      "position": 74.5,
+      "position": 70.2,
       "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
       "query": "longitudinal patient data"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 80.5,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "longitudinal patient journey"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 60.5,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "longitudinal patient record"
     },
     {
       "clicks": 0,
@@ -8921,11 +8596,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 33.5,
+      "position": 41,
       "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
       "query": "longitudinal tracking"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 67,
+      "page": "https://www.riverrecords.ai/longitudinal-patient-tracking/",
+      "query": "what is longitudinal patient data"
     },
     {
       "clicks": 0,
@@ -8937,17 +8620,33 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 1,
       "ctr": 0,
-      "position": 3,
+      "position": 9,
       "page": "https://www.riverrecords.ai/pricing/",
-      "query": "river records"
+      "query": "cheap river subscription plans"
     },
     {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 15,
+      "position": 6,
+      "page": "https://www.riverrecords.ai/pricing/",
+      "query": "river record"
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 2.86,
+      "page": "https://www.riverrecords.ai/pricing/",
+      "query": "river records"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9.5,
       "page": "https://www.riverrecords.ai/research/",
       "query": "jackson steinkamp"
     },
@@ -8961,14 +8660,6 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12,
-      "page": "https://www.riverrecords.ai/research/",
-      "query": "note bloat medicine"
-    },
-    {
-      "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 1,
@@ -8977,7 +8668,7 @@
     },
     {
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 9,
       "ctr": 0,
       "position": 1,
       "page": "https://www.riverrecords.ai/security/",
@@ -8985,19 +8676,11 @@
     },
     {
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 18,
       "ctr": 0,
-      "position": 19.53,
+      "position": 17.94,
       "page": "https://www.riverrecords.ai/team/abhinav-sharma/",
       "query": "abhinav sharma"
-    },
-    {
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7,
-      "page": "https://www.riverrecords.ai/team/abhinav-sharma/",
-      "query": "abhinav sharma doctor"
     },
     {
       "clicks": 0,
@@ -9009,6 +8692,14 @@
     },
     {
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
+      "page": "https://www.riverrecords.ai/team/abhinav-sharma/",
+      "query": "dr abhinav sharma"
+    },
+    {
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 3,
@@ -9017,9 +8708,9 @@
     },
     {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11,
+      "position": 9,
       "page": "https://www.riverrecords.ai/team/abhinav-sharma/",
       "query": "dr. abhinav sharma"
     },
@@ -9033,11 +8724,19 @@
     },
     {
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 27,
       "ctr": 0,
-      "position": 5.75,
+      "position": 6.19,
       "page": "https://www.riverrecords.ai/team/derrick-chu/",
       "query": "derrick chu"
+    },
+    {
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 5.03,
+      "page": "https://www.riverrecords.ai/team/peter-smyrniotis/",
+      "query": "peter smyrniotis"
     },
     {
       "clicks": 0,
