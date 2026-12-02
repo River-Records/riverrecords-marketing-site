@@ -214,7 +214,7 @@ export const competitors: Competitor[] = [
       'Notes across many note types with CPT/ICD-10 coding included. No audio retained.',
     betterAtIt: [
       'Price, against Stream Pro. $69 against $149, and CPT/ICD-10 coding is included.',
-      'Getting the note into the EHR. Twofold delivers it natively through partner platforms; Stream has no EHR write-back, so its notes are copied in.',
+      'Getting the note into the EHR, on some systems. Twofold says it sends notes by API to its partner platforms; elsewhere it is copy and paste. Stream has no EHR write-back, so its notes are always copied in.',
     ],
     whereStreamDiffers: [
       'Twofold is a very good, very cheap note generator. That is the whole product.',
