@@ -118,26 +118,29 @@ EYEBROW = "STREAM PRO  ·  FOR PRACTICE MANAGERS AND OPERATORS"
 HEAD = ["The fax that comes in and the referral that",
         "goes out should both belong to someone."]
 SUB = ("In most practices the first waits in a tray and the second lives in "
-       "someone's memory. In Stream, outside paper lands in one Documents inbox "
-       "and the plan from each visit lands on one task list, with a named person "
-       "on the work in both. Your EHR keeps the record; Stream keeps the project. "
-       "It works alongside any EHR: no integration, no write-back.")
+       "someone's memory. In Stream, outside paper goes to one Documents page, "
+       "and each document filed to a patient goes to a named clinician to review. "
+       "In early access, the plan from each visit becomes one shared task list, "
+       "with a named person on each item. Your EHR keeps the record; Stream keeps "
+       "the project. It works alongside any EHR: no integration, no write-back.")
 
 ARRIVES = [
     ("Faxes, read on arrival.", ADDON,
-     "On a number we provide (Stream Inlet) or your own Spruce Health line "
-     "(Stream Connect). Each fax is read, summarized and matched to a patient "
-     "for your staff to confirm. A carrier retry never creates a duplicate."),
-    ("One inbox, a queue per role.", PRO,
-     "Front desk opens on To file, clinicians on To review. Each row shows how "
-     "long it has waited. Every filed document goes to a named clinician for "
-     "review. Uploads take the same path."),
+     "On a number we provide (Inlet) or your own Spruce line (Connect). Each "
+     "fax is read, summarized and matched to a patient for staff to confirm. "
+     "A carrier retry is never billed twice."),
+    ("Every patient document has a reviewer.", PRO,
+     "Every document filed to a patient goes to a named clinician for review. "
+     "Uploads take the same path."),
+    ("One inbox, a queue per role.", EARLY,
+     "Front desk opens on To file, clinicians on To review, and each row shows "
+     "how long it has waited."),
     ("Multi-patient faxes are held.", PRO,
      "When 40 pages look like three patients, Stream stops and asks a person "
      "instead of guessing."),
     ("Filed under the problem.", EARLY,
-     "The A1c in Tuesday's cardiology fax lands under diabetes, one click from "
-     "the page it came from. Nothing is filed into the chart without review."),
+     "The A1c in Tuesday's cardiology fax lands under diabetes, linked to its "
+     "page. Nothing is filed into the chart without review."),
     ("Follow-ups the document asks for.", EARLY,
      "Proposed with the exact quote behind each one. None becomes a task until "
      "someone accepts it."),
@@ -145,16 +148,15 @@ ARRIVES = [
 
 LEAVES = [
     ("One task list for the practice.", EARLY,
-     "Shared across the team and filtered by provider. Each task is linked to "
-     "one of the patient's problems and comes back up when that problem is "
-     "next opened."),
+     "Shared across the team and filtered by provider. A task linked to one of "
+     "the patient's problems comes back up when that problem is next opened."),
     ("The plan becomes the list.", EARLY,
      "Sign the note, and each referral, lab, imaging study, follow-up visit and "
      "outside visit in the plan becomes a task, assigned to the clinician who "
      "signed. The practice sets what is tracked; uncheck any line you don't want."),
-    ("Waiting on, and overdue.", EARLY,
-     "Each task shows what it is waiting on (the consult note, the result, the "
-     "report) and is flagged when it runs overdue."),
+    ("Overdue, and what closes it.", EARLY,
+     "Each task is flagged when it runs overdue. A referral is done when the "
+     "consult note comes back, a lab when the result does."),
     ("Removed is not deleted.", EARLY,
      "Removing a task moves it to Withdrawn, marked with who removed it and "
      "when. Closed tasks show why they closed."),
@@ -201,7 +203,7 @@ def column(c, title, items, x, y, w):
         tag(c, status, tx, y)
         y -= 12
         y = para(c, desc, x, y, "Helvetica", 8.3, MUTE, w, 10.6)
-        y -= 8
+        y -= 6
     return y
 
 
@@ -212,7 +214,7 @@ def build():
 
     # ---- Header: River Records lockup only ----
     top = PH - 34
-    ry = top - 54
+    ry = top - 46
     vcenter = (top + ry) / 2
     isz = 34
     c.drawImage(ImageReader(ICON), M, vcenter - isz / 2, isz, isz, mask="auto")
@@ -220,12 +222,15 @@ def build():
     c.drawString(M + 43, vcenter + 1, "Stream")
     c.setFont("Helvetica", 7); c.setFillColor(MUTE)
     c.drawString(M + 43, vcenter - 10, "BY RIVER RECORDS")
-    c.setFont("Helvetica", 7.5); c.setFillColor(MUTE)
-    c.drawRightString(PW - M, vcenter - 3, "Fax handling and task tracking")
+    c.setFont("Helvetica-Bold", 7.5); c.setFillColor(INK)
+    c.drawRightString(PW - M, vcenter + 2, "Fax handling and task tracking")
+    c.setFont("Helvetica", 7); c.setFillColor(MUTE)
+    c.drawRightString(PW - M, vcenter - 9,
+                      "Built by physicians · Everything on this page is Stream Pro")
     c.setStrokeColor(RULE); c.setLineWidth(1); c.line(M, ry, PW - M, ry)
 
     # ---- Eyebrow / headline / subhead ----
-    y = ry - 22
+    y = ry - 20
     tracked(c, EYEBROW, M, y, "Helvetica-Bold", 8.5, TEAL, 1.4)
     y -= 27
     c.setFont("Times-Bold", 23); c.setFillColor(NAVY)
@@ -248,7 +253,7 @@ def build():
         kx += c.stringWidth(label, "Helvetica", 7.6) + 16
 
     # ---- Two columns ----
-    y -= 26
+    y -= 23
     gap = 26
     col_w = (CW - gap) / 2
     ya = column(c, "PAPER THAT ARRIVES", ARRIVES, M, y, col_w)
@@ -262,7 +267,7 @@ def build():
     pad = 16
     lim_col = (CW - 2 * pad - 20) / 2
     rows = (len(LIMITS) + 1) // 2
-    row_h = 24
+    row_h = 22
     box_h = pad + 14 + rows * row_h + pad - 8
     box_y = y - box_h
     c.setFillColor(DARK)
@@ -279,7 +284,7 @@ def build():
         para(c, rest, lx, ly - 10.5, "Helvetica", 7.9, BOXTXT, lim_col, 10)
 
     # ---- Price line ----
-    y = box_y - 16
+    y = box_y - 14
     y = para(c, PRICE, M, y, "Helvetica", 8.3, INK, CW, 10.8)
 
     # ---- Footer ----
@@ -296,9 +301,6 @@ def build():
     c.drawString(fx, fy - 48, URL)
     c.setFont("Helvetica", 7.4); c.setFillColor(MUTE)
     c.drawString(fx, fy - 60, EA_LINE)
-    c.setFont("Helvetica", 7); c.setFillColor(MUTE)
-    c.drawRightString(PW - M, qy - 10,
-                      "Built by physicians  ·  All of the above is Stream Pro")
 
     c.showPage()
     c.save()
