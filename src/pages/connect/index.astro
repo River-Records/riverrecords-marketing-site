@@ -27,14 +27,14 @@ const steps = [
   { title: 'Arrives digitally', body: 'Nothing to print, scan or shred.' },
   { title: 'Patient identified', body: 'Matched to the right chart.' },
   { title: 'Summary written', body: 'Read a paragraph, not six pages.' },
-  { title: 'Medications and tasks extracted', body: 'Proposed for your review.' },
-  { title: 'Filed under the problem', body: 'Clinical content lands under the problem it is about — accept it into the chart or ignore it.' },
+  { title: 'Medications and tasks extracted', body: 'Proposed for your review. Early access: we’re turning this on practice by practice.' },
+  { title: 'Filed under the problem', body: 'Clinical content lands under the problem it is about — accept it into the chart or ignore it. Early access: we’re turning this on practice by practice.' },
   { title: 'Routed to the right queue', body: 'The clinician it belongs to sees it.' },
 ];
 ---
 <Page
   title="Stream Connect — Your Spruce faxes, already read | River Records"
-  description={`Stream Connect processes the faxes arriving on your practice's Spruce Health number: patient identified, summarized, medications and tasks extracted, filed under the right problem. From ${connectPricing.fromDisplay}/month, ${connectPricing.setupFeeDisplay} setup.`}
+  description="Stream Connect reads the faxes on your Spruce number and matches each to a patient. Filing under problems is something we’re turning on practice by practice."
   readable="product"
 >
 
@@ -89,7 +89,7 @@ const steps = [
 
 <HeroSection
   eyebrow="Stream Connect · For practices on Spruce Health"
-  sub="Keep your Spruce number. Stream reads every fax that arrives on it — patient identified, summarized, medications and tasks pulled out, clinical content filed under the right problem. No scanning, no indexing, no stack by the machine."
+  sub="Keep your Spruce number. Stream reads every fax that arrives on it, identifies the patient and writes a summary. Pulling out medications and tasks, and filing clinical content under the right problem, is something we’re turning on practice by practice. No scanning, no indexing, no stack by the machine."
   primaryHref={demoHref}
   primaryLabel="Book a demo"
   secondaryHref="/contact/"
@@ -103,8 +103,8 @@ const steps = [
 <section class="cn-section alt">
   <div class="container">
     <div class="cn-head reveal">
-      <span class="section-label">What happens to every fax</span>
-      <h2>Six things, before anyone opens it.</h2>
+      <span class="section-label">What happens to a fax</span>
+      <h2>Before anyone opens it.</h2>
     </div>
     <div class="cn-steps reveal">
       {steps.map((s, i) => (
@@ -115,7 +115,7 @@ const steps = [
         </div>
       ))}
     </div>
-    <p class="cn-note reveal"><strong>Nothing files itself without you.</strong> Every extraction is proposed for review; what you accept becomes part of the record, attached to the problem it belongs to. <a href="/intake/">See it in detail →</a></p>
+    <p class="cn-note reveal"><strong>Nothing files itself without you.</strong> Every extraction is proposed for review, and only what you accept becomes part of the record. Where filing under problems is on, it is attached to the problem it belongs to. <a href="/intake/">See it in detail →</a></p>
   </div>
 </section>
 
