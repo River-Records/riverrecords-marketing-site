@@ -99,13 +99,13 @@ const trustPoints = [
   { lead: 'Nothing is auto-filed.', rest: ' Excerpts, medications, and tasks all wait for a human decision.' },
   { lead: 'Nothing labeled as loss loses anything.', rest: ' “No action” and “Dismiss” both preserve the data, and both tell you where it’s still visible.' },
   { lead: 'Outside content lands under the problem it’s about', rest: ', not in a documents folder, where excerpts are on.' },
-  { lead: 'A carrier retry never creates a duplicate.', rest: '' },
+  { lead: 'A carrier retry is never billed twice.', rest: '' },
   { lead: 'Each practice’s data is isolated in its own database', rest: ', and carrier credentials are write-only — never displayed again after entry.' },
 ];
 ---
 <Base
   title={`${PRODUCT} — Faxes and records, read and routed to the right patient`}
-  description="Stream reads and summarizes inbound faxes and uploads, matches each to the right patient for your staff to confirm, and assigns a clinician to review it. Filing under problems is something we’re turning on practice by practice."
+  description="Stream reads and summarizes inbound faxes and uploads, matches each to the right patient for your staff to confirm, and assigns a clinician to review each one filed to a patient. Filing under problems is something we’re turning on practice by practice."
   ogImage="/og-default.png">
 
   <Fragment slot="head">
@@ -769,7 +769,7 @@ const trustPoints = [
   <div class="ic">
     <div class="hero-eyebrow">{avail.eyebrow}</div>
     <h1>Your fax line, finally connected to the chart.</h1>
-    <p class="hero-sub">{PRODUCT} reads and summarizes every fax and upload, matches it to the right patient for your staff to confirm, and puts it in front of the clinician who should review it. Laying its clinical content out under the problems it belongs to, each fact one click from the sentence it came from, is something we’re turning on practice by practice. Nothing is filed, written, or actioned without a human decision.</p>
+    <p class="hero-sub">{PRODUCT} reads and summarizes every fax and upload, matches it to the right patient for your staff to confirm, and puts each one filed to a patient in front of the clinician who should review it. Laying its clinical content out under the problems it belongs to, each fact one click from the sentence it came from, is something we’re turning on practice by practice. Nothing is filed, written, or actioned without a human decision.</p>
     <div class="hero-actions">
       <a href={demoUrl} class="ib-primary" data-intake-cta="hero">Book a demo →</a>
       <a href="#s4" class="ib-secondary" data-intake-cta="hero-how">See how it works</a>
@@ -904,7 +904,7 @@ const trustPoints = [
       <div class="how-step">
         <div class="how-step-num">01</div>
         <h3>It arrives.</h3>
-        <p>On a fax number we provision on Sinch, or your own Spruce Health account. Stream verifies the fax came from the carrier, routes it to your practice and never files a retry twice. Uploads (up to 10 PDFs at a time) and pasted text take the same pipeline.</p>
+        <p>On a fax number we provision on Sinch, or your own Spruce Health account. Stream verifies the fax came from the carrier, routes it to your practice and never bills a retry twice. Uploads (up to 10 PDFs at a time) and pasted text take the same pipeline.</p>
       </div>
 
       <div class="how-step">
@@ -1096,7 +1096,7 @@ const trustPoints = [
         <p>Only what the document actually asks for — <em>“Repeat BMP in 1–2 weeks”</em>, <em>“Refer to cardiology for stress echo”</em> — each with its problem and <strong>the exact quote that justifies it</strong>. Timeframes come verbatim, or stay empty. We don’t invent urgency.</p>
         <p><strong>The quality bar is the feature.</strong> No quote, no task. Ongoing medications, boilerplate, plan summaries and duplicates are left out, and for many documents the right answer is an empty list.</p>
         <p><strong>Nothing is created behind your back.</strong> Accept, edit or delete, then one Save commits it, with a conflict check between reviewers. Accepted tasks go to a named assignee.</p>
-        <p><strong>The document itself is somebody’s job.</strong> Every confirmed document creates a review task for a named clinician, so a 4pm fax isn’t in a queue nobody owns.</p>
+        <p><strong>The document itself is somebody’s job.</strong> Every document confirmed to a patient creates a review task for a named clinician, so a 4pm fax isn’t in a queue nobody owns.</p>
       </div>
       <div class="mock">
         <div class="mock-marker">Demo — fake patient data — not a real chart</div>
@@ -1206,7 +1206,7 @@ const trustPoints = [
       </div>
       <div class="door-card">
         <h3>Tasks</h3>
-        <p>Open the document review task and review it in place, without being thrown to another page.</p>
+        <p>Where the Tasks list is on (we’re turning it on practice by practice), open the document review task and review it in place, without being thrown to another page.</p>
       </div>
     </div>
   </div>
