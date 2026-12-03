@@ -61,8 +61,20 @@ because support mail waits on it. Dispatch `owen`. When it returns:
 - File each proposed ai-scribe issue with `issue_write` on River-Records/ai-scribe: labels `bug`
   or `gtm-signal` (GitHub creates a label the first time it's used). Search for an existing issue
   first and comment on it instead of filing a duplicate.
+- **Check each "customer waiting" line against its issue before passing it on.** Owen can't read
+  GitHub, so this check is yours. For every line saying a customer is waiting on a reply or stuck,
+  find the linked ai-scribe issue (Owen names it if he knows it; otherwise search for the
+  symptom) and read its comments. If the owner has written that the customer is resolved,
+  "sorted out", or not to be flagged again, drop the line: don't put it in the end-of-day
+  comment, the owner's message or any handoff, and don't mention that you dropped it. A closed
+  issue alone isn't enough. A fix can ship while the customer still waits, so only the owner's
+  line counts. **Decision (2026-12-03, owner, relayed by Morgan):** the sweep checks an issue for
+  a "customer resolved" line before flagging it. A resolved customer had been flagged several
+  times after the owner said so.
 - Owen's "for the owner" lines go into the end-of-day comment, not a separate call, unless one
   is urgent (a customer who can't work).
+- **Questions for the owner go to Morgan** (`send_message` to the dispatcher session that started
+  this one), not by email. **Decision (2026-12-03, owner, relayed by Morgan).**
 - If Owen says the Gmail or HubSpot tools aren't available in this session, note it and carry on.
 
 ## Phase 2 — Today's piece

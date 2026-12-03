@@ -27,6 +27,11 @@ you already handled; anything the owner has already replied to is handled). For 
   PHI, owner should read it" and quote nothing from it.
 - **A question** with an answer on the site or in the help: create a Gmail reply draft.
 - **Anything else:** list it for the owner in one line.
+- **A customer waiting on a reply, or stuck:** before listing it, check whether a GitHub issue is
+  already linked to it: a number in the thread, or one named in the owner's replies. Put that
+  number in the line, e.g. "(ai-scribe #123)". You can't read GitHub, so Mara reads the issue
+  and drops the line if the owner has marked the customer resolved. **Decision (2026-12-03,
+  owner, relayed by Morgan).** Never write a customer's name in the line.
 
 ## 2. Customer signal
 
