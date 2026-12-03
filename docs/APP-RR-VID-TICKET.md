@@ -1,5 +1,13 @@
 # Ticket for `ai-scribe`: store `rr_vid` on `tenant`
 
+> **Status, 3 Dec 2026: done.** ai-scribe stores `rr_vid` once, at tenant creation
+> (`services/request/visitorId.ts`, migration `20261116120000_add_rr_vid_to_tenant`), and it
+> ships in v2.18.0. A signup can now be joined to its site visits by `rr_vid`; the query that
+> does it isn't built yet. The text below is kept as the original request.
+>
+> **Decision (2026-12-03, owner, relayed by Morgan):** the two customer names that were in this
+> file are removed. Customer names stay out of this repo.
+
 **Scope:** one nullable column, one field read from parameters the app already parses.
 No new tracking, no new data category, no site-side work — the marketing site has been
 sending this on every signup link for weeks and the app drops it.
@@ -13,8 +21,7 @@ is established practice. Those tell you the *channel*. `rr_vid` tells you the *j
 which query brought them, which pages they read, how many visits before they paid,
 whether they watched a walkthrough.
 
-Concretely, from 28 September 2026: two customers signed up that month, Ammie Kahl and
-Derek Hayton. Both were matched to their site visits **by lining up timestamps** — a
+Concretely, from 28 September 2026: two customers signed up that month. Both were matched to their site visits **by lining up timestamps** — a
 five-minute gap and a four-minute gap between a signup-CTA click and a Stripe customer
 being created. That worked only because both converted within minutes and nobody else
 clicked that day. It fails the moment two people convert in the same hour, and it cannot
