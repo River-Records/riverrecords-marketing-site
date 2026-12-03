@@ -68,8 +68,7 @@ engineering), **Unknown** (not visible from here).
 - **It sits on top of PR 134**, the signup-lookup line, which waits on engineering. As built, the
   prospects paragraph can't go live until the signup line does. **Recommended:** split it onto
   its own branch from `main`, so it can merge on its own.
-- **Not true until built:** the retention job, the do-not-contact list with same-day
-  suppression, and a way to notice that a prospect has signed up.
+- **Not true until built:** the retention job, the do-not-contact list, and a way to notice that a prospect has signed up (the paragraph deletes notes within 30 days of signup). Same-day suppression is the emails' promise (brief D4), not the paragraph's.
 - **For the owner and counsel:** do Apollo's terms let us keep exported contacts; was any Gmail
   or CRM sync to Apollo turned on; are there data-processing terms behind "use it only on our
   behalf" for each listed provider.
