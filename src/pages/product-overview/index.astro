@@ -120,7 +120,7 @@ const today = new Date().toLocaleDateString('en-US', { month: 'long', year: 'num
       <tr><td>Stream Pro</td><td>{pricing.introPrice} per clinician</td><td>Unlimited visits. No per-encounter charges, no usage caps, no implementation fee.</td></tr>
       <tr><td>Annual billing</td><td>{pricing.annualPrice} per clinician</td><td>${pricing.annualTotal.toLocaleString()} per year.</td></tr>
       <tr><td>Trial</td><td>Free, {pricing.trialDays} days</td><td>No credit card. Nothing is charged if you do nothing at the end of it.</td></tr>
-      <tr><td>Staff seats</td><td>First one free, then $25/month</td><td>Non-clinician team members.</td></tr>
+      <tr><td>Staff seats</td><td>First one free, then $25/month</td><td>Non-clinician team members. Recording a visit needs a provider account; a staff account without the provider role cannot start one.</td></tr>
     </tbody>
   </table>
 
