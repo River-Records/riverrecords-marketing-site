@@ -299,3 +299,46 @@ submission. This caught us once already on the calculator.
 
 Degrades to nothing with the GUID unset: the redirect still works, and Collected Forms
 still captures the submission because the form posts natively.
+
+
+## Outbound suppression: `do_not_contact` *(draft, 29 Nov 2026; not created yet)*
+
+D5 in `marketing/outreach/prospecting-pipeline.md`. Today nothing records a "please stop"
+reply to a one-to-one or Smartlead email. HubSpot's own **Unsubscribed from all email**
+(`hs_email_optout`) is set by HubSpot's subscription system, and almost nothing is sent through
+HubSpot marketing email. A read of the portal's contact properties on 29 Nov found no
+do-not-contact property. The ones that look close (`outbound_cohort`, `reply_classification`)
+are not it.
+
+You create these in **Settings → Properties**. The session's HubSpot tools are not used to
+write them.
+
+**Contact properties** (group: Contact information):
+
+| Label | Internal name (exact) | Type | Values |
+|---|---|---|---|
+| Do not contact | `do_not_contact` | Single checkbox | true / false |
+| Do not contact: date | `do_not_contact_date` | Date picker | the day it was set |
+| Do not contact: reason | `do_not_contact_reason` | Dropdown | `replied_unsubscribe`, `replied_no`, `asked_another_way`, `bounced_hard`, `owner_decision` |
+
+**Company property** (group: Company information), so one "stop" covers the whole practice:
+
+| Label | Internal name (exact) | Type |
+|---|---|---|
+| Do not contact (practice) | `do_not_contact` | Single checkbox |
+
+**The rules that make it work:**
+1. **Set the same day.** Any reply of "unsubscribe", "no", "stop" or "tell me" (section 4a of
+   `outbound-engine-v1.md`), on any sending domain, sets the contact's checkbox, the date and
+   the reason. Add the address to Smartlead's block list on the same day.
+2. **Practice-wide when asked.** If the reply speaks for the practice ("please don't email our
+   office") or comes from a role inbox, also tick the company's checkbox.
+3. **Every outbound list excludes both:** contact `do_not_contact` is true, OR the associated
+   company's `do_not_contact` is true. Owen checks both before each list, and before any Gmail
+   draft (`approved-lists.md`).
+4. **It is never unticked** except on the person's own written request, with the date in a note.
+5. **It never crosses into Stream** at signup as a reason to treat anyone differently. Only the
+   flag's existence travels, per spec #1616's handoff.
+
+**Verify:** create one test contact, tick the box, and confirm the `Outbound v1 – …` list
+filter drops it. Then delete the test contact.
