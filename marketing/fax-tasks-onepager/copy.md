@@ -31,7 +31,7 @@ EARLY ACCESS: built, and switched on practice by practice.
 - **Every patient document has a reviewer.** `PRO`
   Every document filed to a patient goes to a named clinician for review. Uploads take the same
   path.
-- **One inbox, a queue per role.** `EARLY ACCESS`
+- **One inbox, a queue per role.** `PRO`
   Front desk opens on To file, clinicians on To review, and each row shows how long it has waited.
 - **Multi-patient faxes are held.** `PRO`
   When 40 pages look like three patients, Stream stops and asks a person instead of guessing.
@@ -97,7 +97,7 @@ practice) · **not offered**. ai-scribe paths are relative to `/home/user/ai-scr
 | Faxes arrive on a River-provisioned number (Inlet) or the practice's own Spruce line (Connect) | add-on | `docs/features/fax-billing-inlet-connect.md` (Status: Shipped v2.16.0; Naming); `docs/features/spruce-fax-integration.md` (Shipped 2026-08-01); site `src/pages/intake.astro` FAQ "Which fax carriers"; `src/pages/connect/index.astro` |
 | Each fax is read, summarized and matched to a patient for staff to confirm | add-on (fax path); reading/summary/match is unflagged | site `src/pages/intake.astro` description; `src/config/faqs.ts` "What happens to documents that arrive by fax?"; `CHANGELOG.md` v2.16.0 (summaries, weak match shown as suggestion) |
 | A carrier retry is never billed twice | add-on | `docs/features/fax-billing-inlet-connect.md` §3 page metering: `fax_page_usage` is unique on (provider, external_id) "so webhook retries are no-ops", and the Stripe meter event uses the usage row id "so Stripe dedupes a retry". Billing only: the Spruce path also dedups the job (`spruce-fax-integration.md` step 4), the Inlet/Sinch path does not, so no "never a duplicate" claim (Vera, 2 Dec) |
-| Documents inbox: front desk opens on To file, clinicians on To review; rows show how long a document has waited | early access (`documents_inbox`, tenant_list; the seed migration's list is empty, and it is not on in PROD: #1188) | `docs/internal/release-plans.md:166` ("`documents_inbox` not turned on (#1188)"); `docs/features/document-processing-inbox.md` (the launch decision to turn it on everywhere has not been carried out) |
+| Documents inbox: front desk opens on To file, clinicians on To review; rows show how long a document has waited | on for every Pro practice (`documents_inbox`) | the owner, 2026-12-03: "inbox is on for every practice" (it was turned on in production after `docs/internal/release-plans.md:166` recorded it as off; see ai-scribe #1188); `docs/features/document-processing-inbox.md`; `CHANGELOG.md` v2.16.0 |
 | Every document filed to a patient goes to a named clinician for review | on for every Pro practice (unflagged) | `api/src/functions/storage/documentUpload.ts` `resolveDocumentReviewer` (line 1003); `CHANGELOG.md` v2.17.0 "Every filed document lands on a clinician"; nav gate `frontend/src/components/Navbar.vue:36` (Documents page shown to every non-Lite user) |
 | Uploads take the same path | on for every Pro practice | `src/pages/intake.astro` S5 step 1 and FAQ "Can I upload documents that didn't come by fax?" |
 | Multi-patient faxes are held for a person rather than split | on for every Pro practice | `src/pages/intake.astro` FAQ "40 pages covering three patients"; `docs/features/document_segmentation.md` Status (Shipped v1) |

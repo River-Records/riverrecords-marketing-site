@@ -132,7 +132,7 @@ ARRIVES = [
     ("Every patient document has a reviewer.", PRO,
      "Every document filed to a patient goes to a named clinician for review. "
      "Uploads take the same path."),
-    ("One inbox, a queue per role.", EARLY,
+    ("One inbox, a queue per role.", PRO,
      "Front desk opens on To file, clinicians on To review, and each row shows "
      "how long it has waited."),
     ("Multi-patient faxes are held.", PRO,
