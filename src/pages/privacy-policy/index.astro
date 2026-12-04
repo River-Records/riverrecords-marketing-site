@@ -79,9 +79,9 @@ import Page from '../../layouts/Page.astro';
 
       <h2>1. What we collect</h2>
 
-      <p><strong>Account information.</strong> When you create an account we collect your name, work email address, country, the EHR your practice uses and your plan. If you sign in with Google or Microsoft, we receive the details those services share for sign-in. We collect a mobile phone number only if you choose text-message codes for two-step sign-in. Payments are handled by our payment processor, which receives your name, email address and billing details.</p>
+      <p><strong>Account information.</strong> When you create an account we collect your name, email address, country, the EHR your practice uses and your plan. If you sign in with Google or Microsoft, we receive the details those services share for sign-in. We collect a mobile phone number for your sign-in only if you choose text-message codes for two-step sign-in. If you are a clinician, your provider profile may also hold your phone and fax numbers, NPI, licence number and signature, for use on notes, orders and forms. Payments are handled by our payment processor, which receives your name, email address and billing details.</p>
 
-      <p><strong>Visit audio.</strong> When a clinician records a visit, the audio is streamed from the browser to our speech-recognition provider, which turns it into a transcript. Stream does not save the audio. It is held only in memory: in the open browser tab during the visit, and briefly on our servers when a clinician uploads a recording or asks for one to be transcribed again. It is not written to our databases or file storage. We instruct our speech-recognition provider not to use visit audio to improve its models.</p>
+      <p><strong>Visit audio.</strong> When a clinician records a visit, the audio is streamed from the browser to our speech-recognition provider, which turns it into a transcript. Stream does not save the audio. It is held only in memory: in the open browser tab during the visit, and briefly on our servers when a clinician uploads a recording or asks for one to be transcribed again. It is not written to our databases or file storage.</p>
 
       <p><strong>What we keep for the practice.</strong> We store the transcript, the note, and the rest of the chart the clinician builds in Stream, such as problems, plans and tasks, along with documents the practice uploads or receives by fax. A record of key actions on patient records, such as creating, editing or deleting a visit, is kept with them.</p>
 
@@ -102,15 +102,15 @@ import Page from '../../layouts/Page.astro';
 
       <p><strong>This website.</strong> riverrecords.ai uses Google Analytics and Google Tag Manager, Google Ads conversion measurement, HubSpot and Ahrefs analytics, and session-analytics tools that record how pages are used, such as clicks and scrolling. These use cookies and similar technology. HubSpot recognises returning visitors. If you have given us your contact details, for example by filling in a form, booking a demo or following a link in an email from us, HubSpot may link your visits to your contact record so that our team can follow up in a way that is relevant to you. You can stop this by blocking or clearing cookies. You can stop Google Analytics with Google's opt-out browser add-on.</p>
 
-      <p>We also set our own cookie, <code>rr_vid</code>, on riverrecords.ai. It holds a random identifier, not your name, email address or anything else about you. It lets us see that the same browser came back, which channel first brought it here (for example a search result, another site or an advertisement), and which pages it viewed and for how long. It lasts up to 180 days. Clearing your cookies removes it. If you create an account, the identifier goes with your signup so that we can tell which of our marketing reached you.</p>
+      <p>We also set our own cookie, <code>rr_vid</code>, on riverrecords.ai. It holds a random identifier, not your name, email address or anything else about you. It lets us see that the same browser came back, which channel first brought it here (for example a search result, another site or an advertisement), and which pages it viewed and for how long. It is kept in a cookie, which lasts up to 180 days, and in your browser's local storage. Clearing your browser's data for this site removes both.</p>
 
-      <p><strong>Inside the Stream app.</strong> If you accept cookies in the app, a Google advertising tag loads to measure signups. The app also keeps its own record of how its features are used.</p>
+      <p><strong>Inside the Stream app.</strong> If you accept cookies in the app, a Google advertising tag loads on the app's pages. The app also keeps its own record of how its features are used.</p>
 
       <p><strong>Emails to us.</strong> We keep the emails you send us and use them to answer you and to decide what to improve.</p>
 
       <h2>2. How we use it</h2>
 
-      <p><strong>Patient information</strong> is used only to provide Stream to the practice, as the Business Associate Agreement allows. We never sell it, never use it for advertising, and never use it to train AI models. Our staff look at patient information only when they need to, for example to fix a problem a practice reports. To check that a change to Stream still produces a correct note, we may keep a copy of a visit as a test case. Those copies stay in our own systems, with the same protection.</p>
+      <p><strong>Patient information</strong> is used only to provide Stream to the practice, as the Business Associate Agreement allows. We never sell it, never use it for advertising, and never use it to train AI models. Our staff look at patient information only when they need to, for example to fix a problem a practice reports. To check that a change to Stream still produces a correct note, we may keep a copy of a visit as a test case. Those copies stay in our own systems.</p>
 
       <p><strong>Account information</strong> is used to run your account, to contact you about your use of Stream, to answer your requests, and to tell you about new features. You can unsubscribe from marketing email at any time with the link in the email.</p>
 
@@ -124,7 +124,7 @@ import Page from '../../layouts/Page.astro';
 
       <p>We never sell personal information. We share it only in these cases:</p>
 
-      <p><strong>Service providers who work for us.</strong> These are cloud hosting and storage, speech recognition, an AI language-model service, email delivery, text messages, fax, payments, our customer records and email systems, and, where a practice sets one up, its connection to its EHR. They process information only on our instructions. Those that handle patient information do so under the protections HIPAA requires.</p>
+      <p><strong>Service providers who work for us.</strong> These are cloud hosting and storage, speech recognition, document text recognition, an AI language-model service, email delivery, text messages, fax, payments, our customer records and email systems, email verification, demo scheduling, the analytics and advertising services on our website and app described above, and, where a practice sets one up, its connection to its EHR. They process information only on our instructions. Those that handle patient information do so under the protections HIPAA requires.</p>
 
       <p><strong>When the practice directs it.</strong> For example, a clinician sending a visit summary to a patient, or a practice connecting Stream to its EHR.</p>
 
@@ -144,7 +144,7 @@ import Page from '../../layouts/Page.astro';
 
       <h2>6. Seeing, keeping and deleting your information</h2>
 
-      <p>You can view and update your account details by signing in. Your practice's records stay in its account until the practice asks us to delete them. Cancelling a subscription does not delete them by itself. To close your account and have your practice's data deleted, write to hello@riverrecords.ai. We confirm when it is done. Backup copies are removed as our backups expire. We may keep information for longer where the law requires it or to prevent harm.</p>
+      <p>You can view and update your account details by signing in. Unless your plan says otherwise, your practice's records stay in its account until the practice asks us to delete them. Cancelling a subscription does not delete them by itself. To close your account and have your practice's data deleted, write to hello@riverrecords.ai. We delete any test-case copies of its visits at the same time, and we confirm when it is done. Backup copies are removed as our backups expire. We may keep information for longer where the law requires it or to prevent harm.</p>
 
       <h2>7. Your privacy rights, including in California</h2>
 
