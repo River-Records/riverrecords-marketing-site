@@ -90,3 +90,30 @@ That answer decides what the copy should say.
 
 The primary care and DPC clinician kits don't depend on uploads. The manager variant does, for
 every type.
+
+## Decisions since (4 Dec)
+
+**Decision (2026-12-04, owner, relayed by Morgan):** plan for 15 December. (The owner chose 15 Dec over the recommended 5 Jan.)
+
+**Decision (2026-12-04, owner, relayed by Morgan):** Smartlead warm-up is working. Item 1 is done. Which domain passed the 1 Dec test send is still open.
+
+Still open with the owner: whether 15 Dec is the full start or a test of 5 (recommended: a test of 5, then 10 a day from 5 Jan).
+
+## Plan for 15 December
+
+| # | Blocker | Who | By | Only the owner? |
+|---|---|---|---|---|
+| 2 | Test send from the second domain reads PASS for SPF, DKIM and DMARC | Owner | Tue 8 Dec | Yes |
+| 3 | `do_not_contact` checkbox in HubSpot | Owner | Tue 8 Dec | Yes (Owen's HubSpot access is read-only) |
+| 4 | Prospects privacy paragraph live (PR 150) | Counsel reads, owner merges | Fri 11 Dec | Yes |
+| 5 | One-off approval for Owen to prepare 5 primary care practices | Owner says yes in the Morgan thread; Mara writes the line in `approved-lists.md` | Wed 9 Dec | The yes, yes |
+| 6 | Email verifier bought | Owner | Wed 9 Dec | Yes |
+| — | The primary care sequence as an approved template, without the video sentence | Mara, Penn, Vera | Tue 8 Dec | No |
+| — | Five research cards and emails, in one Gmail draft to the owner | Owen | Fri 11 Dec | No |
+| — | Owner approves, edits or skips each of the five, and uploads the approved rows to Smartlead | Owner | Mon 15 Dec, morning | Yes |
+
+**If something slips, the smallest safe first send:** 5 primary care emails, from the one domain that has passed a test send, only to addresses each practice publishes on its own website (no vendor data), with no video and no follow-ups loaded until the first replies are read.
+
+- Test send, the `do_not_contact` checkbox or Owen's approval missing: **don't send.** Each one is cheap and only you can do it.
+- No verifier: send only to addresses the practice itself publishes, never to a catch-all.
+- Privacy paragraph not live: your call. Recommended: hold, because the policy is the team's own condition for the first email (prospecting plan, D6).
