@@ -97,7 +97,7 @@ every type.
 
 **Decision (2026-12-04, owner, relayed by Morgan):** Smartlead warm-up is working. Item 1 is done. Which domain passed the 1 Dec test send is still open.
 
-Still open with the owner: whether 15 Dec is the full start or a test of 5 (recommended: a test of 5, then 10 a day from 5 Jan).
+**Decision (2026-12-04, owner, relayed by Morgan):** 15 Dec is a test of 5 primary care emails. If those come back clean (no bounces, no spam complaints), up to 5 a day through Fri 18 Dec, then 10 a day from Mon 5 Jan. This is not the one-off approval for Owen to prepare the 5 practices, and it is not a yes to send anything. Each send still needs the owner's own yes.
 
 ## Plan for 15 December
 
@@ -117,3 +117,12 @@ Still open with the owner: whether 15 Dec is the full start or a test of 5 (reco
 - Test send, the `do_not_contact` checkbox or Owen's approval missing: **don't send.** Each one is cheap and only you can do it.
 - No verifier: send only to addresses the practice itself publishes, never to a catch-all.
 - Privacy paragraph not live: your call. Recommended: hold, because the policy is the team's own condition for the first email (prospecting plan, D6).
+
+## What's yours, by date
+
+- **Tue 8 Dec:** a test send from the second domain reads PASS (and say which domain passed on 1 Dec); the `do_not_contact` checkbox in HubSpot.
+- **Wed 9 Dec:** your yes for Owen to prepare 5 primary care practices from the 28 Nov list; an email verifier bought.
+- **Fri 11 Dec:** counsel's read of PR 150, then your merge.
+- **Mon 15 Dec, morning:** approve, edit or skip each of the five, and upload the approved ones to Smartlead.
+
+**The team's side:** the primary care template without the video line (Mara, Penn, Vera) by Tue 8 Dec; Owen's five cards in one Gmail draft to you by Fri 11 Dec, once you've said yes.
