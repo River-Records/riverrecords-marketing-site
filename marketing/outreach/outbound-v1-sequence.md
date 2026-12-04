@@ -1,8 +1,13 @@
 # Outbound v1 sequence: primary care, no-video arm
 
-**Status: draft, Fri 4 Dec 2026. Penn (copy), for Vera (claims), then the owner.** Not yet an
-approved template. It becomes one when the owner approves it and Mara names it in
-`approved-lists.md`.
+**Status: approved by the owner, Fri 4 Dec 2026. Penn (copy); Vera PASS on round 2.** It goes in
+`approved-lists.md` together with the owner's separate yes for Owen to prepare the 5 practices,
+which hasn't been given yet. Until then, Owen does nothing on real practices.
+
+**Decision (2026-12-04, owner, relayed by Morgan):** "55 yes", approving this template for the
+15 Dec test. He was shown email 1 in full, both `{history_line}` variants, the personal-line rule,
+and one-line summaries of emails 2 and 3. Nothing is sent on this yes alone. Each email still
+needs his own yes, and the do-not-contact gate below still applies.
 
 **What it is.** The three-email sequence from `outbound-engine-v1.md` section 4a, set up for the
 primary care kit (`kits.md`, "Kit: primary care") with the video sentence taken out. It's the
