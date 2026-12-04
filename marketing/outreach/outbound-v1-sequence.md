@@ -2,7 +2,7 @@
 
 **Status: approved by the owner, Fri 4 Dec 2026. Penn (copy); Vera PASS on round 2.** It goes in
 `approved-lists.md` together with the owner's separate yes for Owen to prepare the 5 practices,
-which hasn't been given yet. Until then, Owen does nothing on real practices.
+given 4 Dec ("But yeah start Owen", decision 59) and recorded there as a one-off.
 
 **Decision (2026-12-04, owner, relayed by Morgan):** "55 yes", approving this template for the
 15 Dec test. He was shown email 1 in full, both `{history_line}` variants, the personal-line rule,
