@@ -17,6 +17,27 @@ const BASE='http://127.0.0.1:4321'; let fails=0;
 const check=(n,c,d)=>{console.log((c?'  PASS  ':'  FAIL  ')+n+(d?'\n          '+d:''));if(!c)fails++;};
 const b = await chromium.launch({ executablePath: process.env.CHROME_PATH });
 
+// CALENDLY_STUB=1: for sandboxes that cannot reach assets.calendly.com. Serves a stand-in
+// widget.js whose initInlineWidget renders an iframe carrying the same query parameters
+// Calendly's real embed builds from the `utm` object (utm_* and salesforce_uuid). It checks
+// what THIS page hands to Calendly, not what Calendly stores; run without it to test the real
+// widget. Clearly not the real thing, so a stubbed PASS never stands in for a live check.
+if (process.env.CALENDLY_STUB === '1') {
+  console.log('NOTE: CALENDLY_STUB=1, Calendly widget is stubbed; checks cover what the page passes to it');
+  const STUB = `window.Calendly={initInlineWidget:function(o){var m={utmSource:'utm_source',utmMedium:'utm_medium',
+    utmCampaign:'utm_campaign',utmContent:'utm_content',utmTerm:'utm_term',salesforceUuid:'salesforce_uuid'};
+    var u=new URL(o.url);var t=o.utm||{};Object.keys(m).forEach(function(k){if(t[k])u.searchParams.set(m[k],t[k]);});
+    var f=document.createElement('iframe');f.src=u.toString();o.parentElement.appendChild(f);}};`;
+  b.newContext = (orig => async (...a) => { const c = await orig(...a);
+    // Answer after 1.5 s, like a real CDN fetch. An instant answer lands before attribution
+    // resolves and the page books unattributed (start(null)): a race worth knowing about,
+    // but not what these checks are for.
+    await c.route('https://assets.calendly.com/**', async r => { await new Promise(z => setTimeout(z, 1500)); return r.request().url().endsWith('.js')
+      ? r.fulfill({ status: 200, contentType: 'application/javascript', body: STUB })
+      : r.fulfill({ status: 200, contentType: 'text/css', body: '' }); });
+    return c; })(b.newContext.bind(b));
+}
+
 console.log('\nCalendly — paid click, then book a demo');
 let ctx = await b.newContext(); let p = await ctx.newPage();
 await p.goto(BASE+'/?utm_source=google&utm_medium=cpc&utm_campaign=brand-q3', {waitUntil:'domcontentloaded'});
@@ -34,6 +55,35 @@ if (iframeSrc) {
   check('utm_content marks the booking page', u.searchParams.get('utm_content')==='book-demo');
 }
 await ctx.close();
+
+// Outbound email links (outbound-v1-sequence.md) carry utm_content=<arm>-e<n> so a
+// booked demo can be traced to its test arm. /book-demo/ used to overwrite it with
+// "book-demo", so every booking from an email lost its arm. The arriving utm_content
+// must survive; "book-demo" is only the fallback when the visit carried none.
+const EMAIL_UTM = 'utm_source=outreach&utm_medium=email&utm_campaign=outbound-v1';
+async function bookingSrc(firstUrl, thenBook) {
+  const c = await b.newContext(); const pg = await c.newPage();
+  await pg.goto(BASE+firstUrl, {waitUntil: thenBook ? 'domcontentloaded' : 'networkidle'});
+  if (thenBook) { await pg.waitForTimeout(600); await pg.goto(BASE+'/book-demo/', {waitUntil:'networkidle'}); }
+  await pg.waitForTimeout(6000);
+  const src = await pg.evaluate(()=>{const f=document.querySelector('#calendly-embed iframe');return f?f.src:null;});
+  await c.close();
+  return src ? new URL(src) : null;
+}
+
+console.log('\nCalendly — email link straight to /book-demo/ keeps its test arm (nv-e1)');
+let em = await bookingSrc('/book-demo/?'+EMAIL_UTM+'&utm_content=nv-e1', false);
+check('widget rendered', !!em);
+check('utm_content is the arriving nv-e1, not "book-demo"', !!em && em.searchParams.get('utm_content')==='nv-e1',
+  'utm_content='+(em && em.searchParams.get('utm_content')));
+check('source / medium / campaign from the email', !!em && em.searchParams.get('utm_source')==='outreach'
+  && em.searchParams.get('utm_medium')==='email' && em.searchParams.get('utm_campaign')==='outbound-v1');
+check('rr_vid rides along', !!em && !!em.searchParams.get('salesforce_uuid'));
+
+console.log('\nCalendly — email 2 link, then click through to book (nv-e2)');
+em = await bookingSrc('/longitudinal-patient-tracking/?'+EMAIL_UTM+'&utm_content=nv-e2', true);
+check('utm_content is nv-e2 after navigating to /book-demo/', !!em && em.searchParams.get('utm_content')==='nv-e2',
+  'utm_content='+(em && em.searchParams.get('utm_content')));
 
 console.log('\nCalendly — direct visitor still gets a working booking form');
 ctx = await b.newContext(); p = await ctx.newPage();
