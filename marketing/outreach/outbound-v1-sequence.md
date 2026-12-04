@@ -58,7 +58,7 @@ Hi {first_name},
 
 {history_line} {personal_line}
 
-Most good clinicians I know keep each patient's problems, plans and loose ends by hand, in their notes. It works. It doesn't scale past the patients you remember, and it doesn't transfer: a partner covering for you starts from scratch. On a full panel, that's the difference between the patients you remember and the rest.
+Most good clinicians I know keep each patient's problems and plans by hand, in their notes. It works. It doesn't scale past the patients you remember, and it doesn't transfer: a partner covering for you starts from scratch. On a full panel, that's the difference between the patients you remember and the rest.
 
 Your EHR keeps the record. Stream keeps the project. It's an AI scribe that files each visit under the problems it touches, so every plan for a problem is there, in order, when you open it in Stream. It works alongside any EHR.
 
@@ -77,7 +77,7 @@ This is a sales email from River Records.
 
 This is the corrected body from section 4a. The older line in `clinician-intro.md` ("so the plan
 and what's still outstanding are there when you open the chart") isn't used here (D5). The only
-change from 4a is the link's `utm_content`, which is `nv-e1` instead of `e1`.
+other changes from 4a are the link's `utm_content`, which is `nv-e1` instead of `e1`, and the change note below.
 
 ## Email 2, day 4, same thread
 
@@ -112,7 +112,7 @@ That fix merged in PR 137 (and the tracking-page line in PR 142), so the link is
 ```
 Hi {first_name},
 
-Last note from me. If you keep each patient's problems and loose ends by hand and it's holding up, that's a good system and I'll leave it there. If it's started to slip, reply "show me" and I'll find a time.
+Last note from me. If you keep each patient's problems and plans by hand and it's holding up, that's a good system and I'll leave it there. If it's started to slip, reply "show me" and I'll find a time.
 
 If this isn't useful, tell me and I won't write again.
 
@@ -125,7 +125,9 @@ Don't want these? Reply 'unsubscribe' and you won't hear from us again.
 This is a sales email from River Records.
 ```
 
-This is unchanged from section 4a.
+This is section 4a's email 3 except for the change note below.
+
+**Change note (4 Dec, Vera's read):** emails 1 and 3 depart from section 4a's wording: "problems, plans and loose ends" / "problems and loose ends" became "problems and plans", because "loose ends" implies plan item tracking, which is early access and on for no customer.
 
 **The footer** is the section 4a / PR 133 footer, word for word. In 4a its parts are separated by
 middots; here each part is on its own line. Every email carries it, including one-offs and replies
@@ -137,8 +139,9 @@ the ad line).
 ## Send rules
 
 **Before the first send (these block it):**
-- The `do_not_contact` checkbox exists in HubSpot, and there's a way to suppress the same day in
-  Smartlead. With neither, don't send.
+- Both exist: the `do_not_contact` checkbox in HubSpot, and a way to suppress an address in
+  Smartlead across every sending domain the same day. If either is missing, don't send: the
+  footer's promise would be false.
 - The address is a US practice's. No Canada, EU or UK.
 - The address is valid according to the verifier. With no verifier, use only addresses the
   practice publishes on its own website, and never a catch-all.
