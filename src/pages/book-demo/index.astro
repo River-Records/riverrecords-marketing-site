@@ -139,8 +139,10 @@ import Page from '../../layouts/Page.astro';
       utmSource: first.utm_source || 'direct',
       utmMedium: first.utm_medium || 'none',
       utmCampaign: first.utm_campaign || '(none)',
-      // Where they were standing when they decided to book.
-      utmContent: 'book-demo',
+      // The arriving utm_content (e.g. an email's test arm, nv-e1), from the same
+      // touch as source/medium/campaign, so a booking keeps its arm. "book-demo" only
+      // when that visit carried none.
+      utmContent: first.utm_content || 'book-demo',
       utmTerm: first.landing_page || ''
     };
     // Calendly's one free-form tracking field. Misleadingly named — it is passed
