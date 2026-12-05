@@ -32,8 +32,9 @@ animated demo.
 
 **Headline (keep the thesis):** Your EHR keeps the record. Stream keeps the project.
 
-**Copy:** Today's plan, the specialist letter that came in last month, and the follow-up
-still open, all under the problem, each with its source. You'd otherwise keep this by hand
+**Copy:** Today's plan, the specialist letter you uploaded last month, and the follow-up
+still open, all under the problem, each with its source. (Filing letters by problem is
+early access, turned on practice by practice.) You'd otherwise keep this by hand
 in your notes. Plenty of good clinicians do.
 
 **Asset:** the 60–90 second return-visit short (03). It replaces the Huddle demo as the
@@ -49,10 +50,10 @@ acts.
 | Step | Stream does | You do |
 |---|---|---|
 | Set up | | Add patients by hand or from a CSV of name and date of birth (from reading the code: `ai-scribe/frontend/src/components/pages/Patients/BulkUploadPatients.vue` L4–8) |
-| Visit | Transcribes; writes the note as a card per problem (from reading the code: research notes A3) | Record, review the note, sign with **Attest and Copy**, paste it into your EHR (from reading the code: `frontend/src/components/pages/Encounter/AttestEncounterModal.vue` L29) |
-| Follow-ups | Proposes **Suggested Tasks** from the plan (from reading the code: `frontend/src/components/shared/SuggestedTasks.vue`) | Accept the ones you want; they aren't tasks until you do |
-| Outside records | Reads the upload and files excerpts under problems, each marked **Pending review** (from reading the code: `frontend/src/components/ClinicalReadiness/ExcerptRowCard.vue`). Turned on practice by practice | **Accept**, **No action** or **Re-tag** each one |
-| Next visit | Huddle, Timeline and Recap are ready (from reading the code: research notes A8) | Open the patient |
+| Visit | Transcribes; writes the note as a card per problem (from reading the code: `frontend/src/components/shared/CardGallery/`) | Record, review the note, sign with **Attest and Copy**, paste it into your EHR (from reading the code: `frontend/src/components/pages/Encounter/AttestEncounterModal.vue` L29) |
+| Follow-ups | Proposes **AI Suggestions** from the note and transcript (from reading the code: `frontend/src/components/pages/Encounter/TaskSuggestions.vue` L96–117; `api/src/functions/llm/promptLLMTaskSuggestions.ts` L26–27). Turned on practice by practice (`tasks_module`, off by default: `db/seeds/master/seed_feature_flags.ts` L24–28) | Accept the ones you want; they aren't tasks until you do |
+| Outside records | Reads the upload and files excerpts under problems, each marked **Pending review** (from reading the code: `frontend/src/components/ClinicalReadiness/ExcerptRowCard.vue` L11–18). Early access, turned on practice by practice (from reading the code: `db/migrations/master/20260716000100_rename_flag_visit_zero_to_document_excerpts.ts`; from the brief/docs: `docs/features/document_excerpts.md` L3) | **Accept**, **No action** or **Re-tag** each one |
+| Next visit | Huddle and Timeline are ready (from reading the code: `frontend/src/components/ClinicalReadiness/ClinicalReadinessView.vue` L22–32) | Open the patient; open Recap, which is generated when you open it (from reading the code: `frontend/src/components/shared/CardGallery/RailCardGallery.vue` L105, L723–737) |
 
 ### How Stream sits beside your EHR
 
@@ -61,32 +62,33 @@ Rebuilt from the owner's concept image A, with the claims made true.
 | Stream does | You do | Your EHR does |
 |---|---|---|
 | Writes the note by problem | Review the note and the excerpts | Stays the official record |
-| Files outside-record excerpts under problems, waiting for you (turned on practice by practice) | Accept what belongs | Orders, prescribing, billing, as now |
+| Files outside-record excerpts under problems, waiting for you (early access, turned on practice by practice) | Accept what belongs | Orders, prescribing, billing, as now |
 | Keeps each problem's plan, letters and open follow-ups over time | **Copy the signed note into your EHR** (every visit) | |
 
 Line under the strip: **There is no sync.** Stream doesn't connect to your EHR or write
 into it. You copy the note in.
 
-(No integration or write-back: from reading the code, research notes A1 and A5;
-`src/config/faqs.ts:110`.)
+(No integration or write-back: `src/config/faqs.ts:110`; from the brief/docs:
+`ai-scribe/docs/features/ehr_roadmap.md` L92–102.)
 
 ### Four questions before you start
 
 **What do I set up?**
 Add your patients by hand, or upload a CSV of name and date of birth (from reading the code:
-`BulkUploadPatients.vue` L4–8). Before your first recording there's a short settings
-walkthrough (from the brief/docs: `ai-scribe/docs/features/first-run-activation.md`,
-Draft, which describes a 7-step wizard).
+`BulkUploadPatients.vue` L4–8). Before your first recording, a seven-step settings
+walkthrough: note type, shape, length, history fields, default visit type (from reading the
+code: `frontend/src/components/pages/Settings/Setup.vue` L5–11).
 
-*Flag:* the current homepage says "Set up in under three minutes" (`index.astro:728`).
-Nothing sources that. Drop it unless someone times it.
+*Flag:* the current homepage says "Set up in under three minutes" (`index.astro:728`),
+and the FAQ says "Minutes… record your next visit" (`src/config/faqs.ts:38`). Nothing
+sources either. Drop both unless someone times it.
 
 **Can I use the records I already have?**
-Yes. Upload PDFs (from the brief/docs: `ai-scribe/docs/features/multi-document-upload.md`,
-Shipped). Stream summarises each one. Filing excerpts under problems is turned on practice
-by practice. Each excerpt waits for you to **Accept** it (from reading the code:
-`api/src/services/db/documentExcerpts.ts` L18). Incoming fax is Stream Inlet, a paid
-add-on (from reading the code: `api/src/services/billing/faxBilling.ts`).
+Yes. Upload PDFs (from the brief/docs: `ai-scribe/frontend/src/CHANGELOG.md`
+v2.13.0 L223, "Upload multiple documents at once"). Stream summarises each one. Filing excerpts under problems is early access,
+turned on practice by practice. Each excerpt waits for you to **Accept** it (from reading the code:
+`api/src/services/db/documentExcerpts.ts` L18). Incoming fax is Stream Inlet or Connect, a
+paid add-on (from reading the code: `api/src/services/billing/faxBilling.ts`).
 
 **What do I do during a visit?**
 Record. Stream writes the note by problem. You review it, sign with **Attest and Copy**, and
@@ -129,15 +131,14 @@ on practice by practice / not yet.
   upload.
 - Fax intake (Inlet or Connect) is a paid, metered add-on.
 - No SOC 2.
-- Every outside-record excerpt and every suggested task waits for you.
+- Every outside-record excerpt and every AI task suggestion waits for you.
 
 ## 6. Final CTA: copy
 
 **Headline:** Try it on your next visit.
 
 **Copy:** 30 days free, no credit card. Or book 20 minutes and we'll walk through a
-return visit with you. ("20 minutes" not checked against the `/book-demo/` Calendly
-event; use the real length.)
+return visit with you. ("20 minutes": `src/pages/book-demo/index.astro:6`, `:82`.)
 
 ---
 

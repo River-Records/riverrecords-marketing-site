@@ -35,7 +35,7 @@ project"). What's missing is showing it honestly, in the order a clinician asks.
 ## Waiting on the owner
 
 1. **"Alongside" vs the EHR roadmap.** The internal roadmap says Stream will replace the
-   clinical EHR. Nothing toward that is built. Recommend the homepage keep "alongside",
+   clinical EHR. None of it is live for customers; some groundwork is merged dark. Recommend the homepage keep "alongside",
    because that's what's true today. (04)
 2. **Homepage FAQ "standalone documentation layer" line.** Recommend cutting it, or moving
    it to `/faq/` with the copy step stated. (01, 04)
@@ -47,8 +47,14 @@ project"). What's missing is showing it honestly, in the order a clinician asks.
    there is copy. (02)
 6. **Trust page.** PR 151 (privacy rewrite) is yours to approve. The one-page proposal
    builds on it. (01)
+7. **Is excerpt filing on for any customer?** The drafts call it "early access, turned on
+   practice by practice"; the brief's status reads off. (01, 04)
+8. **Is `tasks_module` on for every Pro practice?** AI task suggestions depend on it, and it
+   is off by default. Until confirmed they sit under "turned on practice by practice". (01, 04)
 
-**For Vera / engineering:** the code deletes Stream Lite data at 48 hours, but PR 151 says
-that isn't enforced. One of the two is wrong. (01)
+**For Vera / engineering:** main deletes Lite visit rows at 48–72 hours via a nightly sweep
+(#1705), not yet confirmed in production. Uploaded documents, AI-provider copies and backups
+are not covered. PR 151's "not enforced" was true before the sweep. Neither supports the
+site's literal `RETENTION_CONFIRMED` claim. (01)
 
 **For Lane:** the claims list in 01, point 5, needs regulatory review (not legal advice).

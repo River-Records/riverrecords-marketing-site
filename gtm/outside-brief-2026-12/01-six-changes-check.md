@@ -48,7 +48,8 @@ first-week terms.
     `ai-scribe/frontend/src/components/pages/Patients/BulkUploadPatients.vue` L4–8).
   - Notes leave Stream by **Attest and Copy** (from reading the code:
     `frontend/src/components/pages/Encounter/AttestEncounterModal.vue` L29).
-  - Nothing goes to the EHR automatically (from reading the code: research notes A5).
+  - Nothing goes to the EHR automatically: no write-back (`src/config/faqs.ts:110`; from
+    the brief/docs: `ai-scribe/docs/features/ehr_roadmap.md` L92–102).
 
 ## 2. Show the return visit: **holds**
 
@@ -62,7 +63,7 @@ screen. None follows a patient from one visit to the next.
 - No demo shows review status (pending or accepted). The `/intake/` mock at :942 says
   "Awaiting confirmation", which is not a label in the product.
 - The Recap panel isn't labelled as AI. The surrounding copy says "AI-generated" at
-  `index.astro:525`.
+  `index.astro:528`.
 
 **What would change:** record one return-visit demo from real screens with a synthetic
 patient. See 03. It replaces the hero demo, or sits directly under it.
@@ -71,9 +72,11 @@ patient. See 03. It replaces the hero demo, or sits directly under it.
 
 **What the site says now:** the homepage has 13 sections (`index.astro`). Limitations get
 one pointer, at :712. Of the four adoption questions, only setup is answered, at :728
-("Set up in under three minutes."), and that line is unverified. Signup today runs a
-7-step settings wizard before the first recording (from the brief/docs:
-`ai-scribe/docs/features/first-run-activation.md`, Draft).
+("Set up in under three minutes."), and that line is unverified, as is the FAQ's
+"Minutes… record your next visit" (`src/config/faqs.ts:38`). Signup today runs a
+seven-step settings walkthrough before the first recording: note type, shape, length,
+history fields, default visit type (from reading the code:
+`ai-scribe/frontend/src/components/pages/Settings/Setup.vue` L5–11).
 
 **What would change:** see 02. Six sections in the brief's order. Founder quote, research
 and revenue move to their own pages.
@@ -83,28 +86,36 @@ and revenue move to their own pages.
 **What the site says now**
 - `index.astro:575–581`, "Also in every subscription", lists "External records summarized
   & filed", "Referrals & fax on your letterhead" and "Automatic tasks".
-- `/pricing/` :207, "The one thing that costs extra", names Inlet only. Connect isn't on
-  the pricing page.
+- `/pricing/` :207, "The one thing that costs extra", names Inlet only. Connect appears
+  on `/pricing/` once, at :229, as a Lite exclusion, and is never priced there.
 - `/intake/` (:21 "Now on Stream Pro", :25 plan "Stream Pro.") reads as if Inlet were
   included.
 
 **Three different things are being blurred**
 - **Filing from uploads.** Upload a PDF and Stream files excerpts under problems. This is
-  Pro, behind `document_excerpts`, turned on practice by practice (from reading the code:
-  `api/src/services/feature-flags/featureFlagService.ts`; from the brief/docs: research
-  notes, top three).
+  Pro, behind `document_excerpts`: early access, turned on practice by practice (from
+  reading the code:
+  `db/migrations/master/20260716000100_rename_flag_visit_zero_to_document_excerpts.ts`;
+  from the brief/docs: `docs/features/document_excerpts.md` L3, status `tenant_list`,
+  off).
 - **Inlet and Connect fax.** These are paid, metered add-ons with their own subscription
   and a page meter, Pro only (from reading the code:
   `api/src/services/billing/faxBilling.ts` L427). Inlet is $89/$199/$349 plus a $299
   setup fee and $0.14 per page over. Connect is $59/$119/$199, no setup fee, $0.08 per
   page over (`src/config/pricing.ts`).
-- **Tasks.** AI-suggested tasks wait for **Accept** (from reading the code:
-  `frontend/src/components/shared/SuggestedTasks.vue`). "Automatic tasks" overstates it.
+- **Tasks.** AI task suggestions from the note wait for you to accept them (from reading
+  the code: `frontend/src/components/pages/Encounter/TaskSuggestions.vue` L96–117). They
+  need `tasks_module`, a per-practice flag that is off by default (from reading the code:
+  `db/seeds/master/seed_feature_flags.ts` L24–28). "Automatic tasks" overstates it for
+  tasks from the note. Rule-made tasks can be automatic where `task_rules` is on (from
+  reading the code: `api/src/services/clinical-tasks/taskRulesGate.ts`).
 
 **Smaller mismatches**
 - "per clinician" vs "per user" (`pricing.ts` cardPeriod).
 - "HCC support" (`index.astro:581`) vs "HCC coming soon!" elsewhere. The Huddle does have
-  an HCC Due tab (from the brief/docs: research notes A8). Vera to confirm which is true.
+  an HCC Due tab (from reading the code:
+  `frontend/src/components/ClinicalReadiness/ClinicalReadinessView.vue` L22–32). Vera to
+  confirm which line is true for coding support.
 - `/for/primary-care` :222 "every loop is tracked" vs :223 "Coming soon: referral loop
   tracking".
 - `administrative-automation.md` says "FMLA forms… automatically". Form Filler is dark.
@@ -115,18 +126,24 @@ and revenue move to their own pages.
 
 | Included in Pro | Paid add-on | Turned on practice by practice | Not yet |
 |---|---|---|---|
-| Scribe, note by problem | Inlet: fax on a River number, metered, Pro only | Filing outside-record excerpts under problems | Write-back to any EHR |
-| Huddle, Timeline, Recap | Connect: fax on your Spruce number, metered, Pro only | | Form Filler |
-| Suggested tasks (you accept) | Extra staff seats, $25/month | | Plan item tracking (early access) |
-| Upload outside records | | | Lab results or trends |
+| Scribe, note by problem | Inlet: fax on a River number, metered, Pro only | Filing outside-record excerpts under problems (early access) | Write-back to any EHR |
+| Huddle, Timeline, Recap | Connect: fax on your Spruce number, metered, Pro only | AI task suggestions (you accept) | Form Filler |
+| Uploading documents | Extra staff seats, $25/month | | Plan item tracking (early access) |
+| | | | Lab results or trends |
 
 Sources:
-- Scribe, Huddle, Timeline and Recap in Pro (from the brief/docs: research notes C).
-- Recap is Pro only (from reading the code: research notes A8, `promptLLMGenerateRecap`).
-- Upload and the Documents inbox are on for every practice (from the brief/docs:
-  `ai-scribe/docs/features/document-processing-inbox.md`, owner, 2026-12-04).
+- Huddle, Timeline and Recap are Pro, not Lite (site: `src/pages/pricing/index.astro:229`;
+  not checked in code beyond Recap).
+- Recap is Pro only (from reading the code: `api/src/services/auth/endpointPermissions.ts`
+  L30).
+- Uploading documents is in Pro (from the brief/docs:
+  `ai-scribe/frontend/src/CHANGELOG.md` v2.13.0 L223, "Upload multiple documents at once").
+- AI task suggestions are per practice: `tasks_module`, off by default
+  (`db/seeds/master/seed_feature_flags.ts` L24–28). Owner to confirm whether it is on for
+  every Pro practice; if so, move them to "Included in Pro".
 - Staff seats (`pricing.ts:41`).
-- Plan item tracking is on for no customer (from the brief/docs: research notes B13).
+- Plan item tracking is off (from reading the code: `db/seeds/master/seed_feature_flags.ts`
+  L151–155).
 - No lab results (from the brief/docs: `ai-scribe/docs/features/clinical-data-elements.md`,
   Draft).
 
@@ -141,20 +158,20 @@ traffic first.
 |---|---|---|
 | `index.astro:471` | "every other AI scribe is architecturally blocked from building" | "Because the note is filed by problem, the next visit can start from the last decision." |
 | `index.astro:622` | "fewer denials" | Cut, or: "documentation that shows the complexity of the visit" |
-| `index.astro:453` | "Filed under diabetes, linked to the page it came from." | Add: "Waits for you to accept it. Turned on practice by practice." |
+| `index.astro:453` | "Filed under diabetes, linked to the page it came from." | Add: "Waits for you to accept it. Early access, turned on practice by practice." |
 | `comparison/freedai` meta :14 | "the only AI scribe that outputs Assessment & Plan per medical problem" | "Writes the Assessment & Plan per medical problem" |
 | `comparison/freedai` :1064 | "things other scribes architecturally can't" | Name the specific capability, drop "can't" |
-| `/for/primary-care` :15, :222, :246 | "nothing falls through the cracks", "every loop is tracked", "extracted from every note automatically" | "Suggested tasks come out of the plan; you keep the ones you want." |
+| `/for/primary-care` :15, :222, :246 | "nothing falls through the cracks", "every loop is tracked", "extracted from every note automatically" | "Stream suggests follow-ups from the note; you keep the ones you want." |
 | `/for/primary-care` :245, `/for/snf` :246 | "complete, structured note" | "a structured note, by problem, for you to review" |
 | `/for/snf` :248 | "Accurate coding" | "Coding suggestions you review" |
 | `/for/pediatrics` :308 | "does the thing no scribe does" | Say the thing |
 | `/for/complex-chronic` :323 | "Nothing falls through a long interval." | "The last decision is there after a long interval." |
 | ProofStrip on `/for/*`, `for/dpc:28`, `for/pediatrics:70`, `/security/` :52 | "HIPAA Compliant", "fully HIPAA compliant" | "BAA on every plan, including trials" (PR 151 already drops it from `/security/`) |
 | `product-overview` :107 | "Every extracted fact links back to its source page. Nothing enters the chart without clinician review." | "Each excerpt links to the page it came from and waits for you to accept it." |
-| `/intake/` :1045, :1181, :97 | "verified against the source", "What we do so you don't have to check", "Facts that can't be grounded… are dropped" | Say what the clinician checks. The last line needs a code citation or a cut (not checked) |
+| `/intake/` :1045, :1182, :97 | "verified against the source", "What we do so you don't have to check", "Facts that can't be grounded… are dropped" | Say what the clinician checks. The last line is supported (from the brief/docs: `frontend/src/CHANGELOG.md` v2.13.2 L199; from reading the code: `api/src/services/visit-zero/cardAssembly.ts` L197–204); keep it, but don't let it imply the clinician needn't check |
 | `/intake/` :772 | "reads and summarizes every fax and upload" | "reads and summarizes the faxes and uploads it receives" |
 | `features/huddle` :267, `videos.ts:78` | "Nothing is lost." | Cut |
-| `task-management.md` | "never lose track", "Automatically identifies actionable follow-ups" | "Suggests follow-ups from the plan; you accept them." |
+| `task-management.md` | "never lose track", "Automatically identifies actionable follow-ups" | "Suggests follow-ups from the note; you accept them." |
 | `security-privacy.md` | "Retention policies are configurable per organization", "HIPAA-minded" | Cut until sourced (not checked) |
 | Blog, 2024–25 posts | "eliminates the need for manual note-taking", "Stream ensures" | Separate sweep; low traffic |
 
@@ -166,11 +183,11 @@ must check. Customer results only where they're documented and qualified.
 **What the site says now:** trust content is spread across eight places: `/security/`,
 `/privacy-policy/`, `/baa/`, `/features/security-privacy/`, the security FAQs,
 product-overview, the `/for/*` FAQs and `/terms-of-service/`. They disagree on:
-- **Audio.** "Stored" (`/security/` :46/:55, privacy :83) vs PR 144: "not saved on our
+- **Audio.** "Stored" (`/security/` :46, privacy :83) vs PR 144: "not saved on our
   servers".
 - **Training.** "Never train" (`/security/`, `faqs.ts`) vs privacy :111 "refine our
   algorithms".
-- **Retention.** "Until deleted" vs "configurable" vs Lite's 48 hours.
+- **Retention.** "Until deleted" vs "configurable" vs Lite's literal 48 hours.
 - **Data location.** "US and Canada" vs "region-appropriate".
 
 The privacy policy also describes a consumer app (effective April 2024).
@@ -179,14 +196,15 @@ The privacy policy also describes a consumer app (effective April 2024).
 - **PR 151** (draft, owner approval, decision 51): rewrites the privacy policy to match
   Stream. Audio held only in memory, BA role, deletion by email, never trains, analytics
   disclosed, "fully HIPAA compliant" removed from `/security/`. Target merge 8 Dec.
-- **PR 143:** v2.18.0 alignment. `store:false`, transcription opt-out, provider-only
-  recording.
+- **PR 143:** v2.18.0 alignment. `store:false`, recorded audio opted out of the
+  transcription service's model-improvement program, provider-only recording.
 - **PR 144:** audio not saved on our servers. Conflicts with PR 88.
 - **PR 88** (unmerged): `/your-data/`.
 
 **Proposal:** one trust page, `/your-data/` (or `/security/` if PR 88 is dropped). It holds
 one table, and every other page links to it rather than restating it. Status comes from
-the PRs above; none of it was checked against code for this draft.
+the PRs and code cited in each row; rows marked "(from the brief/docs)" were not checked
+against code for this draft.
 
 | Topic | Status | Source |
 |---|---|---|
@@ -195,12 +213,12 @@ the PRs above; none of it was checked against code for this draft.
 | Audio | Not saved on our servers | PR 144 (from the brief/docs) |
 | Model provider stores requests | No (`store:false`) | PR 143 (from the brief/docs) |
 | Model provider use beyond `store:false` (training, retention at provider) | Not stated | gap |
-| Transcription opt-out | Implemented | PR 143 (from the brief/docs) |
-| Who can record | Providers only, since v2.18.0 | research notes A3 (from reading the code) |
+| Transcription provider's model improvement | Recorded audio is opted out of the transcription service's model-improvement program (set on every transcription request, not a user opt-out) | `api/src/functions/speech/deepgram.ts` L54 (from reading the code); `frontend/src/CHANGELOG.md` v2.18.0 L12 |
+| Who can record | Providers only, since v2.18.0 | `frontend/src/CHANGELOG.md` v2.18.0 L13 (from the brief/docs) |
 | Other access controls (roles, audit log) | Not stated | gap (not checked) |
 | Training on patient data | Never | PR 151 (from the brief/docs) |
 | Retention, Pro | Until deleted | PR 151 (from the brief/docs) |
-| Retention, Lite | 48 hours; **conflict, see below** | `api/src/services/db/expiredEncounters.ts` (from reading the code) |
+| Retention, Lite | Visit rows deleted at 48–72h by a nightly sweep; documents, provider copies and backups not covered. **See below** | `api/src/functions/db/encounters.ts` L1356–1359, `api/src/functions/cron.ts` L60–65 (from reading the code) |
 | Deletion | By email request | PR 151 (from the brief/docs) |
 | Export | Not stated | gap |
 | Subprocessors list | Not stated | gap |
@@ -211,8 +229,9 @@ the PRs above; none of it was checked against code for this draft.
 `store:false`, and access controls beyond provider-only recording. Those are the four rows
 to source before the page ships.
 
-**Flag for Vera / engineering: Lite 48 hours.** The code hard-deletes Lite notes, audio and
-transcripts after 48 hours (from reading the code:
-`ai-scribe/api/src/services/db/expiredEncounters.ts`). PR 151 lists "Lite 48h not enforced
-as built" as an engineering issue. The site's `RETENTION_CONFIRMED` claim rests on one of
-these being right. Resolve before the trust page states it.
+**Flag for Vera / engineering: Lite 48 hours.** Main deletes Lite visit rows at 48–72h via
+a nightly sweep (#1705; from reading the code: `ai-scribe/api/src/functions/db/encounters.ts`
+L1356–1359, `api/src/functions/cron.ts` L60–65), not yet confirmed in production. Uploaded
+documents, AI-provider copies and backups are not covered. PR 151's "not enforced" was true
+before the sweep. Neither supports the site's literal `RETENTION_CONFIRMED` claim (48 hours,
+including at providers and in backups). Resolve before the trust page states it.
