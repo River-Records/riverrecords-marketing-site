@@ -81,7 +81,8 @@ anything", "undo" or "fully correctable".
   note and the transcript. The save icon accepts one; Edit changes the wording first; delete is No action. On the documents
   side and the Huddle's Review Required tab, the same idea is **Suggested Tasks (N)**, with
   Add / Accept / No action. Either way, they aren't tasks until accepted.
-- The visit suggestions depend on `tasks_module`, a per-practice flag that is off by default.
+- The visit suggestions depend on `tasks_module`, a per-practice flag that is off by
+  default in the code and on for all clients (owner's statement, 5 Dec 2026; not checked against production).
 - Accepted tasks are *active* until marked *completed*. Other states: snoozed,
   needs_review, missed, withdrawn.
 - **Remove** sets *withdrawn*, with Undo and Reopen.
@@ -119,7 +120,7 @@ the internal roadmap, and nothing toward it is built.
 `elation-note-writeback.md` (Draft).
 
 **The site may say:** "There is no sync. Stream works alongside your EHR, and you copy the
-note in." Don't say "complete picture", "full chart", "everything in one place", or
+note in." (Kept on the homepage: owner, 5 Dec 2026, decision 86.) Don't say "complete picture", "full chart", "everything in one place", or
 "standalone documentation layer".
 
 ---
@@ -129,12 +130,13 @@ note in." Don't say "complete picture", "full chart", "everything in one place",
 **a) "Alongside" vs the roadmap.** `docs/features/ehr_roadmap.md` D1 (decided 2026-10-21)
 says Stream will replace the clinical EHR and scheduling, gated on a pilot. It's internal.
 None of it is live for customers; some groundwork is merged dark (`ehr_roadmap.md`
-L69–80). **Recommend the homepage keep "alongside".** It's what's true today,
-and the copy has to describe today. If D1 ships, the site changes then.
+L69–80). **Decided (owner, 5 Dec 2026, decision 86): keep "works alongside your EHR" on the
+homepage.** Same answer removes "Set up in under three minutes". If D1 ships, the site
+changes then.
 
 **b) The homepage FAQ "standalone documentation layer" line** (`src/config/faqs.ts:43`). It
-contradicts the thesis directly beneath it. **Recommend cutting it**, or moving it to `/faq/`
-with the copy step stated.
+contradicts the thesis directly beneath it. **Decided: cut** (owner, 5 Dec 2026, decision
+85: "It's fine to cut.").
 
 **c) Per-excerpt Accept.** Removing it is the adopted principle
 (`document_import_ladder.md`, 2026-11-10). The replacement (`excerpt_sections`) is built but
@@ -143,13 +145,17 @@ for **Accept**. No "verified", "clinician-reviewed" or "nothing reaches the char
 unreviewed". If you remove it, the review wording in 02 and 03 has to be rewritten before
 recording.
 
-**d) Is excerpt filing on for any customer?** The brief's status reads `tenant_list`, off
-(`docs/features/document_excerpts.md` L3). The drafts call it "early access, turned on
-practice by practice". Confirm whether any customer has it on.
+**d) Is excerpt filing on for any customer?** **Answered (decision 83):** on for all
+clients (owner's statement, 5 Dec 2026; not checked against production). The brief's status still reads `tenant_list`, off
+(`docs/features/document_excerpts.md` L3), so the brief needs updating. The drafts now
+describe filing as included in Pro. **Copy caution:** excerpts are model-written summaries,
+smoothed rather than quoted, so no copy may call them "verbatim", "exact quotes" or "word
+for word" (from Morgan's reading of the code, 5 Dec 2026).
 
-**e) Is `tasks_module` on for every Pro practice?** It's a per-practice flag, off by
-default (`db/seeds/master/seed_feature_flags.ts` L24–28). If not, AI task suggestions move
-to "turned on practice by practice" everywhere they're described.
+**e) Is `tasks_module` on for every Pro practice?** **Answered (decision 84):** on for all
+clients (owner's statement, 5 Dec 2026; not checked against production). The code default is still off
+(`db/seeds/master/seed_feature_flags.ts` L24–28), so a new practice needs it switched on;
+the drafts describe AI task suggestions as included in Pro.
 
 **f) Record-first onboarding** (`docs/features/first-run-activation.md`, Draft). Today
 signup runs a 7-step settings wizard before the first recording. If record-first ships,

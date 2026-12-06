@@ -85,9 +85,12 @@ ophthalmology clinic) and an admin confirms the patient.
   [date]", with no document name (from reading the code:
   `frontend/src/components/ClinicalReadiness/ExcerptRowCard.vue` L126–130;
   `frontend/src/utils/excerptFormatting.js` L37–60). The "Per …" form appears only when the
-  excerpt is quoted inside the note (`Encounter.vue` L3892).
+  excerpt is included in the note (`Encounter.vue` L3892).
 - **Facts:** "No diabetic retinopathy. Repeat dilated exam in 12 months." (Status / Data /
-  Mgmt / Next sections: from reading the code, `excerptFormatting.js` L79)
+  Mgmt / Next sections: from reading the code, `excerptFormatting.js` L79). This is
+  Stream's model-written summary of the letter, not a quotation. Never caption or narrate
+  it as "verbatim", "exact quotes" or "word for word". The original wording is what
+  **View source** highlights.
 - **Status:** a **Pending review** chip (from reading the code: `ExcerptRowCard.vue`
   L11–18)
 
@@ -99,15 +102,14 @@ have chosen **No action** or **Re-tag** instead (from reading the code:
 only while the excerpt is pending (from reading the code: `DocumentReviewPanel.vue`
 L184–206).
 
-**Caption:** "Each excerpt waits for you. Filing by problem is early access, turned on
-practice by practice."
+**Caption:** "Each excerpt waits for you. View source shows the original page."
 
 | Automatic | Clinician acts |
 |---|---|
 | Reads the document; files the excerpt under diabetes; attaches the source line | Front desk uploads; an admin confirms the patient; clinician View source, Accept |
 
 Not shown: fax. Fax intake is Stream Inlet or Connect, a paid add-on. Upload avoids the fax
-add-on. Filing by problem still depends on the practice having it on.
+add-on.
 
 ## Scene 3: The return visit
 
@@ -171,8 +173,8 @@ connect to your EHR."
 **1:30–2:45, scene 2.** Upload the eye exam report; an admin confirms the patient. Show the excerpt under diabetes, the
 source line, and the Pending review chip. Then View source and the highlighted sentence.
 "You check it against the page." Then Accept. Mention No action and Re-tag, and that
-Accept is final. "Filing by problem is early access, turned on practice by practice. If you
-want faxes to arrive this way, that's Stream Inlet or Connect, a paid add-on."
+Accept is final. "The excerpt is Stream's summary; the highlighted page is the original. If
+you want faxes to arrive this way, that's Stream Inlet or Connect, a paid add-on."
 
 **2:45–4:15, scene 3.** Open the Huddle. Walk the diabetes row: last A&P, accepted excerpt,
 open education task. "Stream doesn't know whether she went. The task stays open until
@@ -186,8 +188,8 @@ letters and what's still open, under each problem." Show the About-the-data card
 
 ## About the data (footer card on both videos)
 
-> Synthetic patient; no real patient data. Filing outside-record excerpts under problems is
-> early access, turned on practice by practice. Fax intake (Stream Inlet or Connect) is a paid add-on.
+> Synthetic patient; no real patient data. Outside-record excerpts are Stream's summaries,
+> each linked to its source page. Fax intake (Stream Inlet or Connect) is a paid add-on.
 > Stream works alongside your EHR. It is not a complete or synchronised copy of the
 > patient's record: it holds what you record and what you upload, and you copy notes into
 > your EHR.
@@ -205,8 +207,8 @@ letters and what's still open, under each problem." Show the About-the-data card
   documents", with the fax caveat.
 - **"Outside record added (Early access: Inlet)."** Wrong label. Inlet is a paid add-on and
   isn't labelled early access in the product (not checked in the UI; billing treats it as
-  a product: `api/src/services/billing/faxBilling.ts` FAX_PRODUCT_NAMES). The early-access,
-  per-practice part is excerpt filing.
+  a product: `api/src/services/billing/faxBilling.ts` FAX_PRODUCT_NAMES). Excerpt filing
+  isn't early access either: on for all clients (owner's statement, 5 Dec 2026; not checked against production).
 - **"Review status: Needs review" / "Reviewed".** The real labels are **Pending review** and
   accepted. Use **Pending review** and **Accept**.
 - **"No ongoing synchronization required."** Say "There is no sync."

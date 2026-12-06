@@ -31,26 +31,29 @@ project"). What's missing is showing it honestly, in the order a clinician asks.
 | `02-homepage-outline.md` | Homepage in the brief's order, with draft headlines |
 | `03-return-visit-storyboard.md` | One synthetic patient: 90-second short and 5-minute walkthrough |
 | `04-product-questions.md` | The brief's product questions, answered from the code |
+| `05-clinician-test-proposal.md` | Proposed test of 02 and 03 with five clinicians before the 15 Dec emails (not run) |
 
 ## Waiting on the owner
 
-1. **"Alongside" vs the EHR roadmap.** The internal roadmap says Stream will replace the
-   clinical EHR. None of it is live for customers; some groundwork is merged dark. Recommend the homepage keep "alongside",
-   because that's what's true today. (04)
-2. **Homepage FAQ "standalone documentation layer" line.** Recommend cutting it, or moving
-   it to `/faq/` with the copy step stated. (01, 04)
-3. **Per-excerpt Accept.** Until you decide whether to remove it, the demo and copy describe
+**Answered 5 Dec 2026 (decisions 83–86), now applied:**
+- **83, excerpt filing:** on for all clients. Drafts now call it included in Pro.
+- **84, task suggestions:** on for all clients. Same.
+- **85, "standalone documentation layer" FAQ line:** cut.
+- **86, homepage:** "works alongside your EHR" stays; "Set up in under three minutes" comes off.
+
+83 and 84 are the owner's statements, not checked against production. Excerpts are
+model-written summaries: never "verbatim", "exact quotes" or "word for word".
+
+**Still open:**
+
+1. **Per-excerpt Accept.** Until you decide whether to remove it, the demo and copy describe
    today's behaviour: each excerpt waits for Accept. No "verified" wording. (03, 04)
-4. **Record-first onboarding** (draft brief) would change our answer to "when does it
+2. **Record-first onboarding** (draft brief) would change our answer to "when does it
    become useful?" (02, 04)
-5. **Positioning calls in the homepage outline** are marked *owner's call*. Everything else
+3. **Positioning calls in the homepage outline** are marked *owner's call*. Everything else
    there is copy. (02)
-6. **Trust page.** PR 151 (privacy rewrite) is yours to approve. The one-page proposal
+4. **Trust page.** PR 151 (privacy rewrite) is yours to approve. The one-page proposal
    builds on it. (01)
-7. **Is excerpt filing on for any customer?** The drafts call it "early access, turned on
-   practice by practice"; the brief's status reads off. (01, 04)
-8. **Is `tasks_module` on for every Pro practice?** AI task suggestions depend on it, and it
-   is off by default. Until confirmed they sit under "turned on practice by practice". (01, 04)
 
 **For Vera / engineering:** main deletes Lite visit rows at 48–72 hours via a nightly sweep
 (#1705), not yet confirmed in production. Uploaded documents, AI-provider copies and backups

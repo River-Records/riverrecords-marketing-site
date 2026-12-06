@@ -38,8 +38,8 @@ first-week terms.
 **What would change**
 - **Homepage:** add the workflow strip and the four adoption questions (see 02). Make the
   copy step an explicit clinician action.
-- **`faqs.ts:43`:** cut the "standalone" sentence, or move it to `/faq/` with the copy step
-  stated. *Owner's call.*
+- **`faqs.ts:43`:** cut the "standalone" sentence. **Decided: cut** (owner, 5 Dec 2026,
+  decision 85).
 - **`integrations.md`:** rewrite both FAQ answers. Suggested: "Nothing to install. Stream
   runs in the browser beside your EHR. There is no integration today: you copy the signed
   note into your EHR."
@@ -72,7 +72,8 @@ patient. See 03. It replaces the hero demo, or sits directly under it.
 
 **What the site says now:** the homepage has 13 sections (`index.astro`). Limitations get
 one pointer, at :712. Of the four adoption questions, only setup is answered, at :728
-("Set up in under three minutes."), and that line is unverified, as is the FAQ's
+("Set up in under three minutes."), and that line is unverified (**decided: it comes
+off**, owner, 5 Dec 2026, decision 86), as is the FAQ's
 "Minutes… record your next visit" (`src/config/faqs.ts:38`). Signup today runs a
 seven-step settings walkthrough before the first recording: note type, shape, length,
 history fields, default visit type (from reading the code:
@@ -93,11 +94,11 @@ and revenue move to their own pages.
 
 **Three different things are being blurred**
 - **Filing from uploads.** Upload a PDF and Stream files excerpts under problems. This is
-  Pro, behind `document_excerpts`: early access, turned on practice by practice (from
-  reading the code:
-  `db/migrations/master/20260716000100_rename_flag_visit_zero_to_document_excerpts.ts`;
-  from the brief/docs: `docs/features/document_excerpts.md` L3, status `tenant_list`,
-  off).
+  Pro, behind `document_excerpts` (from reading the code:
+  `db/migrations/master/20260716000100_rename_flag_visit_zero_to_document_excerpts.ts`).
+  On for every practice (owner's statement, 5 Dec 2026; not checked against production). The brief's status still reads
+  `tenant_list`, off (`docs/features/document_excerpts.md` L3); the brief is out of date or
+  production differs.
 - **Inlet and Connect fax.** These are paid, metered add-ons with their own subscription
   and a page meter, Pro only (from reading the code:
   `api/src/services/billing/faxBilling.ts` L427). Inlet is $89/$199/$349 plus a $299
@@ -105,8 +106,9 @@ and revenue move to their own pages.
   page over (`src/config/pricing.ts`).
 - **Tasks.** AI task suggestions from the note wait for you to accept them (from reading
   the code: `frontend/src/components/pages/Encounter/TaskSuggestions.vue` L96–117). They
-  need `tasks_module`, a per-practice flag that is off by default (from reading the code:
-  `db/seeds/master/seed_feature_flags.ts` L24–28). "Automatic tasks" overstates it for
+  need `tasks_module`, a per-practice flag that is off by default in the code (from reading
+  the code: `db/seeds/master/seed_feature_flags.ts` L24–28) and on for every practice
+  (owner's statement, 5 Dec 2026; not checked against production). "Automatic tasks" overstates it for
   tasks from the note. Rule-made tasks can be automatic where `task_rules` is on (from
   reading the code: `api/src/services/clinical-tasks/taskRulesGate.ts`).
 
@@ -119,17 +121,34 @@ and revenue move to their own pages.
 - `/for/primary-care` :222 "every loop is tracked" vs :223 "Coming soon: referral loop
   tracking".
 - `administrative-automation.md` says "FMLA forms… automatically". Form Filler is dark.
+- **"Early access" on live pages, after decisions 83–84.** `/connect/` (`src/pages/connect/index.astro:31`)
+  and `/intake/` (`src/pages/intake.astro:92`, `:968`) still say excerpts (and, on `/intake/`,
+  proposed tasks) are early access, turned on practice by practice. The owner says both are
+  on for all clients. Those lines should change in the same site PR as the packaging table,
+  not in this planning PR.
+- **"Verbatim" wording on live pages.** `src/content/features/record-ingestion.md:54`
+  ("checked against a verbatim span of the source") and the post
+  `filed-isnt-the-same-as-read.md:49` describe excerpt facts as extracted and grounded in a
+  verbatim span. Morgan's reading of the code (5 Dec 2026): excerpts are model-written and
+  smoothed, not word-for-word quotes. The code does have a verbatim check on extracted facts
+  (`api/src/services/visit-zero/sentenceExtraction.ts`, comments at L323 and L364), so
+  "checked against the source" and "is a quote" are different claims. Vera to settle which
+  wording is true before either page is touched (not checked by Mara beyond those comments).
 
 **What would change:** one packaging table as the single source, in the style of
 `pricing.ts`, e.g. `src/config/packaging.ts`. The homepage strip, `/pricing/`,
 `/features/` and `/intake/` all read from it.
 
-| Included in Pro | Paid add-on | Turned on practice by practice | Not yet |
-|---|---|---|---|
-| Scribe, note by problem | Inlet: fax on a River number, metered, Pro only | Filing outside-record excerpts under problems (early access) | Write-back to any EHR |
-| Huddle, Timeline, Recap | Connect: fax on your Spruce number, metered, Pro only | AI task suggestions (you accept) | Form Filler |
-| Uploading documents | Extra staff seats, $25/month | | Plan item tracking (early access) |
-| | | | Lab results or trends |
+| Included in Pro | Paid add-on | Not yet |
+|---|---|---|
+| Scribe, note by problem | Inlet: fax on a River number, metered, Pro only | Write-back to any EHR |
+| Huddle, Timeline, Recap | Connect: fax on your Spruce number, metered, Pro only | Form Filler |
+| Uploading documents | Extra staff seats, $25/month | Plan item tracking (early access) |
+| Filing outside-record excerpts under problems (you accept each) | | Lab results or trends |
+| AI task suggestions (you accept) | | |
+
+The "turned on practice by practice" column is gone: the owner says both of its items are
+on for all clients (5 Dec 2026, decisions 83 and 84).
 
 Sources:
 - Huddle, Timeline and Recap are Pro, not Lite (site: `src/pages/pricing/index.astro:229`;
@@ -138,9 +157,10 @@ Sources:
   L30).
 - Uploading documents is in Pro (from the brief/docs:
   `ai-scribe/frontend/src/CHANGELOG.md` v2.13.0 L223, "Upload multiple documents at once").
-- AI task suggestions are per practice: `tasks_module`, off by default
-  (`db/seeds/master/seed_feature_flags.ts` L24–28). Owner to confirm whether it is on for
-  every Pro practice; if so, move them to "Included in Pro".
+- AI task suggestions: `tasks_module`, off by default in the code
+  (`db/seeds/master/seed_feature_flags.ts` L24–28); on for all clients
+  (owner's statement, 5 Dec 2026; not checked against production), so "Included in Pro".
+- Excerpt filing: on for all clients (owner's statement, 5 Dec 2026; not checked against production), so "Included in Pro".
 - Staff seats (`pricing.ts:41`).
 - Plan item tracking is off (from reading the code: `db/seeds/master/seed_feature_flags.ts`
   L151–155).
@@ -158,7 +178,7 @@ traffic first.
 |---|---|---|
 | `index.astro:471` | "every other AI scribe is architecturally blocked from building" | "Because the note is filed by problem, the next visit can start from the last decision." |
 | `index.astro:622` | "fewer denials" | Cut, or: "documentation that shows the complexity of the visit" |
-| `index.astro:453` | "Filed under diabetes, linked to the page it came from." | Add: "Waits for you to accept it. Early access, turned on practice by practice." |
+| `index.astro:453` | "Filed under diabetes, linked to the page it came from." | Add: "Waits for you to accept it." |
 | `comparison/freedai` meta :14 | "the only AI scribe that outputs Assessment & Plan per medical problem" | "Writes the Assessment & Plan per medical problem" |
 | `comparison/freedai` :1064 | "things other scribes architecturally can't" | Name the specific capability, drop "can't" |
 | `/for/primary-care` :15, :222, :246 | "nothing falls through the cracks", "every loop is tracked", "extracted from every note automatically" | "Stream suggests follow-ups from the note; you keep the ones you want." |
