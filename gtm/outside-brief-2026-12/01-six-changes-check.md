@@ -106,7 +106,8 @@ and revenue move to their own pages.
   page over (`src/config/pricing.ts`).
 - **Tasks.** AI task suggestions from the note wait for you to accept them (from reading
   the code: `frontend/src/components/pages/Encounter/TaskSuggestions.vue` L96–117). They
-  need `tasks_module`, a per-practice flag that is off by default in the code (from reading
+  need `tasks_module`, a flag that is global by default with per-practice overrides, off
+  by default in the code (from reading
   the code: `db/seeds/master/seed_feature_flags.ts` L24–28) and on for every practice
   (owner's statement, 5 Dec 2026; not checked against production). "Automatic tasks" overstates it for
   tasks from the note. Rule-made tasks can be automatic where `task_rules` is on (from
@@ -121,19 +122,29 @@ and revenue move to their own pages.
 - `/for/primary-care` :222 "every loop is tracked" vs :223 "Coming soon: referral loop
   tracking".
 - `administrative-automation.md` says "FMLA forms… automatically". Form Filler is dark.
-- **"Early access" on live pages, after decisions 83–84.** `/connect/` (`src/pages/connect/index.astro:31`)
-  and `/intake/` (`src/pages/intake.astro:92`, `:968`) still say excerpts (and, on `/intake/`,
-  proposed tasks) are early access, turned on practice by practice. The owner says both are
-  on for all clients. Those lines should change in the same site PR as the packaging table,
-  not in this planning PR.
+- **"Early access" on live pages, after decisions 83–84.** `/connect/` (`index.astro:30`,
+  `:31`, `:37`, `:92`) and `/intake/` (`intake.astro:72`, `:76`, `:92`, `:968`, `:1209`)
+  still say excerpts, document medications and proposed tasks are early access, turned on
+  practice by practice. The owner says excerpts and task suggestions are on for all
+  clients; owner to confirm document medications are covered by decision 83 before those
+  lines change. They change in the same site PR as the packaging table, not in this
+  planning PR.
 - **"Verbatim" wording on live pages.** `src/content/features/record-ingestion.md:54`
   ("checked against a verbatim span of the source") and the post
   `filed-isnt-the-same-as-read.md:49` describe excerpt facts as extracted and grounded in a
   verbatim span. Morgan's reading of the code (5 Dec 2026): excerpts are model-written and
-  smoothed, not word-for-word quotes. The code does have a verbatim check on extracted facts
-  (`api/src/services/visit-zero/sentenceExtraction.ts`, comments at L323 and L364), so
-  "checked against the source" and "is a quote" are different claims. Vera to settle which
-  wording is true before either page is touched (not checked by Mara beyond those comments).
+  smoothed, not word-for-word quotes. Settled by Vera (6 Dec 2026): neither live claim is
+  true. Facts are model-extracted, then rewritten by a second model that doesn't see the
+  document (`api/src/services/visit-zero/factSmoothing.ts` L9–36); the rewritten text is
+  what's shown (`orchestrator.ts` L955–957). The check on each fact only asks whether its
+  numbers and longer words appear somewhere in the document; the code says it is not a
+  containment check and does not see "no" or "not" (`verbatimCheck.ts` L232–252). Both
+  pages also say "extracted, not written" / "not composed", which the rewrite pass makes
+  untrue. Suggested replacement for both: "Stream pulls the facts out of the document and
+  files them by problem, in its own tidied wording. A fact whose numbers or key words don't
+  appear in the document is dropped. That catches invented content, not every misreading,
+  which is why each excerpt waits for you to accept it against the highlighted source."
+  These live pages change in a site PR, not this one.
 
 **What would change:** one packaging table as the single source, in the style of
 `pricing.ts`, e.g. `src/config/packaging.ts`. The homepage strip, `/pricing/`,

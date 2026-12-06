@@ -96,7 +96,7 @@ ophthalmology clinic) and an admin confirms the patient.
 
 The clinician taps **View source**. The PDF opens with the sentence highlighted (from
 reading the code: `frontend/src/components/shared/DocumentReviewPanel.vue` L181; highlight
-from the brief/docs: `frontend/src/CHANGELOG.md` L220). Then they tap **Accept**. They could
+from the brief/docs: `frontend/src/CHANGELOG.md` L220). Before recording, check the demo letter's excerpt has a page location: one without shows the PDF with no highlight (`DocumentReviewPanel.vue` L1643). Then they tap **Accept**. They could
 have chosen **No action** or **Re-tag** instead (from reading the code:
 `DocumentReviewPanel.vue` L198, L206). Accept and No action are final; Re-tag is available
 only while the excerpt is pending (from reading the code: `DocumentReviewPanel.vue`
@@ -189,7 +189,7 @@ letters and what's still open, under each problem." Show the About-the-data card
 ## About the data (footer card on both videos)
 
 > Synthetic patient; no real patient data. Outside-record excerpts are Stream's summaries,
-> each linked to its source page. Fax intake (Stream Inlet or Connect) is a paid add-on.
+> each linked to the document it came from. Fax intake (Stream Inlet or Connect) is a paid add-on.
 > Stream works alongside your EHR. It is not a complete or synchronised copy of the
 > patient's record: it holds what you record and what you upload, and you copy notes into
 > your EHR.

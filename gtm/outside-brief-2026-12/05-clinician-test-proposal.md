@@ -31,7 +31,7 @@ link to. Success for the emails is demo bookings or trial starts from those five
   2. how it differs from a scribe,
   3. how it sits beside their EHR (looking for: "I copy the note in, no sync"),
   4. what needs their review (looking for: excerpts and suggestions wait for Accept),
-  5. what costs extra (looking for: fax intake),
+  5. what costs extra (looking for: fax intake, Inlet or Connect; extra staff seats also count),
   6. how they'd get to the first useful result.
   Then one open question: "What would stop you starting the trial?"
 - **Pass mark:** 4 of 5 clinicians get at least 5 of the 6 right, unprompted.
@@ -49,7 +49,7 @@ link to. Success for the emails is demo bookings or trial starts from those five
 
 - No customer, practice or participant names in the repo; notes go to a file with first
   initials and specialty only.
-- The material shows the same claims as 02 and 03, as Vera passed them, including the
+- The material shows the same claims as 02 and 03, once Vera passes the fixed versions, including the
   owner's 5 Dec answers. No time-saved figures. Excerpts are never called verbatim or
   quotes.
 - No incentive offered unless the owner sets one.

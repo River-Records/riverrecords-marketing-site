@@ -81,8 +81,8 @@ anything", "undo" or "fully correctable".
   note and the transcript. The save icon accepts one; Edit changes the wording first; delete is No action. On the documents
   side and the Huddle's Review Required tab, the same idea is **Suggested Tasks (N)**, with
   Add / Accept / No action. Either way, they aren't tasks until accepted.
-- The visit suggestions depend on `tasks_module`, a per-practice flag that is off by
-  default in the code and on for all clients (owner's statement, 5 Dec 2026; not checked against production).
+- The visit suggestions depend on `tasks_module`, a flag that is global by default with
+  per-practice overrides, off by default in the code and on for all clients (owner's statement, 5 Dec 2026; not checked against production).
 - Accepted tasks are *active* until marked *completed*. Other states: snoozed,
   needs_review, missed, withdrawn.
 - **Remove** sets *withdrawn*, with Undo and Reopen.
@@ -153,9 +153,9 @@ smoothed rather than quoted, so no copy may call them "verbatim", "exact quotes"
 for word" (from Morgan's reading of the code, 5 Dec 2026).
 
 **e) Is `tasks_module` on for every Pro practice?** **Answered (decision 84):** on for all
-clients (owner's statement, 5 Dec 2026; not checked against production). The code default is still off
-(`db/seeds/master/seed_feature_flags.ts` L24–28), so a new practice needs it switched on;
-the drafts describe AI task suggestions as included in Pro.
+clients (owner's statement, 5 Dec 2026; not checked against production). The seed default is off
+(`db/seeds/master/seed_feature_flags.ts` L28). Whether a new practice gets it
+automatically depends on how it was turned on in production, which isn't checked. The drafts describe AI task suggestions as included in Pro.
 
 **f) Record-first onboarding** (`docs/features/first-run-activation.md`, Draft). Today
 signup runs a 7-step settings wizard before the first recording. If record-first ships,
